@@ -1,0 +1,161 @@
+employee_id,full_name,department,job_title,job_level,region,hire_date,tenure_months,annual_salary_usd,monthly_capacity_hours,utilization_pct,performance_rating,attrition_flag,quota_usd,attained_revenue_usd,hourly_cost_usd,utilization_band,quota_attainment_pct,tickets_handled,emp_sla_breach_rate,emp_avg_csat,managed_accounts,managed_churn_rate,managed_ltv_usd
+EMP-1001,Employee 1001,Engineering,Junior Software Engineer,Junior,LATAM,2025-11-01,2,58600.0,160,60.3,2.87,1,,0.0,30.52,Underutilized (<75%),,0,,,0,,0.0
+EMP-1002,Employee 1002,Support,Support Operations Lead,Lead,Europe,2021-12-22,49,112600.0,160,96.5,3.15,0,,0.0,58.65,Overloaded (>90%),,77,9.09,4.43,0,,0.0
+EMP-1003,Employee 1003,Engineering,Junior Software Engineer,Junior,North America,2025-07-04,6,86000.0,160,81.8,3.77,0,,0.0,44.79,Optimal (75-90%),,0,,,0,,0.0
+EMP-1004,Employee 1004,Engineering,Junior Software Engineer,Junior,Europe,2024-06-09,19,73800.0,160,80.1,4.8,0,,0.0,38.44,Optimal (75-90%),,0,,,0,,0.0
+EMP-1005,Employee 1005,Sales,Account Executive,Mid,APAC,2023-03-17,34,85000.0,160,95.5,3.62,0,272800.0,330606.12,44.27,Overloaded (>90%),121.19,0,,,31,6.45,452493.45
+EMP-1006,Employee 1006,Marketing,Growth Marketing Specialist,Mid,Europe,2024-11-06,14,73900.0,160,75.9,4.0,0,,0.0,38.49,Optimal (75-90%),,0,,,0,,0.0
+EMP-1007,Employee 1007,Engineering,Senior Software Engineer,Senior,APAC,2022-08-19,41,134000.0,160,84.3,3.69,0,,0.0,69.79,Optimal (75-90%),,0,,,0,,0.0
+EMP-1008,Employee 1008,Engineering,Senior Software Engineer,Senior,Europe,2024-04-10,21,135300.0,160,61.1,3.07,0,,0.0,70.47,Underutilized (<75%),,0,,,0,,0.0
+EMP-1009,Employee 1009,Sales,Account Executive,Mid,Europe,2023-07-15,30,86000.0,160,75.7,2.11,0,291400.0,168348.09,44.79,Optimal (75-90%),57.77,0,,,32,40.62,297836.77
+EMP-1010,Employee 1010,Support,Support Operations Lead,Lead,North America,2020-02-01,72,133100.0,160,80.7,4.24,0,,0.0,69.32,Optimal (75-90%),,76,2.63,4.45,0,,0.0
+EMP-1011,Employee 1011,Customer Success,Customer Success Manager,Mid,APAC,2024-06-09,19,75600.0,160,83.2,4.06,0,,225262.77,39.38,Optimal (75-90%),,70,20.0,4.2,31,12.9,267923.38
+EMP-1012,Employee 1012,Marketing,Growth Marketing Specialist,Mid,North America,2023-09-13,28,80100.0,160,92.5,4.5,0,,0.0,41.72,Overloaded (>90%),,0,,,0,,0.0
+EMP-1013,Employee 1013,Support,Support Specialist I,Junior,Europe,2025-11-01,2,48300.0,160,84.2,4.18,0,,0.0,25.16,Optimal (75-90%),,71,33.8,3.93,0,,0.0
+EMP-1014,Employee 1014,Engineering,Engineering Lead,Lead,APAC,2020-08-29,65,183800.0,160,82.5,4.81,0,,0.0,95.73,Optimal (75-90%),,0,,,0,,0.0
+EMP-1015,Employee 1015,Support,Support Specialist I,Junior,North America,2025-11-01,2,53200.0,160,90.3,2.64,1,,0.0,27.71,Overloaded (>90%),,74,52.7,3.65,0,,0.0
+EMP-1016,Employee 1016,Sales,Sales Development Rep,Junior,Europe,2025-08-03,5,56600.0,160,63.3,3.04,0,155100.0,79323.68,29.48,Underutilized (<75%),51.14,0,,,18,44.44,131143.99
+EMP-1017,Employee 1017,Support,Support Specialist II,Mid,North America,2024-11-06,14,72600.0,160,88.3,3.52,0,,0.0,37.81,Optimal (75-90%),,73,20.55,4.16,0,,0.0
+EMP-1018,Employee 1018,Sales,Sales Team Lead,Lead,Europe,2021-08-24,53,147500.0,160,92.7,4.34,0,357200.0,225858.87,76.82,Overloaded (>90%),63.23,0,,,10,20.0,232662.18
+EMP-1019,Employee 1019,Engineering,Engineering Lead,Lead,North America,2021-04-26,57,219800.0,160,99.3,3.6,0,,0.0,114.48,Overloaded (>90%),,0,,,0,,0.0
+EMP-1020,Employee 1020,Support,Senior Support Engineer,Senior,LATAM,2023-06-15,31,76500.0,160,74.2,3.39,0,,0.0,39.84,Underutilized (<75%),,66,12.12,4.45,0,,0.0
+EMP-1021,Employee 1021,Engineering,Engineering Lead,Lead,North America,2021-06-25,55,214200.0,160,72.7,4.47,0,,0.0,111.56,Underutilized (<75%),,0,,,0,,0.0
+EMP-1022,Employee 1022,Customer Success,Head of Customer Success,Lead,LATAM,2021-11-22,50,125000.0,160,85.2,4.1,0,,288206.93,65.1,Optimal (75-90%),,83,8.43,4.48,13,7.69,346681.54
+EMP-1023,Employee 1023,Marketing,Growth Marketing Specialist,Mid,APAC,2024-04-10,21,68700.0,160,75.5,3.75,0,,0.0,35.78,Optimal (75-90%),,0,,,0,,0.0
+EMP-1024,Employee 1024,Marketing,Growth Marketing Specialist,Mid,Europe,2023-03-17,34,76400.0,160,81.6,3.84,0,,0.0,39.79,Optimal (75-90%),,0,,,0,,0.0
+EMP-1025,Employee 1025,Engineering,Senior Software Engineer,Senior,APAC,2023-10-13,27,147800.0,160,69.8,4.22,0,,0.0,76.98,Underutilized (<75%),,0,,,0,,0.0
+EMP-1026,Employee 1026,Sales,Senior Account Executive,Senior,APAC,2023-10-13,27,110600.0,160,88.2,4.69,0,387200.0,245452.06,57.6,Optimal (75-90%),63.39,0,,,12,0.0,286826.48
+EMP-1027,Employee 1027,Support,Support Specialist II,Mid,LATAM,2024-01-11,24,54900.0,160,74.3,2.98,0,,0.0,28.59,Underutilized (<75%),,95,18.95,4.14,0,,0.0
+EMP-1028,Employee 1028,Sales,Sales Development Rep,Junior,North America,2025-08-03,5,68000.0,160,88.3,2.53,1,173200.0,77133.55,35.42,Optimal (75-90%),44.53,0,,,20,45.0,154537.18
+EMP-1029,Employee 1029,Sales,Senior Account Executive,Senior,Europe,2023-05-16,32,107500.0,160,80.0,3.52,0,413600.0,391829.9,55.99,Optimal (75-90%),94.74,0,,,20,15.0,524506.55
+EMP-1030,Employee 1030,Engineering,Software Engineer,Mid,North America,2023-09-13,28,114900.0,160,68.0,3.93,0,,0.0,59.84,Underutilized (<75%),,0,,,0,,0.0
+EMP-1031,Employee 1031,Engineering,Engineering Lead,Lead,Europe,2021-07-25,54,194800.0,160,84.2,3.58,0,,0.0,101.46,Optimal (75-90%),,0,,,0,,0.0
+EMP-1032,Employee 1032,Marketing,Marketing Coordinator,Junior,North America,2024-09-07,16,52700.0,160,74.2,4.2,0,,0.0,27.45,Underutilized (<75%),,0,,,0,,0.0
+EMP-1033,Employee 1033,Customer Success,Associate CSM,Junior,Europe,2025-03-06,10,52900.0,160,74.1,3.69,0,,53254.92,27.55,Underutilized (<75%),,85,34.12,3.86,16,31.25,75983.51
+EMP-1034,Employee 1034,Customer Success,Senior CSM,Senior,Europe,2023-03-17,34,111000.0,160,70.1,2.6,0,,290319.13,57.81,Underutilized (<75%),,73,5.48,4.56,21,4.76,488101.35
+EMP-1035,Employee 1035,Support,Support Specialist I,Junior,Europe,2023-05-16,32,42400.0,160,67.6,3.29,1,,0.0,22.08,Underutilized (<75%),,74,25.68,4.05,0,,0.0
+EMP-1036,Employee 1036,Sales,Sales Development Rep,Junior,Europe,2025-05-05,8,52200.0,160,91.5,3.72,0,155100.0,121836.95,27.19,Overloaded (>90%),78.55,0,,,26,23.08,158371.75
+EMP-1037,Employee 1037,Sales,Account Executive,Mid,APAC,2023-09-13,28,86700.0,160,91.6,3.47,1,272800.0,330011.56,45.16,Overloaded (>90%),120.97,0,,,45,31.11,459000.91
+EMP-1038,Employee 1038,Support,Senior Support Engineer,Senior,APAC,2022-06-20,43,88700.0,160,73.9,2.95,0,,0.0,46.2,Underutilized (<75%),,83,4.82,4.43,0,,0.0
+EMP-1039,Employee 1039,Sales,Sales Development Rep,Junior,Europe,2025-07-04,6,55600.0,160,84.3,4.32,1,155100.0,105104.28,28.96,Optimal (75-90%),67.77,0,,,19,15.79,103836.26
+EMP-1040,Employee 1040,Engineering,Software Engineer,Mid,Europe,2023-10-13,27,102400.0,160,75.7,3.74,0,,0.0,53.33,Optimal (75-90%),,0,,,0,,0.0
+EMP-1041,Employee 1041,Support,Senior Support Engineer,Senior,LATAM,2023-02-15,35,78100.0,160,85.8,3.38,0,,0.0,40.68,Optimal (75-90%),,77,3.9,4.51,0,,0.0
+EMP-1042,Employee 1042,Engineering,Engineering Lead,Lead,North America,2021-10-23,51,198000.0,160,64.7,4.25,0,,0.0,103.12,Underutilized (<75%),,0,,,0,,0.0
+EMP-1043,Employee 1043,Engineering,Software Engineer,Mid,North America,2025-11-01,2,128600.0,160,86.6,3.28,0,,0.0,66.98,Optimal (75-90%),,0,,,0,,0.0
+EMP-1044,Employee 1044,Customer Success,Associate CSM,Junior,North America,2024-08-08,17,54900.0,160,102.6,3.32,0,,89350.49,28.59,Overloaded (>90%),,80,53.75,3.55,25,20.0,134550.25
+EMP-1045,Employee 1045,Engineering,Junior Software Engineer,Junior,Europe,2025-05-05,8,73900.0,160,85.9,4.1,0,,0.0,38.49,Optimal (75-90%),,0,,,0,,0.0
+EMP-1046,Employee 1046,Engineering,Junior Software Engineer,Junior,North America,2025-07-04,6,78400.0,160,87.5,4.23,0,,0.0,40.83,Optimal (75-90%),,0,,,0,,0.0
+EMP-1047,Employee 1047,Customer Success,Associate CSM,Junior,APAC,2025-07-04,6,49500.0,160,77.7,3.95,0,,188723.87,25.78,Optimal (75-90%),,74,27.03,3.99,33,15.15,266825.06
+EMP-1048,Employee 1048,Customer Success,Senior CSM,Senior,Europe,2023-07-15,30,97700.0,160,58.0,3.35,0,,496915.31,50.89,Underutilized (<75%),,73,16.44,4.44,29,13.79,718012.27
+EMP-1049,Employee 1049,Engineering,Junior Software Engineer,Junior,North America,2025-05-05,8,80500.0,160,77.7,2.91,0,,0.0,41.93,Optimal (75-90%),,0,,,0,,0.0
+EMP-1050,Employee 1050,Sales,Account Executive,Mid,APAC,2023-06-15,31,82100.0,160,81.3,3.94,0,272800.0,296519.61,42.76,Optimal (75-90%),108.69,0,,,44,18.18,332973.38
+EMP-1051,Employee 1051,Sales,Senior Account Executive,Senior,APAC,2022-06-20,43,98800.0,160,92.7,3.31,1,387200.0,487985.58,51.46,Overloaded (>90%),126.03,0,,,28,0.0,699319.5
+EMP-1052,Employee 1052,Sales,Account Executive,Mid,North America,2024-05-10,20,94100.0,160,75.1,4.01,0,325500.0,204687.1,49.01,Optimal (75-90%),62.88,0,,,33,21.21,281792.38
+EMP-1053,Employee 1053,Engineering,Junior Software Engineer,Junior,North America,2025-11-01,2,79600.0,160,90.7,2.26,1,,0.0,41.46,Overloaded (>90%),,0,,,0,,0.0
+EMP-1054,Employee 1054,Engineering,Senior Software Engineer,Senior,North America,2023-08-14,29,158200.0,160,82.7,4.25,0,,0.0,82.4,Optimal (75-90%),,0,,,0,,0.0
+EMP-1055,Employee 1055,Engineering,Senior Software Engineer,Senior,North America,2023-10-13,27,174000.0,160,80.6,4.14,0,,0.0,90.62,Optimal (75-90%),,0,,,0,,0.0
+EMP-1056,Employee 1056,Engineering,Senior Software Engineer,Senior,North America,2022-09-18,40,151000.0,160,87.4,4.27,0,,0.0,78.65,Optimal (75-90%),,0,,,0,,0.0
+EMP-1057,Employee 1057,Support,Support Specialist I,Junior,LATAM,2025-11-01,2,34700.0,160,97.3,2.57,0,,0.0,18.07,Overloaded (>90%),,78,43.59,3.95,0,,0.0
+EMP-1058,Employee 1058,Support,Support Specialist I,Junior,North America,2025-03-06,10,52700.0,160,103.1,3.37,1,,0.0,27.45,Overloaded (>90%),,83,61.45,3.46,0,,0.0
+EMP-1059,Employee 1059,Sales,Sales Team Lead,Lead,North America,2022-06-20,43,161100.0,160,83.2,3.47,0,399000.0,220227.61,83.91,Optimal (75-90%),55.19,0,,,10,0.0,318258.87
+EMP-1060,Employee 1060,Sales,Account Executive,Mid,Europe,2022-11-17,38,82100.0,160,81.3,4.09,0,291400.0,334428.26,42.76,Optimal (75-90%),114.77,0,,,29,17.24,468601.97
+EMP-1061,Employee 1061,Engineering,Software Engineer,Mid,Europe,2023-12-12,25,106800.0,160,90.0,4.03,1,,0.0,55.62,Optimal (75-90%),,0,,,0,,0.0
+EMP-1062,Employee 1062,Support,Support Specialist II,Mid,LATAM,2023-12-12,25,50900.0,160,90.8,3.36,0,,0.0,26.51,Overloaded (>90%),,80,28.75,4.12,0,,0.0
+EMP-1063,Employee 1063,Support,Senior Support Engineer,Senior,APAC,2021-08-24,53,84600.0,160,98.9,3.63,0,,0.0,44.06,Overloaded (>90%),,81,23.46,4.28,0,,0.0
+EMP-1064,Employee 1064,Engineering,Engineering Lead,Lead,Europe,2021-09-23,52,173900.0,160,69.6,4.21,0,,0.0,90.57,Underutilized (<75%),,0,,,0,,0.0
+EMP-1065,Employee 1065,Support,Support Specialist II,Mid,North America,2025-03-06,10,63800.0,160,89.2,4.58,0,,0.0,33.23,Optimal (75-90%),,88,23.86,4.08,0,,0.0
+EMP-1066,Employee 1066,Support,Support Operations Lead,Lead,LATAM,2021-09-23,52,101200.0,160,86.4,3.89,0,,0.0,52.71,Optimal (75-90%),,82,4.88,4.51,0,,0.0
+EMP-1067,Employee 1067,Support,Support Specialist I,Junior,Europe,2025-05-05,8,40200.0,160,74.1,3.72,0,,0.0,20.94,Underutilized (<75%),,79,24.05,4.1,0,,0.0
+EMP-1068,Employee 1068,Customer Success,Customer Success Manager,Mid,LATAM,2025-08-03,5,59100.0,160,93.5,4.2,0,,240001.65,30.78,Overloaded (>90%),,69,30.43,3.97,26,7.69,279807.03
+EMP-1069,Employee 1069,Sales,Senior Account Executive,Senior,North America,2022-11-17,38,133500.0,160,75.7,4.03,0,462000.0,521226.63,69.53,Optimal (75-90%),112.82,0,,,29,10.34,712562.2
+EMP-1070,Employee 1070,Support,Support Specialist I,Junior,APAC,2024-04-10,21,41800.0,160,84.7,2.8,1,,0.0,21.77,Optimal (75-90%),,76,30.26,3.95,0,,0.0
+EMP-1071,Employee 1071,Sales,Sales Development Rep,Junior,Europe,2025-02-04,11,50300.0,160,80.5,3.58,0,155100.0,106364.81,26.2,Optimal (75-90%),68.58,0,,,28,21.43,139767.39
+EMP-1072,Employee 1072,Customer Success,Customer Success Manager,Mid,North America,2024-09-07,16,94500.0,160,80.2,3.78,0,,286397.57,49.22,Optimal (75-90%),,82,21.95,4.02,25,16.0,391219.72
+EMP-1073,Employee 1073,Engineering,Engineering Lead,Lead,Europe,2022-08-19,41,175200.0,160,93.7,3.4,0,,0.0,91.25,Overloaded (>90%),,0,,,0,,0.0
+EMP-1074,Employee 1074,Sales,Account Executive,Mid,Europe,2025-08-03,5,90600.0,160,90.3,3.59,0,291400.0,282328.16,47.19,Overloaded (>90%),96.89,0,,,37,8.11,356654.67
+EMP-1075,Employee 1075,Sales,Sales Team Lead,Lead,North America,2023-10-13,27,178600.0,160,100.8,3.06,0,399000.0,198480.19,93.02,Overloaded (>90%),49.74,0,,,11,27.27,271087.18
+EMP-1076,Employee 1076,Customer Success,Senior CSM,Senior,North America,2023-06-15,31,127000.0,160,76.9,4.59,0,,395772.78,66.15,Optimal (75-90%),,88,6.82,4.53,20,5.0,411481.38
+EMP-1077,Employee 1077,Customer Success,Customer Success Manager,Mid,APAC,2024-07-09,18,80500.0,160,84.3,4.56,0,,497556.91,41.93,Optimal (75-90%),,85,21.18,4.15,31,12.9,630542.71
+EMP-1078,Employee 1078,Engineering,Senior Software Engineer,Senior,North America,2022-10-18,39,161200.0,160,108.0,3.94,1,,0.0,83.96,Overloaded (>90%),,0,,,0,,0.0
+EMP-1079,Employee 1079,Support,Support Specialist I,Junior,North America,2024-07-09,18,53500.0,160,81.3,3.92,0,,0.0,27.86,Optimal (75-90%),,76,38.16,3.96,0,,0.0
+EMP-1080,Employee 1080,Engineering,Junior Software Engineer,Junior,North America,2025-01-05,12,77500.0,160,83.2,3.67,0,,0.0,40.36,Optimal (75-90%),,0,,,0,,0.0
+EMP-1081,Employee 1081,Engineering,Senior Software Engineer,Senior,North America,2022-06-20,43,158700.0,160,66.3,3.82,0,,0.0,82.66,Underutilized (<75%),,0,,,0,,0.0
+EMP-1082,Employee 1082,Customer Success,Senior CSM,Senior,LATAM,2023-06-15,31,83900.0,160,67.2,3.64,0,,384630.21,43.7,Underutilized (<75%),,84,9.52,4.38,25,16.0,543584.27
+EMP-1083,Employee 1083,Engineering,Junior Software Engineer,Junior,APAC,2025-04-05,9,63800.0,160,70.4,3.83,0,,0.0,33.23,Underutilized (<75%),,0,,,0,,0.0
+EMP-1084,Employee 1084,Sales,Account Executive,Mid,North America,2025-09-02,4,87100.0,160,89.9,3.54,0,325500.0,198669.61,45.36,Optimal (75-90%),61.04,0,,,31,19.35,309264.75
+EMP-1085,Employee 1085,Sales,Account Executive,Mid,LATAM,2024-04-10,21,75500.0,160,99.0,2.72,0,241800.0,198295.24,39.32,Overloaded (>90%),82.01,0,,,36,33.33,368148.04
+EMP-1086,Employee 1086,Sales,Senior Account Executive,Senior,APAC,2023-09-13,28,101700.0,160,97.8,3.28,1,387200.0,349330.85,52.97,Overloaded (>90%),90.22,0,,,25,8.0,548415.58
+EMP-1087,Employee 1087,Engineering,Software Engineer,Mid,North America,2025-07-04,6,129300.0,160,78.7,3.44,0,,0.0,67.34,Optimal (75-90%),,0,,,0,,0.0
+EMP-1088,Employee 1088,Support,Support Specialist II,Mid,APAC,2024-06-09,19,63300.0,160,83.6,3.2,0,,0.0,32.97,Optimal (75-90%),,78,16.67,4.1,0,,0.0
+EMP-1089,Employee 1089,Sales,Account Executive,Mid,North America,2025-05-05,8,92500.0,160,91.0,3.57,0,325500.0,328042.3,48.18,Overloaded (>90%),100.78,0,,,30,6.67,490354.36
+EMP-1090,Employee 1090,Support,Support Specialist II,Mid,LATAM,2024-09-07,16,48600.0,160,87.9,2.99,1,,0.0,25.31,Optimal (75-90%),,78,19.23,4.05,0,,0.0
+EMP-1091,Employee 1091,Sales,Senior Account Executive,Senior,Europe,2023-09-13,28,109600.0,160,89.8,4.14,0,413600.0,311872.12,57.08,Optimal (75-90%),75.4,0,,,21,0.0,450691.56
+EMP-1092,Employee 1092,Engineering,Senior Software Engineer,Senior,Europe,2022-03-22,46,159900.0,160,93.6,4.13,0,,0.0,83.28,Overloaded (>90%),,0,,,0,,0.0
+EMP-1093,Employee 1093,Support,Support Specialist II,Mid,North America,2025-08-03,5,66000.0,160,81.8,3.71,0,,0.0,34.38,Optimal (75-90%),,85,18.82,4.06,0,,0.0
+EMP-1094,Employee 1094,Customer Success,Associate CSM,Junior,APAC,2025-05-05,8,49300.0,160,78.4,3.67,0,,170910.56,25.68,Optimal (75-90%),,87,26.44,3.93,29,27.59,231131.95
+EMP-1095,Employee 1095,Customer Success,Associate CSM,Junior,North America,2025-03-06,10,54600.0,160,84.3,4.06,0,,118917.53,28.44,Optimal (75-90%),,78,39.74,3.79,32,28.12,172551.76
+EMP-1096,Employee 1096,Support,Senior Support Engineer,Senior,North America,2022-09-18,40,97400.0,160,75.1,3.8,1,,0.0,50.73,Optimal (75-90%),,69,13.04,4.38,0,,0.0
+EMP-1097,Employee 1097,Customer Success,Senior CSM,Senior,North America,2022-04-21,45,129800.0,160,88.4,4.11,0,,469103.42,67.6,Optimal (75-90%),,80,15.0,4.36,29,3.45,597020.92
+EMP-1098,Employee 1098,Sales,Sales Development Rep,Junior,APAC,2025-01-05,12,52400.0,160,89.2,1.93,0,145200.0,99295.7,27.29,Optimal (75-90%),68.39,0,,,30,43.33,182017.07
+EMP-1099,Employee 1099,Sales,Sales Development Rep,Junior,North America,2025-11-01,2,61700.0,160,90.3,3.7,0,173200.0,60207.61,32.14,Overloaded (>90%),34.76,0,,,21,23.81,90244.92
+EMP-1100,Employee 1100,Marketing,Growth Marketing Specialist,Mid,LATAM,2024-10-07,15,61700.0,160,79.4,4.82,0,,0.0,32.14,Optimal (75-90%),,0,,,0,,0.0
+EMP-1101,Employee 1101,Marketing,Marketing Coordinator,Junior,Europe,2024-12-06,13,48900.0,160,81.2,2.93,0,,0.0,25.47,Optimal (75-90%),,0,,,0,,0.0
+EMP-1102,Employee 1102,Engineering,Senior Software Engineer,Senior,North America,2022-12-17,37,183200.0,160,77.6,3.46,0,,0.0,95.42,Optimal (75-90%),,0,,,0,,0.0
+EMP-1103,Employee 1103,Customer Success,Customer Success Manager,Mid,North America,2024-03-11,22,81800.0,160,83.0,3.77,0,,195050.11,42.6,Optimal (75-90%),,66,21.21,4.15,30,20.0,288283.79
+EMP-1104,Employee 1104,Marketing,Marketing Coordinator,Junior,North America,2025-11-01,2,60400.0,160,90.5,3.24,0,,0.0,31.46,Overloaded (>90%),,0,,,0,,0.0
+EMP-1105,Employee 1105,Engineering,Engineering Lead,Lead,Europe,2021-06-25,55,203500.0,160,65.5,4.12,0,,0.0,105.99,Underutilized (<75%),,0,,,0,,0.0
+EMP-1106,Employee 1106,Engineering,Junior Software Engineer,Junior,North America,2024-12-06,13,63700.0,160,66.7,3.62,0,,0.0,33.18,Underutilized (<75%),,0,,,0,,0.0
+EMP-1107,Employee 1107,Support,Support Specialist II,Mid,North America,2023-10-13,27,71100.0,160,85.4,4.1,0,,0.0,37.03,Optimal (75-90%),,77,18.18,4.12,0,,0.0
+EMP-1108,Employee 1108,Customer Success,Associate CSM,Junior,APAC,2023-11-12,26,51700.0,160,79.0,3.63,0,,94042.89,26.93,Optimal (75-90%),,79,32.91,3.97,22,13.64,124161.31
+EMP-1109,Employee 1109,Sales,Sales Development Rep,Junior,North America,2025-02-04,11,67100.0,160,93.8,3.42,1,173200.0,115312.98,34.95,Overloaded (>90%),66.58,0,,,32,15.62,180816.36
+EMP-1110,Employee 1110,Marketing,Marketing Coordinator,Junior,APAC,2025-07-04,6,47900.0,160,80.0,3.63,0,,0.0,24.95,Optimal (75-90%),,0,,,0,,0.0
+EMP-1111,Employee 1111,Support,Support Specialist I,Junior,LATAM,2025-07-04,6,37800.0,160,89.6,2.81,1,,0.0,19.69,Optimal (75-90%),,81,39.51,3.89,0,,0.0
+EMP-1112,Employee 1112,Sales,Sales Development Rep,Junior,APAC,2025-08-03,5,55700.0,160,76.1,2.92,1,145200.0,124710.57,29.01,Optimal (75-90%),85.89,0,,,35,28.57,203878.02
+EMP-1113,Employee 1113,Customer Success,Associate CSM,Junior,Europe,2025-06-04,7,49000.0,160,85.9,3.63,0,,100748.68,25.52,Optimal (75-90%),,89,42.7,3.79,35,25.71,148304.17
+EMP-1114,Employee 1114,Support,Support Specialist II,Mid,APAC,2023-12-12,25,59700.0,160,70.0,3.46,0,,0.0,31.09,Underutilized (<75%),,68,22.06,4.01,0,,0.0
+EMP-1115,Employee 1115,Sales,Senior Account Executive,Senior,North America,2022-11-17,38,133900.0,160,95.9,4.47,0,462000.0,455320.86,69.74,Overloaded (>90%),98.55,0,,,20,0.0,537625.04
+EMP-1116,Employee 1116,Engineering,Software Engineer,Mid,North America,2024-08-08,17,114600.0,160,79.0,3.65,0,,0.0,59.69,Optimal (75-90%),,0,,,0,,0.0
+EMP-1117,Employee 1117,Engineering,Software Engineer,Mid,North America,2024-09-07,16,137200.0,160,90.4,3.15,0,,0.0,71.46,Overloaded (>90%),,0,,,0,,0.0
+EMP-1118,Employee 1118,Engineering,Software Engineer,Mid,Europe,2023-09-13,28,116100.0,160,76.8,3.2,0,,0.0,60.47,Optimal (75-90%),,0,,,0,,0.0
+EMP-1119,Employee 1119,Support,Senior Support Engineer,Senior,APAC,2022-07-20,42,86200.0,160,90.2,3.2,0,,0.0,44.9,Overloaded (>90%),,66,10.61,4.42,0,,0.0
+EMP-1120,Employee 1120,Support,Senior Support Engineer,Senior,Europe,2022-11-17,38,86000.0,160,72.9,4.62,0,,0.0,44.79,Underutilized (<75%),,74,14.86,4.36,0,,0.0
+EMP-1121,Employee 1121,Support,Support Specialist I,Junior,APAC,2024-12-06,13,39300.0,160,90.2,3.37,1,,0.0,20.47,Overloaded (>90%),,66,45.45,3.7,0,,0.0
+EMP-1122,Employee 1122,Support,Support Specialist I,Junior,North America,2025-08-03,5,52700.0,160,79.9,3.42,0,,0.0,27.45,Optimal (75-90%),,93,26.88,3.98,0,,0.0
+EMP-1123,Employee 1123,Sales,Sales Development Rep,Junior,APAC,2024-11-06,14,55500.0,160,85.3,3.35,1,145200.0,99343.54,28.91,Optimal (75-90%),68.42,0,,,28,42.86,160792.63
+EMP-1124,Employee 1124,Customer Success,Associate CSM,Junior,North America,2025-06-04,7,64700.0,160,71.3,3.57,0,,82186.69,33.7,Underutilized (<75%),,71,22.54,4.06,20,25.0,103111.57
+EMP-1125,Employee 1125,Sales,Account Executive,Mid,North America,2022-02-20,47,102200.0,160,103.6,3.43,1,325500.0,242210.11,53.23,Overloaded (>90%),74.41,0,,,34,14.71,373970.01
+EMP-1126,Employee 1126,Support,Support Specialist II,Mid,Europe,2023-12-12,25,60400.0,160,91.0,3.44,1,,0.0,31.46,Overloaded (>90%),,64,25.0,4.02,0,,0.0
+EMP-1127,Employee 1127,Customer Success,Associate CSM,Junior,LATAM,2025-11-01,2,41000.0,160,77.4,3.14,0,,52509.74,21.35,Optimal (75-90%),,57,33.33,3.84,24,33.33,88955.29
+EMP-1128,Employee 1128,Sales,Account Executive,Mid,Europe,2023-08-14,29,86900.0,160,83.8,4.29,0,291400.0,294388.6,45.26,Optimal (75-90%),101.03,0,,,31,16.13,369115.48
+EMP-1129,Employee 1129,Sales,Account Executive,Mid,North America,2023-11-12,26,103100.0,160,101.8,3.89,0,325500.0,177359.96,53.7,Overloaded (>90%),54.49,0,,,33,24.24,199913.76
+EMP-1130,Employee 1130,Support,Support Specialist I,Junior,Europe,2024-10-07,15,45600.0,160,75.6,3.81,0,,0.0,23.75,Optimal (75-90%),,70,40.0,3.71,0,,0.0
+EMP-1131,Employee 1131,Sales,Senior Account Executive,Senior,North America,2023-07-15,30,128500.0,160,94.0,4.62,0,462000.0,412454.17,66.93,Overloaded (>90%),89.28,0,,,20,0.0,467849.27
+EMP-1132,Employee 1132,Marketing,Marketing Coordinator,Junior,APAC,2025-11-01,2,52200.0,160,81.0,3.49,1,,0.0,27.19,Optimal (75-90%),,0,,,0,,0.0
+EMP-1133,Employee 1133,Support,Support Operations Lead,Lead,Europe,2022-01-21,48,113900.0,160,76.6,4.23,1,,0.0,59.32,Optimal (75-90%),,81,4.94,4.57,0,,0.0
+EMP-1134,Employee 1134,Customer Success,Associate CSM,Junior,North America,2025-10-02,3,62100.0,160,78.3,3.31,0,,93715.85,32.34,Optimal (75-90%),,75,41.33,3.93,25,40.0,133652.13
+EMP-1135,Employee 1135,Support,Senior Support Engineer,Senior,North America,2022-12-17,37,89700.0,160,66.1,3.39,0,,0.0,46.72,Underutilized (<75%),,84,9.52,4.38,0,,0.0
+EMP-1136,Employee 1136,Sales,Sales Team Lead,Lead,North America,2022-04-21,45,155700.0,160,84.4,4.67,0,399000.0,309099.38,81.09,Optimal (75-90%),77.47,0,,,17,5.88,369306.3
+EMP-1137,Employee 1137,Marketing,Marketing Lead,Lead,LATAM,2021-09-23,52,113100.0,160,80.0,4.89,0,,0.0,58.91,Optimal (75-90%),,0,,,0,,0.0
+EMP-1138,Employee 1138,Support,Senior Support Engineer,Senior,North America,2024-06-09,19,90900.0,160,86.1,4.21,1,,0.0,47.34,Optimal (75-90%),,84,9.52,4.38,0,,0.0
+EMP-1139,Employee 1139,Engineering,Senior Software Engineer,Senior,APAC,2023-03-17,34,131100.0,160,89.8,3.95,0,,0.0,68.28,Optimal (75-90%),,0,,,0,,0.0
+EMP-1140,Employee 1140,Sales,Senior Account Executive,Senior,Europe,2022-09-18,40,120500.0,160,92.6,3.91,0,413600.0,529481.59,62.76,Overloaded (>90%),128.02,0,,,35,17.14,637410.95
+EMP-1141,Employee 1141,Support,Senior Support Engineer,Senior,Europe,2021-10-23,51,92600.0,160,72.5,3.23,0,,0.0,48.23,Underutilized (<75%),,74,10.81,4.47,0,,0.0
+EMP-1142,Employee 1142,Support,Support Specialist I,Junior,North America,2025-06-04,7,51500.0,160,76.6,3.0,0,,0.0,26.82,Optimal (75-90%),,82,32.93,4.04,0,,0.0
+EMP-1143,Employee 1143,Marketing,Growth Marketing Specialist,Mid,LATAM,2022-11-17,38,57700.0,160,80.5,3.05,0,,0.0,30.05,Optimal (75-90%),,0,,,0,,0.0
+EMP-1144,Employee 1144,Support,Support Specialist II,Mid,North America,2024-05-10,20,69600.0,160,89.2,2.82,0,,0.0,36.25,Optimal (75-90%),,83,18.07,3.94,0,,0.0
+EMP-1145,Employee 1145,Support,Senior Support Engineer,Senior,Europe,2022-10-18,39,82400.0,160,90.0,3.16,0,,0.0,42.92,Optimal (75-90%),,70,8.57,4.44,0,,0.0
+EMP-1146,Employee 1146,Customer Success,Customer Success Manager,Mid,Europe,2024-11-06,14,71900.0,160,83.9,2.93,0,,196474.73,37.45,Optimal (75-90%),,72,16.67,4.14,33,27.27,313063.03
+EMP-1147,Employee 1147,Customer Success,Customer Success Manager,Mid,Europe,2023-12-12,25,73600.0,160,82.7,4.45,0,,421553.42,38.33,Optimal (75-90%),,82,14.63,4.18,36,22.22,446895.88
+EMP-1148,Employee 1148,Support,Senior Support Engineer,Senior,LATAM,2023-02-15,35,65400.0,160,104.4,4.52,1,,0.0,34.06,Overloaded (>90%),,78,34.62,3.96,0,,0.0
+EMP-1149,Employee 1149,Support,Support Specialist II,Mid,North America,2024-12-06,13,66700.0,160,79.9,2.96,0,,0.0,34.74,Optimal (75-90%),,76,17.11,4.2,0,,0.0
+EMP-1150,Employee 1150,Sales,Sales Development Rep,Junior,Europe,2024-12-06,13,51600.0,160,79.8,3.1,0,155100.0,114638.86,26.88,Optimal (75-90%),73.91,0,,,25,20.0,139431.38
+EMP-1151,Employee 1151,Engineering,Software Engineer,Mid,North America,2024-11-06,14,122800.0,160,86.8,4.11,0,,0.0,63.96,Optimal (75-90%),,0,,,0,,0.0
+EMP-1152,Employee 1152,Marketing,Growth Marketing Specialist,Mid,Europe,2024-05-10,20,83200.0,160,58.8,2.93,1,,0.0,43.33,Underutilized (<75%),,0,,,0,,0.0
+EMP-1153,Employee 1153,Sales,Sales Development Rep,Junior,North America,2025-11-01,2,57500.0,160,98.6,3.08,0,173200.0,112520.3,29.95,Overloaded (>90%),64.97,0,,,37,27.03,190375.09
+EMP-1154,Employee 1154,Support,Support Specialist II,Mid,North America,2023-12-12,25,77600.0,160,81.4,3.92,0,,0.0,40.42,Optimal (75-90%),,79,15.19,4.34,0,,0.0
+EMP-1155,Employee 1155,Sales,Account Executive,Mid,North America,2024-09-07,16,95700.0,160,95.4,3.36,0,325500.0,292279.69,49.84,Overloaded (>90%),89.79,0,,,42,19.05,413901.03
+EMP-1156,Employee 1156,Engineering,Software Engineer,Mid,North America,2025-02-04,11,126200.0,160,62.3,3.69,0,,0.0,65.73,Underutilized (<75%),,0,,,0,,0.0
+EMP-1157,Employee 1157,Customer Success,Customer Success Manager,Mid,North America,2024-11-06,14,81400.0,160,89.4,3.97,0,,277727.2,42.4,Optimal (75-90%),,76,27.63,3.99,25,8.0,352825.53
+EMP-1158,Employee 1158,Support,Senior Support Engineer,Senior,Europe,2021-12-22,49,87800.0,160,102.0,3.22,1,,0.0,45.73,Overloaded (>90%),,93,19.35,4.32,0,,0.0
+EMP-1159,Employee 1159,Engineering,Software Engineer,Mid,Europe,2024-03-11,22,122600.0,160,66.8,3.56,0,,0.0,63.85,Underutilized (<75%),,0,,,0,,0.0
+EMP-1160,Employee 1160,Engineering,Engineering Lead,Lead,North America,2021-01-26,60,211600.0,160,72.4,4.16,0,,0.0,110.21,Underutilized (<75%),,0,,,0,,0.0

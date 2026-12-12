@@ -1,0 +1,161 @@
+employee_id,department,job_title,job_level,utilization_pct,performance_rating,attrition_flag,predicted_attrition_prob
+EMP-1001,Engineering,Junior Software Engineer,Junior,60.3,2.87,1,0.514
+EMP-1002,Support,Support Operations Lead,Lead,96.5,3.15,0,0.677
+EMP-1003,Engineering,Junior Software Engineer,Junior,81.8,3.77,0,0.28
+EMP-1004,Engineering,Junior Software Engineer,Junior,80.1,4.8,0,0.318
+EMP-1005,Sales,Account Executive,Mid,95.5,3.62,0,0.504
+EMP-1006,Marketing,Growth Marketing Specialist,Mid,75.9,4.0,0,0.309
+EMP-1007,Engineering,Senior Software Engineer,Senior,84.3,3.69,0,0.233
+EMP-1008,Engineering,Senior Software Engineer,Senior,61.1,3.07,0,0.309
+EMP-1009,Sales,Account Executive,Mid,75.7,2.11,0,0.515
+EMP-1010,Support,Support Operations Lead,Lead,80.7,4.24,0,0.164
+EMP-1011,Customer Success,Customer Success Manager,Mid,83.2,4.06,0,0.146
+EMP-1012,Marketing,Growth Marketing Specialist,Mid,92.5,4.5,0,0.446
+EMP-1013,Support,Support Specialist I,Junior,84.2,4.18,0,0.616
+EMP-1014,Engineering,Engineering Lead,Lead,82.5,4.81,0,0.129
+EMP-1015,Support,Support Specialist I,Junior,90.3,2.64,1,0.724
+EMP-1016,Sales,Sales Development Rep,Junior,63.3,3.04,0,0.567
+EMP-1017,Support,Support Specialist II,Mid,88.3,3.52,0,0.425
+EMP-1018,Sales,Sales Team Lead,Lead,92.7,4.34,0,0.3
+EMP-1019,Engineering,Engineering Lead,Lead,99.3,3.6,0,0.332
+EMP-1020,Support,Senior Support Engineer,Senior,74.2,3.39,0,0.483
+EMP-1021,Engineering,Engineering Lead,Lead,72.7,4.47,0,0.079
+EMP-1022,Customer Success,Head of Customer Success,Lead,85.2,4.1,0,0.195
+EMP-1023,Marketing,Growth Marketing Specialist,Mid,75.5,3.75,0,0.342
+EMP-1024,Marketing,Growth Marketing Specialist,Mid,81.6,3.84,0,0.329
+EMP-1025,Engineering,Senior Software Engineer,Senior,69.8,4.22,0,0.229
+EMP-1026,Sales,Senior Account Executive,Senior,88.2,4.69,0,0.346
+EMP-1027,Support,Support Specialist II,Mid,74.3,2.98,0,0.433
+EMP-1028,Sales,Sales Development Rep,Junior,88.3,2.53,1,0.623
+EMP-1029,Sales,Senior Account Executive,Senior,80.0,3.52,0,0.38
+EMP-1030,Engineering,Software Engineer,Mid,68.0,3.93,0,0.149
+EMP-1031,Engineering,Engineering Lead,Lead,84.2,3.58,0,0.187
+EMP-1032,Marketing,Marketing Coordinator,Junior,74.2,4.2,0,0.406
+EMP-1033,Customer Success,Associate CSM,Junior,74.1,3.69,0,0.202
+EMP-1034,Customer Success,Senior CSM,Senior,70.1,2.6,0,0.388
+EMP-1035,Support,Support Specialist I,Junior,67.6,3.29,1,0.518
+EMP-1036,Sales,Sales Development Rep,Junior,91.5,3.72,0,0.521
+EMP-1037,Sales,Account Executive,Mid,91.6,3.47,1,0.532
+EMP-1038,Support,Senior Support Engineer,Senior,73.9,2.95,0,0.552
+EMP-1039,Sales,Sales Development Rep,Junior,84.3,4.32,1,0.243
+EMP-1040,Engineering,Software Engineer,Mid,75.7,3.74,0,0.34
+EMP-1041,Support,Senior Support Engineer,Senior,85.8,3.38,0,0.666
+EMP-1042,Engineering,Engineering Lead,Lead,64.7,4.25,0,0.168
+EMP-1043,Engineering,Software Engineer,Mid,86.6,3.28,0,0.424
+EMP-1044,Customer Success,Associate CSM,Junior,102.6,3.32,0,0.58
+EMP-1045,Engineering,Junior Software Engineer,Junior,85.9,4.1,0,0.481
+EMP-1046,Engineering,Junior Software Engineer,Junior,87.5,4.23,0,0.463
+EMP-1047,Customer Success,Associate CSM,Junior,77.7,3.95,0,0.201
+EMP-1048,Customer Success,Senior CSM,Senior,58.0,3.35,0,0.334
+EMP-1049,Engineering,Junior Software Engineer,Junior,77.7,2.91,0,0.549
+EMP-1050,Sales,Account Executive,Mid,81.3,3.94,0,0.245
+EMP-1051,Sales,Senior Account Executive,Senior,92.7,3.31,1,0.668
+EMP-1052,Sales,Account Executive,Mid,75.1,4.01,0,0.257
+EMP-1053,Engineering,Junior Software Engineer,Junior,90.7,2.26,1,0.591
+EMP-1054,Engineering,Senior Software Engineer,Senior,82.7,4.25,0,0.177
+EMP-1055,Engineering,Senior Software Engineer,Senior,80.6,4.14,0,0.207
+EMP-1056,Engineering,Senior Software Engineer,Senior,87.4,4.27,0,0.307
+EMP-1057,Support,Support Specialist I,Junior,97.3,2.57,0,0.882
+EMP-1058,Support,Support Specialist I,Junior,103.1,3.37,1,0.573
+EMP-1059,Sales,Sales Team Lead,Lead,83.2,3.47,0,0.3
+EMP-1060,Sales,Account Executive,Mid,81.3,4.09,0,0.294
+EMP-1061,Engineering,Software Engineer,Mid,90.0,4.03,1,0.267
+EMP-1062,Support,Support Specialist II,Mid,90.8,3.36,0,0.757
+EMP-1063,Support,Senior Support Engineer,Senior,98.9,3.63,0,0.543
+EMP-1064,Engineering,Engineering Lead,Lead,69.6,4.21,0,0.164
+EMP-1065,Support,Support Specialist II,Mid,89.2,4.58,0,0.497
+EMP-1066,Support,Support Operations Lead,Lead,86.4,3.89,0,0.546
+EMP-1067,Support,Support Specialist I,Junior,74.1,3.72,0,0.409
+EMP-1068,Customer Success,Customer Success Manager,Mid,93.5,4.2,0,0.397
+EMP-1069,Sales,Senior Account Executive,Senior,75.7,4.03,0,0.23
+EMP-1070,Support,Support Specialist I,Junior,84.7,2.8,1,0.666
+EMP-1071,Sales,Sales Development Rep,Junior,80.5,3.58,0,0.317
+EMP-1072,Customer Success,Customer Success Manager,Mid,80.2,3.78,0,0.196
+EMP-1073,Engineering,Engineering Lead,Lead,93.7,3.4,0,0.4
+EMP-1074,Sales,Account Executive,Mid,90.3,3.59,0,0.488
+EMP-1075,Sales,Sales Team Lead,Lead,100.8,3.06,0,0.388
+EMP-1076,Customer Success,Senior CSM,Senior,76.9,4.59,0,0.196
+EMP-1077,Customer Success,Customer Success Manager,Mid,84.3,4.56,0,0.182
+EMP-1078,Engineering,Senior Software Engineer,Senior,108.0,3.94,1,0.186
+EMP-1079,Support,Support Specialist I,Junior,81.3,3.92,0,0.376
+EMP-1080,Engineering,Junior Software Engineer,Junior,83.2,3.67,0,0.231
+EMP-1081,Engineering,Senior Software Engineer,Senior,66.3,3.82,0,0.245
+EMP-1082,Customer Success,Senior CSM,Senior,67.2,3.64,0,0.23
+EMP-1083,Engineering,Junior Software Engineer,Junior,70.4,3.83,0,0.299
+EMP-1084,Sales,Account Executive,Mid,89.9,3.54,0,0.341
+EMP-1085,Sales,Account Executive,Mid,99.0,2.72,0,0.592
+EMP-1086,Sales,Senior Account Executive,Senior,97.8,3.28,1,0.659
+EMP-1087,Engineering,Software Engineer,Mid,78.7,3.44,0,0.263
+EMP-1088,Support,Support Specialist II,Mid,83.6,3.2,0,0.468
+EMP-1089,Sales,Account Executive,Mid,91.0,3.57,0,0.37
+EMP-1090,Support,Support Specialist II,Mid,87.9,2.99,1,0.583
+EMP-1091,Sales,Senior Account Executive,Senior,89.8,4.14,0,0.453
+EMP-1092,Engineering,Senior Software Engineer,Senior,93.6,4.13,0,0.465
+EMP-1093,Support,Support Specialist II,Mid,81.8,3.71,0,0.381
+EMP-1094,Customer Success,Associate CSM,Junior,78.4,3.67,0,0.179
+EMP-1095,Customer Success,Associate CSM,Junior,84.3,4.06,0,0.16
+EMP-1096,Support,Senior Support Engineer,Senior,75.1,3.8,1,0.359
+EMP-1097,Customer Success,Senior CSM,Senior,88.4,4.11,0,0.178
+EMP-1098,Sales,Sales Development Rep,Junior,89.2,1.93,0,0.801
+EMP-1099,Sales,Sales Development Rep,Junior,90.3,3.7,0,0.548
+EMP-1100,Marketing,Growth Marketing Specialist,Mid,79.4,4.82,0,0.175
+EMP-1101,Marketing,Marketing Coordinator,Junior,81.2,2.93,0,0.53
+EMP-1102,Engineering,Senior Software Engineer,Senior,77.6,3.46,0,0.198
+EMP-1103,Customer Success,Customer Success Manager,Mid,83.0,3.77,0,0.115
+EMP-1104,Marketing,Marketing Coordinator,Junior,90.5,3.24,0,0.794
+EMP-1105,Engineering,Engineering Lead,Lead,65.5,4.12,0,0.189
+EMP-1106,Engineering,Junior Software Engineer,Junior,66.7,3.62,0,0.316
+EMP-1107,Support,Support Specialist II,Mid,85.4,4.1,0,0.335
+EMP-1108,Customer Success,Associate CSM,Junior,79.0,3.63,0,0.223
+EMP-1109,Sales,Sales Development Rep,Junior,93.8,3.42,1,0.611
+EMP-1110,Marketing,Marketing Coordinator,Junior,80.0,3.63,0,0.442
+EMP-1111,Support,Support Specialist I,Junior,89.6,2.81,1,0.709
+EMP-1112,Sales,Sales Development Rep,Junior,76.1,2.92,1,0.556
+EMP-1113,Customer Success,Associate CSM,Junior,85.9,3.63,0,0.263
+EMP-1114,Support,Support Specialist II,Mid,70.0,3.46,0,0.572
+EMP-1115,Sales,Senior Account Executive,Senior,95.9,4.47,0,0.412
+EMP-1116,Engineering,Software Engineer,Mid,79.0,3.65,0,0.127
+EMP-1117,Engineering,Software Engineer,Mid,90.4,3.15,0,0.45
+EMP-1118,Engineering,Software Engineer,Mid,76.8,3.2,0,0.269
+EMP-1119,Support,Senior Support Engineer,Senior,90.2,3.2,0,0.65
+EMP-1120,Support,Senior Support Engineer,Senior,72.9,4.62,0,0.44
+EMP-1121,Support,Support Specialist I,Junior,90.2,3.37,1,0.672
+EMP-1122,Support,Support Specialist I,Junior,79.9,3.42,0,0.53
+EMP-1123,Sales,Sales Development Rep,Junior,85.3,3.35,1,0.654
+EMP-1124,Customer Success,Associate CSM,Junior,71.3,3.57,0,0.156
+EMP-1125,Sales,Account Executive,Mid,103.6,3.43,1,0.514
+EMP-1126,Support,Support Specialist II,Mid,91.0,3.44,1,0.565
+EMP-1127,Customer Success,Associate CSM,Junior,77.4,3.14,0,0.49
+EMP-1128,Sales,Account Executive,Mid,83.8,4.29,0,0.272
+EMP-1129,Sales,Account Executive,Mid,101.8,3.89,0,0.369
+EMP-1130,Support,Support Specialist I,Junior,75.6,3.81,0,0.402
+EMP-1131,Sales,Senior Account Executive,Senior,94.0,4.62,0,0.315
+EMP-1132,Marketing,Marketing Coordinator,Junior,81.0,3.49,1,0.527
+EMP-1133,Support,Support Operations Lead,Lead,76.6,4.23,1,0.188
+EMP-1134,Customer Success,Associate CSM,Junior,78.3,3.31,0,0.361
+EMP-1135,Support,Senior Support Engineer,Senior,66.1,3.39,0,0.552
+EMP-1136,Sales,Sales Team Lead,Lead,84.4,4.67,0,0.192
+EMP-1137,Marketing,Marketing Lead,Lead,80.0,4.89,0,0.154
+EMP-1138,Support,Senior Support Engineer,Senior,86.1,4.21,1,0.263
+EMP-1139,Engineering,Senior Software Engineer,Senior,89.8,3.95,0,0.313
+EMP-1140,Sales,Senior Account Executive,Senior,92.6,3.91,0,0.225
+EMP-1141,Support,Senior Support Engineer,Senior,72.5,3.23,0,0.542
+EMP-1142,Support,Support Specialist I,Junior,76.6,3.0,0,0.605
+EMP-1143,Marketing,Growth Marketing Specialist,Mid,80.5,3.05,0,0.355
+EMP-1144,Support,Support Specialist II,Mid,89.2,2.82,0,0.605
+EMP-1145,Support,Senior Support Engineer,Senior,90.0,3.16,0,0.621
+EMP-1146,Customer Success,Customer Success Manager,Mid,83.9,2.93,0,0.299
+EMP-1147,Customer Success,Customer Success Manager,Mid,82.7,4.45,0,0.18
+EMP-1148,Support,Senior Support Engineer,Senior,104.4,4.52,1,0.512
+EMP-1149,Support,Support Specialist II,Mid,79.9,2.96,0,0.446
+EMP-1150,Sales,Sales Development Rep,Junior,79.8,3.1,0,0.537
+EMP-1151,Engineering,Software Engineer,Mid,86.8,4.11,0,0.209
+EMP-1152,Marketing,Growth Marketing Specialist,Mid,58.8,2.93,1,0.277
+EMP-1153,Sales,Sales Development Rep,Junior,98.6,3.08,0,0.704
+EMP-1154,Support,Support Specialist II,Mid,81.4,3.92,0,0.333
+EMP-1155,Sales,Account Executive,Mid,95.4,3.36,0,0.627
+EMP-1156,Engineering,Software Engineer,Mid,62.3,3.69,0,0.114
+EMP-1157,Customer Success,Customer Success Manager,Mid,89.4,3.97,0,0.202
+EMP-1158,Support,Senior Support Engineer,Senior,102.0,3.22,1,0.447
+EMP-1159,Engineering,Software Engineer,Mid,66.8,3.56,0,0.24
+EMP-1160,Engineering,Engineering Lead,Lead,72.4,4.16,0,0.165

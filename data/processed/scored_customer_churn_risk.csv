@@ -1,0 +1,1701 @@
+customer_id,company_name,plan_tier,region,avg_monthly_mrr_usd,sla_breaches,avg_csat,nps_score,is_churned,predicted_churn_prob,churn_risk_tier
+CUST-20001,Account_20001_Logistics,Starter,North America,273.95,2,4.0,23.0,0,0.781,High Risk
+CUST-20002,Account_20002_Media,Starter,APAC,271.67,0,4.0,21.0,0,0.629,Medium Risk
+CUST-20003,Account_20003_Logistics,Growth,LATAM,995.38,0,4.67,-21.0,0,0.697,High Risk
+CUST-20004,Account_20004_Logistics,Starter,Europe,279.41,1,4.67,14.0,1,0.803,High Risk
+CUST-20005,Account_20005_E-Commerce,Growth,North America,1030.34,0,4.25,12.0,0,0.321,Low Risk
+CUST-20006,Account_20006_Healthcare,Starter,APAC,237.95,0,4.17,75.0,0,0.193,Low Risk
+CUST-20007,Account_20007_Media,Starter,North America,245.37,2,3.33,62.0,1,0.499,Medium Risk
+CUST-20008,Account_20008_Logistics,Starter,Europe,246.07,1,3.5,73.0,0,0.527,Medium Risk
+CUST-20009,Account_20009_Logistics,Starter,Europe,228.29,0,4.12,50.0,0,0.213,Low Risk
+CUST-20010,Account_20010_Media,Starter,LATAM,257.03,1,4.67,34.0,0,0.63,Medium Risk
+CUST-20011,Account_20011_E-Commerce,Enterprise,LATAM,3411.99,1,4.5,-6.0,0,0.559,Medium Risk
+CUST-20012,Account_20012_Media,Starter,North America,294.48,0,4.12,30.0,0,0.378,Medium Risk
+CUST-20013,Account_20013_SaaS,Enterprise,North America,3624.63,1,4.12,91.0,0,0.077,Low Risk
+CUST-20014,Account_20014_Healthcare,Enterprise,APAC,3036.74,2,4.14,56.0,0,0.205,Low Risk
+CUST-20015,Account_20015_Healthcare,Growth,LATAM,843.8,1,4.0,33.0,0,0.665,High Risk
+CUST-20016,Account_20016_Media,Starter,APAC,239.83,0,4.12,51.0,0,0.464,Medium Risk
+CUST-20017,Account_20017_FinTech,Enterprise,Europe,3311.33,1,4.2,48.0,0,0.465,Medium Risk
+CUST-20018,Account_20018_SaaS,Growth,LATAM,948.08,0,5.0,66.0,0,0.146,Low Risk
+CUST-20019,Account_20019_Logistics,Starter,North America,278.68,0,5.0,74.0,0,0.282,Low Risk
+CUST-20020,Account_20020_SaaS,Growth,Europe,903.89,1,4.0,15.0,1,0.29,Low Risk
+CUST-20021,Account_20021_Media,Growth,Europe,886.79,0,3.5,49.0,0,0.326,Low Risk
+CUST-20022,Account_20022_Logistics,Starter,Europe,237.94,0,5.0,34.0,0,0.202,Low Risk
+CUST-20023,Account_20023_Media,Growth,APAC,832.09,0,4.5,60.0,0,0.108,Low Risk
+CUST-20024,Account_20024_Logistics,Enterprise,Europe,2826.99,2,2.5,1.0,0,0.638,Medium Risk
+CUST-20025,Account_20025_Healthcare,Starter,APAC,282.36,0,4.25,8.0,0,0.503,Medium Risk
+CUST-20026,Account_20026_E-Commerce,Starter,North America,275.16,0,4.25,60.0,0,0.339,Low Risk
+CUST-20027,Account_20027_E-Commerce,Starter,Europe,272.57,0,5.0,1.0,0,0.611,Medium Risk
+CUST-20028,Account_20028_E-Commerce,Growth,APAC,876.66,0,4.5,32.0,0,0.302,Low Risk
+CUST-20029,Account_20029_E-Commerce,Starter,North America,280.11,2,4.33,-5.0,0,0.695,High Risk
+CUST-20030,Account_20030_Healthcare,Growth,North America,983.19,2,3.5,35.0,0,0.384,Medium Risk
+CUST-20031,Account_20031_SaaS,Growth,LATAM,968.47,0,5.0,42.0,0,0.261,Low Risk
+CUST-20032,Account_20032_SaaS,Growth,Europe,909.37,2,3.8,47.0,0,0.19,Low Risk
+CUST-20033,Account_20033_SaaS,Starter,North America,258.45,0,4.0,57.0,0,0.294,Low Risk
+CUST-20034,Account_20034_SaaS,Starter,North America,270.78,0,4.0,58.0,0,0.516,Medium Risk
+CUST-20035,Account_20035_E-Commerce,Enterprise,North America,2944.72,0,5.0,35.0,0,0.154,Low Risk
+CUST-20036,Account_20036_SaaS,Starter,North America,227.93,0,4.5,36.0,0,0.285,Low Risk
+CUST-20037,Account_20037_E-Commerce,Enterprise,Europe,3344.29,1,4.33,13.0,0,0.243,Low Risk
+CUST-20038,Account_20038_Logistics,Starter,North America,281.23,0,5.0,37.0,0,0.406,Medium Risk
+CUST-20039,Account_20039_FinTech,Starter,North America,327.41,2,4.25,-13.0,0,0.908,High Risk
+CUST-20040,Account_20040_E-Commerce,Starter,North America,275.05,0,4.25,45.0,1,0.339,Low Risk
+CUST-20041,Account_20041_Media,Enterprise,North America,3275.4,2,3.33,48.0,0,0.235,Low Risk
+CUST-20042,Account_20042_Logistics,Starter,APAC,249.84,0,4.5,3.0,0,0.678,High Risk
+CUST-20043,Account_20043_FinTech,Growth,Europe,977.69,2,4.0,48.0,1,0.55,Medium Risk
+CUST-20044,Account_20044_Logistics,Growth,APAC,839.14,2,3.75,69.0,0,0.376,Medium Risk
+CUST-20045,Account_20045_SaaS,Growth,North America,877.87,1,4.0,48.0,0,0.376,Medium Risk
+CUST-20046,Account_20046_FinTech,Growth,LATAM,886.16,0,4.0,28.0,0,0.445,Medium Risk
+CUST-20047,Account_20047_Logistics,Enterprise,North America,3122.46,0,4.5,37.0,0,0.03,Low Risk
+CUST-20048,Account_20048_Media,Growth,North America,794.31,0,5.0,74.0,0,0.072,Low Risk
+CUST-20049,Account_20049_SaaS,Starter,North America,320.75,1,2.0,35.0,1,0.846,High Risk
+CUST-20050,Account_20050_E-Commerce,Growth,APAC,1204.75,0,5.0,49.0,0,0.273,Low Risk
+CUST-20051,Account_20051_Healthcare,Growth,LATAM,1033.37,2,4.0,84.0,0,0.365,Medium Risk
+CUST-20052,Account_20052_Media,Growth,APAC,931.49,0,5.0,41.0,0,0.089,Low Risk
+CUST-20053,Account_20053_E-Commerce,Starter,North America,341.36,4,3.2,17.0,1,0.894,High Risk
+CUST-20054,Account_20054_Healthcare,Growth,Europe,852.76,2,3.5,89.0,0,0.182,Low Risk
+CUST-20055,Account_20055_SaaS,Starter,Europe,220.79,0,5.0,68.0,0,0.145,Low Risk
+CUST-20056,Account_20056_E-Commerce,Starter,APAC,248.83,0,4.5,32.0,0,0.25,Low Risk
+CUST-20057,Account_20057_Healthcare,Growth,North America,769.51,1,3.75,26.0,1,0.328,Low Risk
+CUST-20058,Account_20058_Healthcare,Starter,North America,256.1,0,4.0,38.0,0,0.446,Medium Risk
+CUST-20059,Account_20059_Logistics,Growth,Europe,931.73,0,4.29,-5.0,1,0.611,Medium Risk
+CUST-20060,Account_20060_SaaS,Starter,APAC,260.28,1,3.67,-11.0,0,0.871,High Risk
+CUST-20061,Account_20061_Logistics,Starter,North America,251.69,0,4.6,4.0,1,0.704,High Risk
+CUST-20062,Account_20062_Healthcare,Enterprise,North America,3384.22,0,4.5,14.0,0,0.107,Low Risk
+CUST-20063,Account_20063_Healthcare,Growth,LATAM,885.04,0,4.0,50.0,0,0.394,Medium Risk
+CUST-20064,Account_20064_FinTech,Enterprise,Europe,3176.47,0,4.0,59.0,0,0.054,Low Risk
+CUST-20065,Account_20065_E-Commerce,Starter,APAC,286.59,0,4.0,17.0,1,0.567,Medium Risk
+CUST-20066,Account_20066_Logistics,Growth,Europe,989.13,1,4.0,49.0,0,0.575,Medium Risk
+CUST-20067,Account_20067_FinTech,Enterprise,North America,3487.74,0,4.33,26.0,0,0.159,Low Risk
+CUST-20068,Account_20068_FinTech,Starter,Europe,268.61,0,4.8,6.0,0,0.384,Medium Risk
+CUST-20069,Account_20069_Healthcare,Starter,North America,232.34,1,3.75,45.0,0,0.411,Medium Risk
+CUST-20070,Account_20070_FinTech,Starter,North America,286.19,0,5.0,94.0,0,0.128,Low Risk
+CUST-20071,Account_20071_FinTech,Starter,North America,232.31,0,5.0,13.0,0,0.384,Medium Risk
+CUST-20072,Account_20072_FinTech,Growth,APAC,827.39,0,4.0,-2.0,1,0.681,High Risk
+CUST-20073,Account_20073_FinTech,Starter,Europe,216.55,2,4.17,29.0,1,0.738,High Risk
+CUST-20074,Account_20074_SaaS,Starter,LATAM,284.67,0,4.67,-15.0,1,0.685,High Risk
+CUST-20075,Account_20075_Logistics,Growth,Europe,1054.65,1,4.2,14.0,0,0.562,Medium Risk
+CUST-20076,Account_20076_Media,Growth,Europe,921.45,2,4.2,36.0,0,0.646,Medium Risk
+CUST-20077,Account_20077_Media,Growth,LATAM,1016.57,2,3.5,8.0,0,0.827,High Risk
+CUST-20078,Account_20078_Logistics,Growth,North America,1060.62,3,3.5,100.0,0,0.575,Medium Risk
+CUST-20079,Account_20079_FinTech,Enterprise,APAC,281.04,0,4.0,23.0,0,0.764,High Risk
+CUST-20080,Account_20080_E-Commerce,Enterprise,North America,3222.42,2,3.75,40.0,0,0.295,Low Risk
+CUST-20081,Account_20081_E-Commerce,Starter,North America,265.35,1,4.0,-13.0,0,0.778,High Risk
+CUST-20082,Account_20082_E-Commerce,Starter,North America,253.23,3,3.83,34.0,0,0.796,High Risk
+CUST-20083,Account_20083_SaaS,Starter,Europe,283.05,1,3.75,44.0,1,0.706,High Risk
+CUST-20084,Account_20084_E-Commerce,Growth,North America,849.21,1,3.75,31.0,0,0.581,Medium Risk
+CUST-20085,Account_20085_FinTech,Enterprise,North America,2712.88,2,3.67,53.0,0,0.23,Low Risk
+CUST-20086,Account_20086_Media,Starter,North America,218.28,2,4.0,31.0,0,0.798,High Risk
+CUST-20087,Account_20087_SaaS,Starter,LATAM,223.52,1,4.5,27.0,0,0.535,Medium Risk
+CUST-20088,Account_20088_E-Commerce,Starter,LATAM,212.79,0,4.75,12.0,1,0.612,Medium Risk
+CUST-20089,Account_20089_E-Commerce,Starter,North America,243.36,0,5.0,23.0,0,0.425,Medium Risk
+CUST-20090,Account_20090_Logistics,Starter,LATAM,245.51,0,4.5,57.0,0,0.469,Medium Risk
+CUST-20091,Account_20091_Healthcare,Growth,LATAM,905.68,0,4.67,31.0,0,0.366,Medium Risk
+CUST-20092,Account_20092_FinTech,Growth,North America,934.53,2,3.5,39.0,0,0.609,Medium Risk
+CUST-20093,Account_20093_Media,Starter,North America,272.84,0,4.2,40.0,0,0.562,Medium Risk
+CUST-20094,Account_20094_Healthcare,Growth,North America,952.04,0,4.33,42.0,0,0.439,Medium Risk
+CUST-20095,Account_20095_FinTech,Enterprise,APAC,2875.9,2,2.5,100.0,0,0.027,Low Risk
+CUST-20096,Account_20096_FinTech,Starter,APAC,323.5,2,3.6,14.0,0,0.837,High Risk
+CUST-20097,Account_20097_Logistics,Starter,North America,254.25,1,4.67,56.0,0,0.272,Low Risk
+CUST-20098,Account_20098_SaaS,Starter,APAC,246.61,2,3.33,99.0,0,0.702,High Risk
+CUST-20099,Account_20099_Media,Starter,Europe,233.95,0,5.0,36.0,0,0.175,Low Risk
+CUST-20100,Account_20100_E-Commerce,Starter,Europe,282.32,1,3.0,-9.0,1,0.923,High Risk
+CUST-20101,Account_20101_FinTech,Growth,North America,812.13,1,4.0,-7.0,0,0.555,Medium Risk
+CUST-20102,Account_20102_FinTech,Starter,APAC,284.36,0,5.0,54.0,0,0.519,Medium Risk
+CUST-20103,Account_20103_Media,Enterprise,Europe,3437.45,0,4.5,21.0,0,0.174,Low Risk
+CUST-20104,Account_20104_Media,Starter,North America,234.89,2,3.5,92.0,0,0.61,Medium Risk
+CUST-20105,Account_20105_Media,Starter,Europe,239.27,0,4.12,54.0,0,0.469,Medium Risk
+CUST-20106,Account_20106_Logistics,Starter,North America,245.65,0,4.5,35.0,0,0.505,Medium Risk
+CUST-20107,Account_20107_FinTech,Growth,North America,933.42,0,4.0,66.0,0,0.081,Low Risk
+CUST-20108,Account_20108_Logistics,Starter,North America,239.08,2,3.8,42.0,1,0.698,High Risk
+CUST-20109,Account_20109_Logistics,Growth,Europe,914.28,1,4.0,59.0,0,0.264,Low Risk
+CUST-20110,Account_20110_SaaS,Starter,Europe,228.67,0,5.0,16.0,0,0.589,Medium Risk
+CUST-20111,Account_20111_FinTech,Enterprise,North America,2979.9,0,3.67,67.0,0,0.033,Low Risk
+CUST-20112,Account_20112_Logistics,Starter,North America,267.15,1,2.0,57.0,0,0.54,Medium Risk
+CUST-20113,Account_20113_SaaS,Starter,Europe,237.19,0,4.0,26.0,0,0.372,Medium Risk
+CUST-20114,Account_20114_FinTech,Starter,North America,366.89,0,4.25,42.0,0,0.575,Medium Risk
+CUST-20115,Account_20115_E-Commerce,Starter,North America,246.16,2,3.67,-42.0,0,0.948,High Risk
+CUST-20116,Account_20116_E-Commerce,Enterprise,Europe,354.35,0,4.5,65.0,0,0.292,Low Risk
+CUST-20117,Account_20117_Logistics,Starter,North America,271.88,2,4.2,15.0,1,0.747,High Risk
+CUST-20118,Account_20118_Logistics,Starter,North America,263.95,0,4.0,82.0,0,0.344,Low Risk
+CUST-20119,Account_20119_Logistics,Enterprise,Europe,2811.46,0,4.5,67.0,0,0.022,Low Risk
+CUST-20120,Account_20120_Healthcare,Starter,North America,267.55,0,5.0,-16.0,0,0.592,Medium Risk
+CUST-20121,Account_20121_Logistics,Enterprise,North America,3702.32,1,4.0,45.0,0,0.08,Low Risk
+CUST-20122,Account_20122_E-Commerce,Growth,North America,929.72,0,4.33,42.0,0,0.242,Low Risk
+CUST-20123,Account_20123_Media,Growth,North America,773.89,0,4.67,74.0,0,0.094,Low Risk
+CUST-20124,Account_20124_E-Commerce,Enterprise,APAC,3047.3,0,4.0,94.0,0,0.024,Low Risk
+CUST-20125,Account_20125_Media,Starter,LATAM,260.27,0,4.67,50.0,1,0.651,High Risk
+CUST-20126,Account_20126_Media,Starter,North America,324.67,2,4.29,41.0,0,0.644,Medium Risk
+CUST-20127,Account_20127_Media,Growth,APAC,899.23,1,4.0,57.0,0,0.143,Low Risk
+CUST-20128,Account_20128_Healthcare,Growth,North America,980.79,2,3.5,28.0,0,0.58,Medium Risk
+CUST-20129,Account_20129_Healthcare,Growth,North America,870.67,1,3.8,63.0,0,0.262,Low Risk
+CUST-20130,Account_20130_Media,Starter,Europe,257.59,0,3.5,-3.0,0,0.723,High Risk
+CUST-20131,Account_20131_Media,Growth,APAC,821.75,0,4.5,56.0,0,0.109,Low Risk
+CUST-20132,Account_20132_Healthcare,Starter,North America,328.68,1,3.0,7.0,0,0.73,High Risk
+CUST-20133,Account_20133_Media,Growth,North America,772.64,1,4.2,43.0,0,0.33,Low Risk
+CUST-20134,Account_20134_Logistics,Enterprise,North America,2518.52,1,3.6,56.0,0,0.098,Low Risk
+CUST-20135,Account_20135_SaaS,Enterprise,Europe,2669.77,2,3.67,51.0,0,0.05,Low Risk
+CUST-20136,Account_20136_E-Commerce,Enterprise,Europe,275.8,1,4.5,48.0,0,0.667,High Risk
+CUST-20137,Account_20137_SaaS,Starter,North America,283.43,3,3.8,70.0,1,0.645,Medium Risk
+CUST-20138,Account_20138_Logistics,Growth,APAC,752.88,0,4.5,45.0,0,0.081,Low Risk
+CUST-20139,Account_20139_E-Commerce,Starter,North America,280.22,1,4.67,48.0,0,0.441,Medium Risk
+CUST-20140,Account_20140_Media,Starter,LATAM,308.46,2,4.25,16.0,0,0.834,High Risk
+CUST-20141,Account_20141_E-Commerce,Starter,Europe,250.71,0,4.33,49.0,0,0.449,Medium Risk
+CUST-20142,Account_20142_SaaS,Starter,Europe,286.1,0,4.0,10.0,1,0.792,High Risk
+CUST-20143,Account_20143_E-Commerce,Growth,APAC,793.46,0,4.0,-34.0,0,0.4,Medium Risk
+CUST-20144,Account_20144_Logistics,Starter,North America,241.13,0,4.12,46.0,0,0.302,Low Risk
+CUST-20145,Account_20145_SaaS,Growth,APAC,851.07,0,4.0,43.0,1,0.46,Medium Risk
+CUST-20146,Account_20146_SaaS,Growth,North America,778.91,1,3.67,56.0,0,0.316,Low Risk
+CUST-20147,Account_20147_Logistics,Enterprise,North America,2760.93,3,3.33,67.0,0,0.14,Low Risk
+CUST-20148,Account_20148_Media,Enterprise,APAC,3122.88,0,4.67,54.0,0,0.074,Low Risk
+CUST-20149,Account_20149_Media,Starter,North America,280.99,1,4.0,20.0,1,0.63,Medium Risk
+CUST-20150,Account_20150_Healthcare,Starter,Europe,274.78,1,4.5,60.0,0,0.574,Medium Risk
+CUST-20151,Account_20151_FinTech,Growth,APAC,1027.91,0,5.0,3.0,0,0.297,Low Risk
+CUST-20152,Account_20152_Healthcare,Enterprise,Europe,2965.23,0,4.0,61.0,0,0.064,Low Risk
+CUST-20153,Account_20153_Healthcare,Starter,North America,266.19,0,4.0,27.0,0,0.452,Medium Risk
+CUST-20154,Account_20154_E-Commerce,Starter,North America,282.42,1,4.0,33.0,0,0.559,Medium Risk
+CUST-20155,Account_20155_Logistics,Starter,APAC,261.84,0,4.5,48.0,0,0.409,Medium Risk
+CUST-20156,Account_20156_E-Commerce,Starter,LATAM,219.02,1,4.33,7.0,1,0.806,High Risk
+CUST-20157,Account_20157_FinTech,Growth,APAC,893.95,2,3.6,70.0,1,0.473,Medium Risk
+CUST-20158,Account_20158_FinTech,Growth,North America,899.61,1,3.5,43.0,0,0.385,Medium Risk
+CUST-20159,Account_20159_Logistics,Starter,LATAM,259.41,0,4.12,5.0,1,0.665,High Risk
+CUST-20160,Account_20160_Logistics,Starter,APAC,250.13,2,3.67,39.0,0,0.761,High Risk
+CUST-20161,Account_20161_E-Commerce,Starter,Europe,210.97,1,4.2,32.0,1,0.575,Medium Risk
+CUST-20162,Account_20162_SaaS,Growth,North America,840.56,0,4.33,30.0,0,0.236,Low Risk
+CUST-20163,Account_20163_Media,Enterprise,North America,2940.37,0,4.33,35.0,0,0.016,Low Risk
+CUST-20164,Account_20164_Logistics,Starter,North America,245.8,0,4.5,54.0,0,0.167,Low Risk
+CUST-20165,Account_20165_E-Commerce,Enterprise,APAC,2914.68,2,3.8,48.0,0,0.231,Low Risk
+CUST-20166,Account_20166_E-Commerce,Starter,North America,246.47,1,4.4,25.0,0,0.564,Medium Risk
+CUST-20167,Account_20167_Healthcare,Growth,North America,909.94,3,3.5,38.0,0,0.482,Medium Risk
+CUST-20168,Account_20168_FinTech,Growth,Europe,1023.34,0,4.5,72.0,0,0.351,Medium Risk
+CUST-20169,Account_20169_FinTech,Starter,APAC,270.45,2,4.0,-29.0,1,0.925,High Risk
+CUST-20170,Account_20170_FinTech,Growth,North America,1033.47,0,5.0,-7.0,0,0.499,Medium Risk
+CUST-20171,Account_20171_SaaS,Starter,APAC,270.02,0,4.0,49.0,0,0.534,Medium Risk
+CUST-20172,Account_20172_Healthcare,Growth,Europe,759.21,0,5.0,13.0,0,0.22,Low Risk
+CUST-20173,Account_20173_Media,Starter,North America,256.07,1,4.75,28.0,0,0.574,Medium Risk
+CUST-20174,Account_20174_E-Commerce,Starter,APAC,273.2,0,4.25,39.0,0,0.59,Medium Risk
+CUST-20175,Account_20175_Healthcare,Starter,Europe,273.3,1,4.33,34.0,0,0.68,High Risk
+CUST-20176,Account_20176_Healthcare,Starter,Europe,338.18,0,4.75,26.0,0,0.502,Medium Risk
+CUST-20177,Account_20177_E-Commerce,Starter,North America,246.78,1,3.75,31.0,0,0.79,High Risk
+CUST-20178,Account_20178_Media,Starter,North America,237.63,1,3.5,46.0,1,0.564,Medium Risk
+CUST-20179,Account_20179_FinTech,Growth,North America,779.86,1,4.67,51.0,0,0.062,Low Risk
+CUST-20180,Account_20180_Healthcare,Starter,LATAM,239.2,0,5.0,53.0,0,0.53,Medium Risk
+CUST-20181,Account_20181_Media,Starter,North America,289.8,1,4.0,33.0,0,0.631,Medium Risk
+CUST-20182,Account_20182_Healthcare,Growth,North America,879.96,0,4.25,75.0,0,0.137,Low Risk
+CUST-20183,Account_20183_SaaS,Growth,APAC,933.72,0,4.33,12.0,0,0.524,Medium Risk
+CUST-20184,Account_20184_SaaS,Starter,APAC,239.48,0,4.0,75.0,0,0.113,Low Risk
+CUST-20185,Account_20185_SaaS,Starter,APAC,240.27,0,4.5,30.0,0,0.473,Medium Risk
+CUST-20186,Account_20186_SaaS,Enterprise,APAC,3154.47,1,4.0,6.0,0,0.381,Medium Risk
+CUST-20187,Account_20187_E-Commerce,Starter,North America,287.21,1,4.0,24.0,0,0.482,Medium Risk
+CUST-20188,Account_20188_SaaS,Enterprise,Europe,4045.36,0,4.75,67.0,0,0.072,Low Risk
+CUST-20189,Account_20189_Logistics,Starter,Europe,246.81,1,3.5,-25.0,1,0.928,High Risk
+CUST-20190,Account_20190_SaaS,Starter,Europe,260.53,1,4.5,76.0,0,0.483,Medium Risk
+CUST-20191,Account_20191_E-Commerce,Growth,APAC,804.45,2,3.83,78.0,0,0.204,Low Risk
+CUST-20192,Account_20192_E-Commerce,Growth,North America,879.98,1,4.2,-20.0,1,0.821,High Risk
+CUST-20193,Account_20193_Healthcare,Starter,Europe,263.58,0,4.0,12.0,1,0.673,High Risk
+CUST-20194,Account_20194_FinTech,Starter,North America,224.44,1,4.33,40.0,0,0.598,Medium Risk
+CUST-20195,Account_20195_Healthcare,Growth,LATAM,866.02,0,4.0,100.0,0,0.138,Low Risk
+CUST-20196,Account_20196_FinTech,Starter,APAC,260.03,0,4.67,83.0,0,0.261,Low Risk
+CUST-20197,Account_20197_FinTech,Growth,North America,1011.38,1,3.0,12.0,0,0.687,High Risk
+CUST-20198,Account_20198_Logistics,Starter,APAC,243.47,0,4.12,43.0,1,0.133,Low Risk
+CUST-20199,Account_20199_E-Commerce,Growth,Europe,874.01,1,4.33,62.0,0,0.313,Low Risk
+CUST-20200,Account_20200_SaaS,Starter,North America,257.45,0,4.67,69.0,0,0.214,Low Risk
+CUST-20201,Account_20201_Logistics,Starter,North America,366.83,0,4.6,38.0,0,0.578,Medium Risk
+CUST-20202,Account_20202_SaaS,Growth,Europe,1028.4,0,4.12,24.0,0,0.445,Medium Risk
+CUST-20203,Account_20203_FinTech,Starter,Europe,245.33,0,5.0,56.0,0,0.327,Low Risk
+CUST-20204,Account_20204_SaaS,Starter,North America,259.25,1,4.4,19.0,0,0.681,High Risk
+CUST-20205,Account_20205_E-Commerce,Starter,LATAM,277.36,0,4.5,37.0,1,0.554,Medium Risk
+CUST-20206,Account_20206_FinTech,Starter,North America,301.97,1,4.33,73.0,0,0.426,Medium Risk
+CUST-20207,Account_20207_E-Commerce,Starter,North America,268.66,0,4.0,16.0,0,0.677,High Risk
+CUST-20208,Account_20208_FinTech,Starter,LATAM,273.62,3,3.8,52.0,1,0.915,High Risk
+CUST-20209,Account_20209_E-Commerce,Starter,North America,249.28,0,4.5,14.0,0,0.356,Medium Risk
+CUST-20210,Account_20210_FinTech,Starter,APAC,246.61,0,4.0,44.0,0,0.408,Medium Risk
+CUST-20211,Account_20211_FinTech,Growth,North America,867.41,0,5.0,-9.0,1,0.648,Medium Risk
+CUST-20212,Account_20212_Logistics,Starter,Europe,284.49,2,3.8,12.0,0,0.901,High Risk
+CUST-20213,Account_20213_FinTech,Enterprise,Europe,3273.34,0,5.0,73.0,0,0.137,Low Risk
+CUST-20214,Account_20214_Media,Growth,APAC,838.07,0,4.5,42.0,0,0.298,Low Risk
+CUST-20215,Account_20215_E-Commerce,Growth,APAC,974.13,0,4.67,-6.0,0,0.68,High Risk
+CUST-20216,Account_20216_Healthcare,Starter,North America,214.55,1,3.75,60.0,0,0.374,Medium Risk
+CUST-20217,Account_20217_SaaS,Enterprise,North America,2595.33,1,4.0,71.0,0,0.106,Low Risk
+CUST-20218,Account_20218_Logistics,Starter,APAC,259.45,2,3.67,-7.0,0,0.917,High Risk
+CUST-20219,Account_20219_FinTech,Growth,North America,763.0,0,5.0,14.0,0,0.157,Low Risk
+CUST-20220,Account_20220_E-Commerce,Growth,North America,891.29,1,4.5,17.0,0,0.459,Medium Risk
+CUST-20221,Account_20221_FinTech,Starter,APAC,269.52,1,4.5,72.0,0,0.43,Medium Risk
+CUST-20222,Account_20222_FinTech,Growth,North America,925.86,1,4.0,95.0,0,0.137,Low Risk
+CUST-20223,Account_20223_Healthcare,Starter,Europe,259.09,0,4.67,7.0,0,0.71,High Risk
+CUST-20224,Account_20224_Healthcare,Enterprise,North America,2515.66,0,4.12,79.0,0,0.024,Low Risk
+CUST-20225,Account_20225_Healthcare,Growth,LATAM,989.35,3,3.8,42.0,1,0.742,High Risk
+CUST-20226,Account_20226_FinTech,Starter,North America,280.75,0,4.8,65.0,0,0.167,Low Risk
+CUST-20227,Account_20227_SaaS,Enterprise,North America,3516.51,1,4.0,51.0,1,0.173,Low Risk
+CUST-20228,Account_20228_SaaS,Growth,North America,772.36,0,4.12,22.0,0,0.235,Low Risk
+CUST-20229,Account_20229_Media,Growth,Europe,958.5,0,4.67,29.0,0,0.494,Medium Risk
+CUST-20230,Account_20230_E-Commerce,Starter,Europe,272.32,0,5.0,70.0,0,0.286,Low Risk
+CUST-20231,Account_20231_Healthcare,Growth,North America,1059.0,0,4.0,46.0,0,0.307,Low Risk
+CUST-20232,Account_20232_Logistics,Starter,Europe,283.73,0,4.12,48.0,1,0.425,Medium Risk
+CUST-20233,Account_20233_Media,Starter,Europe,256.59,0,4.5,70.0,0,0.323,Low Risk
+CUST-20234,Account_20234_Media,Starter,LATAM,234.75,1,3.5,57.0,0,0.749,High Risk
+CUST-20235,Account_20235_FinTech,Growth,APAC,933.75,2,3.6,-10.0,1,0.887,High Risk
+CUST-20236,Account_20236_Logistics,Starter,Europe,242.37,0,4.12,51.0,1,0.543,Medium Risk
+CUST-20237,Account_20237_E-Commerce,Enterprise,APAC,2599.52,1,3.5,58.0,0,0.209,Low Risk
+CUST-20238,Account_20238_E-Commerce,Growth,LATAM,885.37,0,4.0,16.0,1,0.591,Medium Risk
+CUST-20239,Account_20239_E-Commerce,Starter,North America,229.33,2,4.2,46.0,0,0.565,Medium Risk
+CUST-20240,Account_20240_Media,Growth,Europe,949.0,0,4.12,29.0,1,0.629,Medium Risk
+CUST-20241,Account_20241_FinTech,Enterprise,APAC,2781.66,0,5.0,51.0,0,0.073,Low Risk
+CUST-20242,Account_20242_Healthcare,Growth,APAC,1036.11,0,4.0,81.0,0,0.126,Low Risk
+CUST-20243,Account_20243_SaaS,Growth,North America,928.32,2,4.4,65.0,0,0.379,Medium Risk
+CUST-20244,Account_20244_E-Commerce,Growth,APAC,991.17,4,3.4,8.0,0,0.805,High Risk
+CUST-20245,Account_20245_Healthcare,Enterprise,North America,2949.62,0,4.0,80.0,0,0.01,Low Risk
+CUST-20246,Account_20246_Logistics,Growth,North America,856.09,0,5.0,55.0,0,0.102,Low Risk
+CUST-20247,Account_20247_FinTech,Enterprise,North America,3135.05,0,4.0,56.0,0,0.016,Low Risk
+CUST-20248,Account_20248_Logistics,Growth,Europe,826.13,1,4.33,68.0,0,0.354,Medium Risk
+CUST-20249,Account_20249_Healthcare,Growth,North America,1088.91,0,4.0,46.0,0,0.541,Medium Risk
+CUST-20250,Account_20250_E-Commerce,Growth,North America,835.84,0,4.0,9.0,0,0.134,Low Risk
+CUST-20251,Account_20251_FinTech,Starter,Europe,393.2,0,4.33,48.0,0,0.427,Medium Risk
+CUST-20252,Account_20252_Logistics,Growth,North America,853.52,1,4.5,26.0,0,0.356,Medium Risk
+CUST-20253,Account_20253_SaaS,Enterprise,North America,3381.05,0,4.0,57.0,0,0.03,Low Risk
+CUST-20254,Account_20254_Logistics,Starter,North America,246.22,0,5.0,24.0,0,0.473,Medium Risk
+CUST-20255,Account_20255_Healthcare,Starter,APAC,255.46,0,4.0,48.0,0,0.406,Medium Risk
+CUST-20256,Account_20256_Healthcare,Starter,APAC,282.58,0,4.5,37.0,0,0.379,Medium Risk
+CUST-20257,Account_20257_FinTech,Starter,North America,285.89,1,4.2,-11.0,0,0.744,High Risk
+CUST-20258,Account_20258_Healthcare,Starter,North America,348.94,1,4.5,74.0,0,0.359,Medium Risk
+CUST-20259,Account_20259_Logistics,Starter,North America,231.08,0,3.0,37.0,0,0.533,Medium Risk
+CUST-20260,Account_20260_FinTech,Enterprise,APAC,946.68,0,4.75,20.0,0,0.279,Low Risk
+CUST-20261,Account_20261_E-Commerce,Growth,North America,894.38,0,5.0,24.0,0,0.278,Low Risk
+CUST-20262,Account_20262_E-Commerce,Growth,North America,1014.78,1,4.5,48.0,0,0.564,Medium Risk
+CUST-20263,Account_20263_Logistics,Starter,North America,287.78,2,3.6,44.0,0,0.684,High Risk
+CUST-20264,Account_20264_E-Commerce,Growth,APAC,923.82,1,4.5,92.0,0,0.277,Low Risk
+CUST-20265,Account_20265_Media,Starter,Europe,247.52,0,4.12,36.0,1,0.458,Medium Risk
+CUST-20266,Account_20266_SaaS,Starter,APAC,237.18,1,4.75,68.0,0,0.584,Medium Risk
+CUST-20267,Account_20267_Logistics,Starter,North America,272.14,1,3.0,32.0,1,0.791,High Risk
+CUST-20268,Account_20268_FinTech,Starter,North America,265.05,0,4.67,35.0,0,0.467,Medium Risk
+CUST-20269,Account_20269_SaaS,Starter,Europe,285.91,1,4.0,66.0,1,0.619,Medium Risk
+CUST-20270,Account_20270_Logistics,Growth,APAC,849.8,0,4.6,74.0,0,0.195,Low Risk
+CUST-20271,Account_20271_Logistics,Enterprise,APAC,3091.65,1,4.0,61.0,0,0.067,Low Risk
+CUST-20272,Account_20272_Healthcare,Enterprise,North America,3040.33,1,3.67,39.0,0,0.381,Medium Risk
+CUST-20273,Account_20273_E-Commerce,Starter,Europe,324.18,1,4.2,63.0,0,0.335,Low Risk
+CUST-20274,Account_20274_Healthcare,Growth,Europe,804.09,0,4.67,-8.0,1,0.279,Low Risk
+CUST-20275,Account_20275_SaaS,Starter,North America,244.58,1,4.0,40.0,0,0.546,Medium Risk
+CUST-20276,Account_20276_Logistics,Enterprise,LATAM,2820.04,1,3.67,55.0,0,0.063,Low Risk
+CUST-20277,Account_20277_E-Commerce,Starter,LATAM,236.95,0,4.0,29.0,0,0.474,Medium Risk
+CUST-20278,Account_20278_SaaS,Growth,North America,779.81,0,4.5,3.0,0,0.525,Medium Risk
+CUST-20279,Account_20279_FinTech,Starter,APAC,295.23,0,4.67,25.0,1,0.619,Medium Risk
+CUST-20280,Account_20280_E-Commerce,Growth,Europe,778.77,1,4.33,65.0,0,0.306,Low Risk
+CUST-20281,Account_20281_FinTech,Starter,North America,282.22,0,4.0,35.0,0,0.361,Medium Risk
+CUST-20282,Account_20282_FinTech,Growth,APAC,801.16,0,4.33,39.0,0,0.193,Low Risk
+CUST-20283,Account_20283_SaaS,Starter,Europe,276.81,0,4.5,22.0,0,0.695,High Risk
+CUST-20284,Account_20284_Media,Growth,Europe,1013.7,2,4.29,67.0,0,0.602,Medium Risk
+CUST-20285,Account_20285_Healthcare,Starter,North America,305.77,0,4.6,29.0,0,0.531,Medium Risk
+CUST-20286,Account_20286_FinTech,Starter,Europe,249.97,0,4.0,-6.0,0,0.624,Medium Risk
+CUST-20287,Account_20287_FinTech,Starter,Europe,377.53,2,3.67,86.0,0,0.529,Medium Risk
+CUST-20288,Account_20288_Logistics,Starter,North America,243.89,0,4.5,5.0,0,0.243,Low Risk
+CUST-20289,Account_20289_Logistics,Enterprise,APAC,3087.18,0,4.12,-15.0,0,0.116,Low Risk
+CUST-20290,Account_20290_Logistics,Enterprise,North America,277.69,1,3.0,78.0,0,0.47,Medium Risk
+CUST-20291,Account_20291_SaaS,Enterprise,APAC,2777.76,1,3.4,50.0,1,0.132,Low Risk
+CUST-20292,Account_20292_Healthcare,Growth,North America,791.19,0,4.33,46.0,0,0.181,Low Risk
+CUST-20293,Account_20293_SaaS,Growth,North America,924.14,1,4.0,37.0,0,0.365,Medium Risk
+CUST-20294,Account_20294_Healthcare,Starter,North America,246.9,0,4.6,45.0,0,0.443,Medium Risk
+CUST-20295,Account_20295_E-Commerce,Growth,North America,771.48,1,3.75,57.0,0,0.117,Low Risk
+CUST-20296,Account_20296_FinTech,Enterprise,LATAM,3435.85,1,3.67,76.0,0,0.01,Low Risk
+CUST-20297,Account_20297_Media,Starter,North America,236.22,0,4.12,13.0,0,0.456,Medium Risk
+CUST-20298,Account_20298_Media,Enterprise,North America,2837.7,2,4.0,63.0,0,0.336,Low Risk
+CUST-20299,Account_20299_Logistics,Growth,Europe,934.47,0,4.67,64.0,0,0.246,Low Risk
+CUST-20300,Account_20300_Media,Enterprise,Europe,2852.26,1,3.5,37.0,1,0.445,Medium Risk
+CUST-20301,Account_20301_FinTech,Starter,North America,224.58,1,4.0,34.0,1,0.4,Medium Risk
+CUST-20302,Account_20302_Healthcare,Starter,North America,241.97,1,4.0,40.0,0,0.597,Medium Risk
+CUST-20303,Account_20303_SaaS,Growth,Europe,953.73,1,3.0,10.0,0,0.776,High Risk
+CUST-20304,Account_20304_Healthcare,Growth,LATAM,839.76,1,2.0,77.0,0,0.368,Medium Risk
+CUST-20305,Account_20305_FinTech,Growth,Europe,1119.14,0,4.5,-6.0,0,0.521,Medium Risk
+CUST-20306,Account_20306_SaaS,Starter,APAC,245.15,0,4.12,-13.0,1,0.68,High Risk
+CUST-20307,Account_20307_Healthcare,Growth,LATAM,1115.99,2,3.5,29.0,1,0.85,High Risk
+CUST-20308,Account_20308_SaaS,Enterprise,APAC,2709.4,2,4.0,87.0,0,0.064,Low Risk
+CUST-20309,Account_20309_Healthcare,Starter,LATAM,239.09,0,4.75,40.0,1,0.594,Medium Risk
+CUST-20310,Account_20310_E-Commerce,Starter,Europe,273.4,0,4.0,21.0,0,0.581,Medium Risk
+CUST-20311,Account_20311_SaaS,Growth,Europe,890.64,2,3.33,44.0,1,0.566,Medium Risk
+CUST-20312,Account_20312_Healthcare,Growth,North America,805.67,2,4.0,72.0,0,0.192,Low Risk
+CUST-20313,Account_20313_FinTech,Starter,LATAM,258.78,1,4.0,37.0,1,0.667,High Risk
+CUST-20314,Account_20314_Media,Growth,Europe,1134.54,0,4.5,52.0,0,0.246,Low Risk
+CUST-20315,Account_20315_Logistics,Starter,APAC,241.03,1,4.17,100.0,0,0.37,Medium Risk
+CUST-20316,Account_20316_FinTech,Starter,Europe,235.19,1,4.0,36.0,1,0.57,Medium Risk
+CUST-20317,Account_20317_FinTech,Enterprise,North America,890.15,1,4.4,55.0,0,0.442,Medium Risk
+CUST-20318,Account_20318_E-Commerce,Starter,North America,283.03,0,4.67,83.0,0,0.198,Low Risk
+CUST-20319,Account_20319_Logistics,Starter,Europe,254.02,0,4.5,40.0,0,0.524,Medium Risk
+CUST-20320,Account_20320_Media,Growth,North America,1053.61,0,5.0,39.0,0,0.247,Low Risk
+CUST-20321,Account_20321_SaaS,Enterprise,Europe,2603.25,1,4.33,54.0,0,0.03,Low Risk
+CUST-20322,Account_20322_E-Commerce,Starter,APAC,235.34,1,3.75,78.0,0,0.322,Low Risk
+CUST-20323,Account_20323_FinTech,Growth,North America,859.56,1,4.33,-11.0,0,0.573,Medium Risk
+CUST-20324,Account_20324_E-Commerce,Growth,Europe,1067.03,1,3.0,21.0,0,0.724,High Risk
+CUST-20325,Account_20325_FinTech,Starter,North America,259.88,0,4.8,47.0,0,0.327,Low Risk
+CUST-20326,Account_20326_SaaS,Starter,North America,263.63,1,4.2,8.0,1,0.83,High Risk
+CUST-20327,Account_20327_Healthcare,Starter,LATAM,230.3,0,4.25,40.0,0,0.639,Medium Risk
+CUST-20328,Account_20328_FinTech,Growth,Europe,982.63,0,4.0,24.0,1,0.506,Medium Risk
+CUST-20329,Account_20329_E-Commerce,Growth,North America,912.04,0,5.0,60.0,0,0.097,Low Risk
+CUST-20330,Account_20330_Logistics,Enterprise,Europe,2712.12,0,4.5,55.0,0,0.057,Low Risk
+CUST-20331,Account_20331_FinTech,Growth,North America,841.76,1,3.83,54.0,0,0.177,Low Risk
+CUST-20332,Account_20332_Media,Starter,North America,225.52,1,3.5,42.0,0,0.643,Medium Risk
+CUST-20333,Account_20333_Media,Enterprise,APAC,294.27,1,4.0,4.0,1,0.86,High Risk
+CUST-20334,Account_20334_E-Commerce,Growth,Europe,979.32,2,3.67,71.0,0,0.314,Low Risk
+CUST-20335,Account_20335_E-Commerce,Starter,LATAM,238.75,0,4.33,48.0,0,0.309,Low Risk
+CUST-20336,Account_20336_E-Commerce,Starter,APAC,299.28,2,3.83,25.0,1,0.799,High Risk
+CUST-20337,Account_20337_SaaS,Growth,APAC,946.13,2,3.75,18.0,1,0.769,High Risk
+CUST-20338,Account_20338_E-Commerce,Starter,LATAM,319.77,0,4.75,19.0,0,0.831,High Risk
+CUST-20339,Account_20339_FinTech,Growth,Europe,787.97,0,4.5,36.0,1,0.283,Low Risk
+CUST-20340,Account_20340_Logistics,Growth,APAC,1071.37,0,4.33,-20.0,0,0.66,High Risk
+CUST-20341,Account_20341_Logistics,Starter,LATAM,260.11,0,5.0,23.0,1,0.604,Medium Risk
+CUST-20342,Account_20342_SaaS,Growth,Europe,666.73,1,3.0,14.0,1,0.584,Medium Risk
+CUST-20343,Account_20343_SaaS,Growth,North America,949.97,0,4.75,80.0,0,0.205,Low Risk
+CUST-20344,Account_20344_Logistics,Enterprise,APAC,3005.1,0,5.0,74.0,0,0.045,Low Risk
+CUST-20345,Account_20345_Logistics,Starter,Europe,316.06,1,4.5,75.0,1,0.555,Medium Risk
+CUST-20346,Account_20346_Media,Starter,North America,227.03,0,4.12,96.0,0,0.111,Low Risk
+CUST-20347,Account_20347_Logistics,Growth,North America,1152.49,0,4.67,39.0,0,0.287,Low Risk
+CUST-20348,Account_20348_E-Commerce,Starter,North America,250.8,1,4.0,17.0,1,0.662,High Risk
+CUST-20349,Account_20349_SaaS,Starter,North America,262.06,1,4.5,72.0,1,0.397,Medium Risk
+CUST-20350,Account_20350_E-Commerce,Starter,North America,284.52,1,4.5,22.0,1,0.595,Medium Risk
+CUST-20351,Account_20351_FinTech,Growth,Europe,877.52,2,3.5,9.0,0,0.663,High Risk
+CUST-20352,Account_20352_SaaS,Growth,North America,912.84,2,3.8,45.0,1,0.706,High Risk
+CUST-20353,Account_20353_Media,Enterprise,North America,288.43,2,4.25,56.0,0,0.675,High Risk
+CUST-20354,Account_20354_Media,Growth,Europe,1009.76,0,4.75,45.0,0,0.171,Low Risk
+CUST-20355,Account_20355_E-Commerce,Enterprise,North America,2688.82,1,3.0,64.0,0,0.164,Low Risk
+CUST-20356,Account_20356_FinTech,Starter,LATAM,265.9,1,4.25,38.0,1,0.501,Medium Risk
+CUST-20357,Account_20357_FinTech,Growth,Europe,1009.22,0,4.0,70.0,0,0.453,Medium Risk
+CUST-20358,Account_20358_Media,Growth,Europe,1017.41,0,4.33,43.0,0,0.448,Medium Risk
+CUST-20359,Account_20359_Media,Starter,North America,272.63,0,4.12,17.0,1,0.524,Medium Risk
+CUST-20360,Account_20360_Logistics,Growth,North America,835.65,0,5.0,71.0,0,0.065,Low Risk
+CUST-20361,Account_20361_Media,Starter,APAC,285.76,2,3.71,48.0,1,0.796,High Risk
+CUST-20362,Account_20362_Healthcare,Starter,LATAM,269.55,1,3.0,28.0,1,0.876,High Risk
+CUST-20363,Account_20363_Healthcare,Growth,APAC,1251.45,0,4.5,28.0,0,0.268,Low Risk
+CUST-20364,Account_20364_E-Commerce,Growth,North America,952.46,1,4.4,45.0,1,0.293,Low Risk
+CUST-20365,Account_20365_E-Commerce,Growth,North America,986.55,1,4.0,50.0,1,0.468,Medium Risk
+CUST-20366,Account_20366_Logistics,Enterprise,APAC,3080.29,0,5.0,50.0,0,0.018,Low Risk
+CUST-20367,Account_20367_Healthcare,Growth,Europe,924.28,1,3.33,57.0,0,0.506,Medium Risk
+CUST-20368,Account_20368_Healthcare,Enterprise,Europe,2682.96,1,4.57,58.0,1,0.209,Low Risk
+CUST-20369,Account_20369_FinTech,Enterprise,LATAM,2862.02,0,4.67,79.0,0,0.129,Low Risk
+CUST-20370,Account_20370_Logistics,Growth,North America,1033.35,1,4.5,68.0,0,0.287,Low Risk
+CUST-20371,Account_20371_Healthcare,Starter,North America,282.25,0,4.0,18.0,0,0.489,Medium Risk
+CUST-20372,Account_20372_Media,Growth,North America,749.12,0,4.5,21.0,1,0.446,Medium Risk
+CUST-20373,Account_20373_SaaS,Enterprise,LATAM,3210.48,0,5.0,-50.0,0,0.419,Medium Risk
+CUST-20374,Account_20374_Media,Enterprise,APAC,3034.29,0,4.5,80.0,0,0.038,Low Risk
+CUST-20375,Account_20375_Media,Starter,Europe,258.83,2,4.0,54.0,0,0.707,High Risk
+CUST-20376,Account_20376_FinTech,Growth,North America,871.44,0,4.0,42.0,0,0.143,Low Risk
+CUST-20377,Account_20377_E-Commerce,Growth,APAC,1009.0,0,5.0,40.0,0,0.109,Low Risk
+CUST-20378,Account_20378_Healthcare,Growth,North America,857.65,0,4.0,51.0,0,0.234,Low Risk
+CUST-20379,Account_20379_Media,Starter,LATAM,261.29,2,3.33,49.0,1,0.745,High Risk
+CUST-20380,Account_20380_E-Commerce,Growth,North America,1090.99,1,4.0,70.0,0,0.281,Low Risk
+CUST-20381,Account_20381_E-Commerce,Starter,Europe,315.52,1,3.9,39.0,0,0.754,High Risk
+CUST-20382,Account_20382_FinTech,Growth,North America,906.04,2,3.6,100.0,0,0.345,Low Risk
+CUST-20383,Account_20383_E-Commerce,Starter,Europe,253.4,0,5.0,63.0,0,0.261,Low Risk
+CUST-20384,Account_20384_Healthcare,Starter,North America,243.54,1,4.25,-42.0,0,0.811,High Risk
+CUST-20385,Account_20385_Logistics,Growth,LATAM,936.18,1,3.75,17.0,1,0.631,Medium Risk
+CUST-20386,Account_20386_Logistics,Starter,Europe,243.29,0,4.5,44.0,0,0.404,Medium Risk
+CUST-20387,Account_20387_SaaS,Starter,North America,237.26,0,4.25,18.0,0,0.525,Medium Risk
+CUST-20388,Account_20388_Healthcare,Enterprise,LATAM,2734.76,0,4.12,35.0,0,0.073,Low Risk
+CUST-20389,Account_20389_Media,Starter,Europe,244.26,0,4.12,84.0,0,0.247,Low Risk
+CUST-20390,Account_20390_Healthcare,Starter,APAC,300.1,0,4.67,23.0,0,0.572,Medium Risk
+CUST-20391,Account_20391_E-Commerce,Growth,North America,1073.21,0,4.12,68.0,0,0.232,Low Risk
+CUST-20392,Account_20392_Healthcare,Growth,Europe,875.83,0,5.0,34.0,0,0.195,Low Risk
+CUST-20393,Account_20393_SaaS,Starter,North America,248.68,0,4.0,58.0,1,0.455,Medium Risk
+CUST-20394,Account_20394_SaaS,Starter,APAC,308.87,0,4.12,75.0,0,0.219,Low Risk
+CUST-20395,Account_20395_FinTech,Starter,North America,275.68,0,5.0,25.0,0,0.345,Low Risk
+CUST-20396,Account_20396_Logistics,Starter,North America,232.39,0,4.5,39.0,1,0.486,Medium Risk
+CUST-20397,Account_20397_Media,Growth,North America,980.8,2,4.0,70.0,0,0.299,Low Risk
+CUST-20398,Account_20398_SaaS,Growth,North America,1014.83,0,4.0,100.0,0,0.124,Low Risk
+CUST-20399,Account_20399_Healthcare,Growth,North America,1104.38,1,2.0,42.0,0,0.657,High Risk
+CUST-20400,Account_20400_Healthcare,Starter,LATAM,271.58,1,4.5,33.0,0,0.721,High Risk
+CUST-20401,Account_20401_Logistics,Growth,APAC,1078.71,0,4.29,42.0,0,0.327,Low Risk
+CUST-20402,Account_20402_SaaS,Growth,North America,822.4,0,5.0,58.0,0,0.034,Low Risk
+CUST-20403,Account_20403_FinTech,Growth,APAC,868.96,0,4.12,79.0,0,0.209,Low Risk
+CUST-20404,Account_20404_E-Commerce,Starter,North America,285.21,0,5.0,31.0,0,0.481,Medium Risk
+CUST-20405,Account_20405_Media,Starter,Europe,217.77,0,4.0,12.0,0,0.586,Medium Risk
+CUST-20406,Account_20406_FinTech,Growth,LATAM,830.26,1,4.4,9.0,0,0.39,Medium Risk
+CUST-20407,Account_20407_Media,Enterprise,North America,2649.25,1,3.5,67.0,0,0.131,Low Risk
+CUST-20408,Account_20408_E-Commerce,Starter,North America,252.3,0,4.25,-6.0,1,0.75,High Risk
+CUST-20409,Account_20409_SaaS,Starter,Europe,252.67,3,3.0,36.0,1,0.797,High Risk
+CUST-20410,Account_20410_Logistics,Enterprise,LATAM,2861.5,0,4.0,16.0,0,0.354,Medium Risk
+CUST-20411,Account_20411_Healthcare,Starter,LATAM,264.62,1,4.5,23.0,0,0.677,High Risk
+CUST-20412,Account_20412_Healthcare,Starter,Europe,275.18,2,4.25,60.0,0,0.596,Medium Risk
+CUST-20413,Account_20413_SaaS,Growth,APAC,884.75,0,4.25,42.0,0,0.253,Low Risk
+CUST-20414,Account_20414_Healthcare,Growth,North America,940.68,0,4.6,54.0,0,0.131,Low Risk
+CUST-20415,Account_20415_Healthcare,Growth,Europe,839.76,1,3.0,79.0,0,0.477,Medium Risk
+CUST-20416,Account_20416_Healthcare,Growth,Europe,923.51,0,4.25,37.0,0,0.275,Low Risk
+CUST-20417,Account_20417_FinTech,Starter,North America,284.03,0,4.5,63.0,0,0.353,Medium Risk
+CUST-20418,Account_20418_Logistics,Growth,North America,856.26,1,4.25,76.0,0,0.114,Low Risk
+CUST-20419,Account_20419_Healthcare,Starter,North America,269.4,0,5.0,49.0,0,0.289,Low Risk
+CUST-20420,Account_20420_E-Commerce,Starter,Europe,288.5,0,4.33,41.0,0,0.587,Medium Risk
+CUST-20421,Account_20421_Healthcare,Growth,North America,841.21,1,4.8,43.0,0,0.11,Low Risk
+CUST-20422,Account_20422_SaaS,Enterprise,North America,2819.22,1,3.33,35.0,0,0.306,Low Risk
+CUST-20423,Account_20423_Media,Growth,Europe,899.83,0,4.0,90.0,0,0.208,Low Risk
+CUST-20424,Account_20424_Logistics,Starter,Europe,240.83,0,4.0,25.0,1,0.549,Medium Risk
+CUST-20425,Account_20425_SaaS,Enterprise,North America,2825.36,0,4.5,35.0,0,0.048,Low Risk
+CUST-20426,Account_20426_Logistics,Growth,Europe,924.72,0,4.0,67.0,0,0.069,Low Risk
+CUST-20427,Account_20427_Media,Starter,North America,213.19,1,3.5,14.0,1,0.754,High Risk
+CUST-20428,Account_20428_E-Commerce,Starter,Europe,362.21,0,5.0,23.0,0,0.603,Medium Risk
+CUST-20429,Account_20429_Logistics,Starter,Europe,254.82,2,4.25,60.0,0,0.691,High Risk
+CUST-20430,Account_20430_Logistics,Enterprise,North America,3111.57,0,4.14,84.0,0,0.07,Low Risk
+CUST-20431,Account_20431_Media,Starter,North America,267.92,0,4.12,29.0,0,0.314,Low Risk
+CUST-20432,Account_20432_Healthcare,Growth,North America,859.79,0,4.33,23.0,0,0.227,Low Risk
+CUST-20433,Account_20433_E-Commerce,Growth,North America,1024.61,2,4.36,42.0,0,0.684,High Risk
+CUST-20434,Account_20434_SaaS,Starter,LATAM,243.82,0,4.33,12.0,1,0.717,High Risk
+CUST-20435,Account_20435_Healthcare,Starter,North America,237.0,1,4.0,99.0,0,0.252,Low Risk
+CUST-20436,Account_20436_E-Commerce,Starter,LATAM,248.16,1,4.8,-4.0,0,0.89,High Risk
+CUST-20437,Account_20437_SaaS,Starter,North America,264.47,1,3.5,36.0,1,0.657,High Risk
+CUST-20438,Account_20438_SaaS,Starter,LATAM,258.27,2,4.0,69.0,0,0.65,Medium Risk
+CUST-20439,Account_20439_Media,Starter,North America,340.98,0,4.12,91.0,0,0.136,Low Risk
+CUST-20440,Account_20440_Healthcare,Starter,APAC,239.97,0,4.33,28.0,0,0.281,Low Risk
+CUST-20441,Account_20441_E-Commerce,Starter,North America,325.45,1,3.75,76.0,0,0.406,Medium Risk
+CUST-20442,Account_20442_Healthcare,Enterprise,APAC,3055.38,1,4.33,48.0,0,0.077,Low Risk
+CUST-20443,Account_20443_Logistics,Growth,Europe,854.61,0,4.67,17.0,0,0.091,Low Risk
+CUST-20444,Account_20444_Media,Growth,North America,998.47,0,4.17,86.0,0,0.223,Low Risk
+CUST-20445,Account_20445_Logistics,Growth,APAC,768.01,5,3.2,24.0,0,0.862,High Risk
+CUST-20446,Account_20446_FinTech,Starter,North America,246.0,2,4.33,57.0,0,0.463,Medium Risk
+CUST-20447,Account_20447_Logistics,Starter,Europe,282.59,1,3.5,22.0,0,0.872,High Risk
+CUST-20448,Account_20448_Logistics,Starter,APAC,323.45,0,4.5,49.0,0,0.266,Low Risk
+CUST-20449,Account_20449_Healthcare,Starter,APAC,271.42,2,4.0,59.0,0,0.588,Medium Risk
+CUST-20450,Account_20450_SaaS,Starter,North America,233.06,2,3.0,49.0,1,0.772,High Risk
+CUST-20451,Account_20451_Logistics,Enterprise,North America,3068.95,0,4.4,28.0,0,0.013,Low Risk
+CUST-20452,Account_20452_FinTech,Growth,North America,970.09,1,4.0,17.0,0,0.187,Low Risk
+CUST-20453,Account_20453_Logistics,Growth,APAC,787.51,1,4.5,-13.0,0,0.697,High Risk
+CUST-20454,Account_20454_Logistics,Enterprise,North America,884.01,0,4.67,-1.0,0,0.315,Low Risk
+CUST-20455,Account_20455_Healthcare,Starter,APAC,291.32,0,4.67,-17.0,0,0.612,Medium Risk
+CUST-20456,Account_20456_E-Commerce,Starter,North America,233.48,1,4.2,56.0,0,0.372,Medium Risk
+CUST-20457,Account_20457_Logistics,Growth,North America,935.78,0,5.0,52.0,0,0.095,Low Risk
+CUST-20458,Account_20458_E-Commerce,Starter,North America,287.09,1,4.2,42.0,0,0.584,Medium Risk
+CUST-20459,Account_20459_Media,Growth,Europe,910.97,0,5.0,86.0,0,0.07,Low Risk
+CUST-20460,Account_20460_E-Commerce,Starter,North America,213.16,2,3.43,66.0,0,0.378,Medium Risk
+CUST-20461,Account_20461_FinTech,Starter,North America,284.09,1,3.0,13.0,1,0.618,Medium Risk
+CUST-20462,Account_20462_FinTech,Starter,Europe,215.17,2,3.0,58.0,1,0.575,Medium Risk
+CUST-20463,Account_20463_Logistics,Starter,Europe,237.04,1,3.0,59.0,0,0.701,High Risk
+CUST-20464,Account_20464_SaaS,Starter,APAC,210.94,1,2.5,66.0,0,0.504,Medium Risk
+CUST-20465,Account_20465_Logistics,Starter,North America,249.66,1,4.0,-11.0,0,0.784,High Risk
+CUST-20466,Account_20466_SaaS,Enterprise,APAC,2915.47,1,3.33,100.0,0,0.13,Low Risk
+CUST-20467,Account_20467_Media,Enterprise,North America,2830.82,0,5.0,32.0,0,0.158,Low Risk
+CUST-20468,Account_20468_Logistics,Growth,North America,836.39,1,4.0,22.0,0,0.463,Medium Risk
+CUST-20469,Account_20469_Healthcare,Starter,Europe,222.5,0,4.67,84.0,0,0.367,Medium Risk
+CUST-20470,Account_20470_Healthcare,Starter,North America,283.75,3,4.0,68.0,0,0.644,Medium Risk
+CUST-20471,Account_20471_SaaS,Starter,APAC,334.8,1,4.2,77.0,0,0.485,Medium Risk
+CUST-20472,Account_20472_Logistics,Starter,North America,292.48,0,4.5,83.0,0,0.237,Low Risk
+CUST-20473,Account_20473_Media,Growth,Europe,907.5,0,4.12,42.0,0,0.42,Medium Risk
+CUST-20474,Account_20474_E-Commerce,Starter,North America,337.53,0,4.12,9.0,0,0.448,Medium Risk
+CUST-20475,Account_20475_SaaS,Growth,North America,846.46,0,4.12,14.0,0,0.304,Low Risk
+CUST-20476,Account_20476_Logistics,Starter,North America,274.33,2,3.75,38.0,0,0.732,High Risk
+CUST-20477,Account_20477_E-Commerce,Growth,Europe,938.34,1,4.0,63.0,0,0.428,Medium Risk
+CUST-20478,Account_20478_E-Commerce,Starter,Europe,254.61,2,4.25,52.0,0,0.655,High Risk
+CUST-20479,Account_20479_Logistics,Enterprise,North America,2542.15,2,3.67,60.0,0,0.228,Low Risk
+CUST-20480,Account_20480_Media,Growth,North America,880.34,1,4.0,100.0,0,0.139,Low Risk
+CUST-20481,Account_20481_Logistics,Starter,North America,229.68,0,4.0,44.0,1,0.406,Medium Risk
+CUST-20482,Account_20482_SaaS,Starter,North America,279.7,1,4.33,29.0,0,0.69,High Risk
+CUST-20483,Account_20483_E-Commerce,Starter,Europe,293.02,0,4.67,74.0,0,0.406,Medium Risk
+CUST-20484,Account_20484_E-Commerce,Starter,Europe,271.75,1,4.25,57.0,0,0.628,Medium Risk
+CUST-20485,Account_20485_FinTech,Enterprise,North America,3304.2,0,4.0,48.0,0,0.045,Low Risk
+CUST-20486,Account_20486_Logistics,Growth,North America,913.64,1,4.5,68.0,0,0.135,Low Risk
+CUST-20487,Account_20487_Logistics,Growth,Europe,983.07,0,4.0,79.0,1,0.293,Low Risk
+CUST-20488,Account_20488_SaaS,Growth,North America,667.19,0,5.0,34.0,0,0.285,Low Risk
+CUST-20489,Account_20489_FinTech,Growth,North America,767.43,0,4.0,14.0,1,0.234,Low Risk
+CUST-20490,Account_20490_Media,Starter,APAC,229.82,0,4.5,61.0,0,0.142,Low Risk
+CUST-20491,Account_20491_E-Commerce,Growth,Europe,865.58,2,3.5,84.0,0,0.616,Medium Risk
+CUST-20492,Account_20492_E-Commerce,Starter,North America,273.81,0,3.5,58.0,0,0.215,Low Risk
+CUST-20493,Account_20493_FinTech,Enterprise,North America,3372.28,1,4.33,90.0,0,0.025,Low Risk
+CUST-20494,Account_20494_E-Commerce,Growth,Europe,882.51,0,4.5,42.0,0,0.413,Medium Risk
+CUST-20495,Account_20495_Healthcare,Starter,North America,242.44,1,4.14,40.0,0,0.682,High Risk
+CUST-20496,Account_20496_SaaS,Growth,North America,854.83,1,2.0,-59.0,1,0.913,High Risk
+CUST-20497,Account_20497_Logistics,Starter,North America,276.43,2,3.5,58.0,0,0.456,Medium Risk
+CUST-20498,Account_20498_SaaS,Starter,North America,226.92,2,3.0,-5.0,0,0.717,High Risk
+CUST-20499,Account_20499_SaaS,Starter,APAC,279.24,0,4.33,38.0,0,0.401,Medium Risk
+CUST-20500,Account_20500_FinTech,Starter,North America,305.74,1,4.33,47.0,0,0.457,Medium Risk
+CUST-20501,Account_20501_Logistics,Growth,Europe,933.09,0,4.0,49.0,0,0.255,Low Risk
+CUST-20502,Account_20502_Logistics,Starter,Europe,276.98,0,4.5,100.0,0,0.208,Low Risk
+CUST-20503,Account_20503_Healthcare,Growth,North America,985.42,0,4.33,90.0,0,0.249,Low Risk
+CUST-20504,Account_20504_Media,Growth,Europe,879.45,1,4.0,9.0,1,0.441,Medium Risk
+CUST-20505,Account_20505_E-Commerce,Starter,Europe,253.1,1,4.4,28.0,0,0.752,High Risk
+CUST-20506,Account_20506_Media,Starter,LATAM,296.57,1,3.0,34.0,0,0.717,High Risk
+CUST-20507,Account_20507_Healthcare,Growth,APAC,954.94,0,4.33,-35.0,1,0.87,High Risk
+CUST-20508,Account_20508_Healthcare,Starter,Europe,240.26,2,4.12,-1.0,1,0.849,High Risk
+CUST-20509,Account_20509_Logistics,Starter,North America,269.88,3,2.5,62.0,1,0.803,High Risk
+CUST-20510,Account_20510_Healthcare,Enterprise,APAC,2598.5,3,3.4,87.0,0,0.238,Low Risk
+CUST-20511,Account_20511_Logistics,Growth,Europe,789.89,0,5.0,8.0,0,0.439,Medium Risk
+CUST-20512,Account_20512_SaaS,Starter,APAC,282.75,0,4.5,56.0,0,0.362,Medium Risk
+CUST-20513,Account_20513_Logistics,Enterprise,North America,2897.88,2,4.14,30.0,0,0.283,Low Risk
+CUST-20514,Account_20514_SaaS,Starter,APAC,247.44,1,4.0,73.0,1,0.575,Medium Risk
+CUST-20515,Account_20515_FinTech,Enterprise,APAC,3051.79,0,4.12,51.0,0,0.122,Low Risk
+CUST-20516,Account_20516_Media,Starter,North America,266.13,1,3.67,27.0,0,0.517,Medium Risk
+CUST-20517,Account_20517_Logistics,Starter,North America,295.3,0,4.6,13.0,0,0.599,Medium Risk
+CUST-20518,Account_20518_FinTech,Growth,North America,897.14,0,4.5,-19.0,0,0.619,Medium Risk
+CUST-20519,Account_20519_FinTech,Growth,North America,859.91,1,3.0,18.0,1,0.46,Medium Risk
+CUST-20520,Account_20520_SaaS,Enterprise,Europe,3021.0,0,4.0,57.0,0,0.141,Low Risk
+CUST-20521,Account_20521_Logistics,Growth,Europe,835.91,2,3.67,63.0,1,0.709,High Risk
+CUST-20522,Account_20522_Healthcare,Growth,North America,827.43,2,4.0,42.0,0,0.456,Medium Risk
+CUST-20523,Account_20523_Logistics,Starter,APAC,234.12,2,3.5,71.0,0,0.658,High Risk
+CUST-20524,Account_20524_Media,Enterprise,APAC,3219.31,0,4.75,48.0,0,0.085,Low Risk
+CUST-20525,Account_20525_Healthcare,Growth,APAC,784.49,1,4.0,100.0,0,0.061,Low Risk
+CUST-20526,Account_20526_E-Commerce,Starter,North America,343.14,1,4.0,44.0,0,0.739,High Risk
+CUST-20527,Account_20527_SaaS,Enterprise,APAC,3457.51,0,3.75,59.0,0,0.109,Low Risk
+CUST-20528,Account_20528_Healthcare,Starter,North America,236.34,1,4.33,40.0,1,0.343,Low Risk
+CUST-20529,Account_20529_E-Commerce,Starter,North America,268.48,0,4.0,40.0,0,0.462,Medium Risk
+CUST-20530,Account_20530_SaaS,Enterprise,North America,2588.43,2,3.6,66.0,0,0.078,Low Risk
+CUST-20531,Account_20531_SaaS,Growth,North America,778.55,0,4.0,44.0,0,0.258,Low Risk
+CUST-20532,Account_20532_SaaS,Starter,Europe,245.69,0,4.0,12.0,0,0.659,High Risk
+CUST-20533,Account_20533_E-Commerce,Growth,North America,771.61,0,4.17,60.0,0,0.118,Low Risk
+CUST-20534,Account_20534_E-Commerce,Starter,Europe,258.93,1,4.4,91.0,0,0.338,Low Risk
+CUST-20535,Account_20535_Healthcare,Starter,Europe,294.13,1,4.0,42.0,1,0.624,Medium Risk
+CUST-20536,Account_20536_Logistics,Starter,APAC,297.71,1,3.0,43.0,0,0.651,High Risk
+CUST-20537,Account_20537_E-Commerce,Starter,Europe,288.26,2,4.0,70.0,0,0.605,Medium Risk
+CUST-20538,Account_20538_SaaS,Starter,North America,225.49,1,4.4,49.0,0,0.548,Medium Risk
+CUST-20539,Account_20539_SaaS,Starter,APAC,272.77,0,4.67,53.0,0,0.42,Medium Risk
+CUST-20540,Account_20540_E-Commerce,Starter,North America,245.01,0,5.0,78.0,0,0.154,Low Risk
+CUST-20541,Account_20541_SaaS,Growth,APAC,883.7,1,4.0,42.0,0,0.192,Low Risk
+CUST-20542,Account_20542_Logistics,Starter,North America,252.58,0,4.12,40.0,0,0.363,Medium Risk
+CUST-20543,Account_20543_FinTech,Growth,APAC,800.28,1,4.6,78.0,0,0.113,Low Risk
+CUST-20544,Account_20544_SaaS,Starter,North America,275.37,1,4.0,76.0,1,0.567,Medium Risk
+CUST-20545,Account_20545_Healthcare,Starter,Europe,249.02,2,4.0,34.0,0,0.735,High Risk
+CUST-20546,Account_20546_Healthcare,Starter,APAC,302.94,0,5.0,67.0,0,0.242,Low Risk
+CUST-20547,Account_20547_Media,Starter,North America,244.28,1,4.0,100.0,1,0.302,Low Risk
+CUST-20548,Account_20548_Healthcare,Starter,North America,308.22,1,4.0,4.0,0,0.777,High Risk
+CUST-20549,Account_20549_Healthcare,Growth,North America,998.67,1,4.0,64.0,0,0.287,Low Risk
+CUST-20550,Account_20550_Healthcare,Enterprise,North America,3778.56,0,5.0,88.0,0,0.053,Low Risk
+CUST-20551,Account_20551_SaaS,Enterprise,LATAM,2910.63,1,3.0,50.0,0,0.043,Low Risk
+CUST-20552,Account_20552_E-Commerce,Starter,Europe,231.22,0,4.6,50.0,1,0.575,Medium Risk
+CUST-20553,Account_20553_Healthcare,Starter,Europe,266.67,2,3.83,24.0,1,0.85,High Risk
+CUST-20554,Account_20554_Media,Starter,North America,234.83,1,4.0,47.0,0,0.216,Low Risk
+CUST-20555,Account_20555_Media,Enterprise,Europe,3056.72,0,4.0,40.0,0,0.115,Low Risk
+CUST-20556,Account_20556_Media,Starter,LATAM,272.96,0,5.0,86.0,0,0.387,Medium Risk
+CUST-20557,Account_20557_E-Commerce,Growth,North America,783.09,1,3.4,26.0,0,0.416,Medium Risk
+CUST-20558,Account_20558_Media,Starter,Europe,280.86,1,4.33,33.0,0,0.622,Medium Risk
+CUST-20559,Account_20559_FinTech,Growth,APAC,1039.11,0,4.67,29.0,0,0.174,Low Risk
+CUST-20560,Account_20560_Healthcare,Starter,North America,255.43,1,4.0,98.0,0,0.132,Low Risk
+CUST-20561,Account_20561_Healthcare,Growth,North America,880.31,0,4.5,51.0,0,0.153,Low Risk
+CUST-20562,Account_20562_Healthcare,Starter,North America,261.12,0,3.0,43.0,1,0.588,Medium Risk
+CUST-20563,Account_20563_Media,Starter,Europe,243.13,0,4.33,37.0,0,0.594,Medium Risk
+CUST-20564,Account_20564_Media,Enterprise,North America,2876.12,1,4.4,66.0,0,0.024,Low Risk
+CUST-20565,Account_20565_Healthcare,Enterprise,Europe,3838.71,2,3.33,70.0,0,0.221,Low Risk
+CUST-20566,Account_20566_Media,Starter,North America,266.14,0,4.67,27.0,1,0.52,Medium Risk
+CUST-20567,Account_20567_E-Commerce,Growth,Europe,893.32,0,4.0,96.0,0,0.177,Low Risk
+CUST-20568,Account_20568_Healthcare,Growth,North America,790.52,1,4.62,30.0,1,0.228,Low Risk
+CUST-20569,Account_20569_Logistics,Starter,North America,261.38,0,4.0,20.0,0,0.589,Medium Risk
+CUST-20570,Account_20570_FinTech,Starter,North America,251.66,1,4.33,34.0,1,0.749,High Risk
+CUST-20571,Account_20571_Media,Starter,Europe,268.58,1,4.0,100.0,0,0.355,Medium Risk
+CUST-20572,Account_20572_E-Commerce,Starter,APAC,270.39,1,4.2,33.0,0,0.574,Medium Risk
+CUST-20573,Account_20573_Media,Starter,Europe,272.93,1,4.67,26.0,0,0.604,Medium Risk
+CUST-20574,Account_20574_FinTech,Growth,APAC,798.11,0,4.12,-10.0,0,0.34,Low Risk
+CUST-20575,Account_20575_SaaS,Growth,North America,853.82,1,4.0,42.0,0,0.426,Medium Risk
+CUST-20576,Account_20576_Media,Growth,North America,937.97,0,4.5,33.0,0,0.074,Low Risk
+CUST-20577,Account_20577_Logistics,Enterprise,North America,2603.45,0,4.12,34.0,0,0.074,Low Risk
+CUST-20578,Account_20578_SaaS,Starter,Europe,239.81,0,4.67,15.0,0,0.463,Medium Risk
+CUST-20579,Account_20579_Media,Starter,LATAM,282.83,0,4.0,49.0,0,0.592,Medium Risk
+CUST-20580,Account_20580_SaaS,Growth,Europe,1182.75,0,4.5,-9.0,0,0.704,High Risk
+CUST-20581,Account_20581_E-Commerce,Enterprise,North America,3242.55,0,5.0,20.0,0,0.112,Low Risk
+CUST-20582,Account_20582_Healthcare,Starter,North America,481.53,0,4.5,-18.0,0,0.604,Medium Risk
+CUST-20583,Account_20583_FinTech,Growth,LATAM,859.8,0,5.0,97.0,0,0.085,Low Risk
+CUST-20584,Account_20584_SaaS,Growth,North America,1011.32,1,3.0,100.0,0,0.294,Low Risk
+CUST-20585,Account_20585_Logistics,Starter,Europe,273.99,0,3.67,22.0,0,0.488,Medium Risk
+CUST-20586,Account_20586_Media,Growth,APAC,830.97,0,4.0,40.0,0,0.415,Medium Risk
+CUST-20587,Account_20587_Media,Enterprise,LATAM,2832.25,2,4.25,42.0,0,0.101,Low Risk
+CUST-20588,Account_20588_SaaS,Enterprise,LATAM,3177.39,1,3.5,4.0,0,0.309,Low Risk
+CUST-20589,Account_20589_FinTech,Starter,North America,312.93,0,4.5,65.0,0,0.306,Low Risk
+CUST-20590,Account_20590_Logistics,Enterprise,North America,3567.45,0,5.0,100.0,0,0.031,Low Risk
+CUST-20591,Account_20591_E-Commerce,Starter,LATAM,222.86,1,3.5,45.0,0,0.539,Medium Risk
+CUST-20592,Account_20592_Media,Starter,North America,252.11,1,4.33,47.0,0,0.641,Medium Risk
+CUST-20593,Account_20593_Healthcare,Growth,APAC,793.81,1,4.2,44.0,0,0.336,Low Risk
+CUST-20594,Account_20594_SaaS,Starter,APAC,233.2,0,4.0,38.0,1,0.485,Medium Risk
+CUST-20595,Account_20595_Logistics,Enterprise,Europe,2836.74,1,4.5,81.0,0,0.025,Low Risk
+CUST-20596,Account_20596_E-Commerce,Starter,North America,287.16,0,3.0,89.0,0,0.469,Medium Risk
+CUST-20597,Account_20597_E-Commerce,Growth,North America,898.03,0,5.0,30.0,0,0.173,Low Risk
+CUST-20598,Account_20598_Logistics,Starter,APAC,238.67,1,4.25,12.0,0,0.563,Medium Risk
+CUST-20599,Account_20599_Healthcare,Enterprise,LATAM,2548.47,0,4.0,76.0,0,0.029,Low Risk
+CUST-20600,Account_20600_Healthcare,Starter,North America,236.41,1,4.25,72.0,0,0.427,Medium Risk
+CUST-20601,Account_20601_Healthcare,Starter,Europe,239.99,1,4.17,23.0,1,0.722,High Risk
+CUST-20602,Account_20602_Logistics,Growth,Europe,964.86,0,4.75,40.0,0,0.288,Low Risk
+CUST-20603,Account_20603_FinTech,Starter,North America,269.38,1,4.5,22.0,0,0.803,High Risk
+CUST-20604,Account_20604_Healthcare,Enterprise,Europe,2539.46,0,4.0,69.0,0,0.025,Low Risk
+CUST-20605,Account_20605_SaaS,Starter,Europe,271.66,1,4.4,-10.0,1,0.778,High Risk
+CUST-20606,Account_20606_FinTech,Starter,Europe,254.18,1,4.0,33.0,1,0.669,High Risk
+CUST-20607,Account_20607_E-Commerce,Starter,North America,256.12,0,4.12,14.0,0,0.412,Medium Risk
+CUST-20608,Account_20608_FinTech,Growth,Europe,773.37,0,4.67,37.0,0,0.163,Low Risk
+CUST-20609,Account_20609_Logistics,Growth,North America,815.86,0,5.0,50.0,1,0.13,Low Risk
+CUST-20610,Account_20610_SaaS,Starter,Europe,251.97,0,4.5,22.0,1,0.599,Medium Risk
+CUST-20611,Account_20611_Media,Growth,Europe,866.65,0,4.5,8.0,0,0.475,Medium Risk
+CUST-20612,Account_20612_SaaS,Enterprise,North America,3264.89,0,5.0,15.0,0,0.026,Low Risk
+CUST-20613,Account_20613_Healthcare,Starter,North America,241.89,2,4.5,23.0,0,0.724,High Risk
+CUST-20614,Account_20614_SaaS,Starter,LATAM,208.32,0,4.33,94.0,0,0.166,Low Risk
+CUST-20615,Account_20615_SaaS,Growth,Europe,877.86,0,4.0,33.0,0,0.322,Low Risk
+CUST-20616,Account_20616_FinTech,Growth,APAC,959.85,1,4.2,33.0,0,0.615,Medium Risk
+CUST-20617,Account_20617_Media,Enterprise,North America,3241.96,1,4.0,67.0,0,0.255,Low Risk
+CUST-20618,Account_20618_E-Commerce,Starter,North America,277.2,1,4.33,20.0,1,0.495,Medium Risk
+CUST-20619,Account_20619_SaaS,Starter,Europe,261.57,1,4.0,13.0,1,0.733,High Risk
+CUST-20620,Account_20620_SaaS,Starter,Europe,232.68,1,3.5,19.0,1,0.822,High Risk
+CUST-20621,Account_20621_SaaS,Enterprise,LATAM,2897.35,0,4.75,32.0,0,0.095,Low Risk
+CUST-20622,Account_20622_SaaS,Starter,North America,240.99,1,4.0,37.0,0,0.342,Low Risk
+CUST-20623,Account_20623_Logistics,Starter,Europe,250.67,1,3.5,4.0,0,0.675,High Risk
+CUST-20624,Account_20624_FinTech,Growth,Europe,790.04,0,4.5,64.0,0,0.119,Low Risk
+CUST-20625,Account_20625_Healthcare,Growth,APAC,1005.55,1,4.29,43.0,0,0.499,Medium Risk
+CUST-20626,Account_20626_Media,Starter,LATAM,271.46,1,4.25,39.0,0,0.568,Medium Risk
+CUST-20627,Account_20627_Media,Starter,North America,267.46,1,4.0,6.0,1,0.67,High Risk
+CUST-20628,Account_20628_Media,Growth,Europe,909.54,1,4.8,80.0,0,0.263,Low Risk
+CUST-20629,Account_20629_E-Commerce,Growth,North America,777.07,0,4.67,52.0,1,0.168,Low Risk
+CUST-20630,Account_20630_Logistics,Growth,Europe,993.62,1,4.0,34.0,0,0.481,Medium Risk
+CUST-20631,Account_20631_Media,Starter,Europe,244.46,0,5.0,25.0,0,0.295,Low Risk
+CUST-20632,Account_20632_E-Commerce,Starter,APAC,230.91,1,4.0,45.0,0,0.618,Medium Risk
+CUST-20633,Account_20633_FinTech,Growth,LATAM,826.55,0,4.12,-31.0,0,0.462,Medium Risk
+CUST-20634,Account_20634_FinTech,Growth,LATAM,1010.81,1,4.0,49.0,0,0.626,Medium Risk
+CUST-20635,Account_20635_Healthcare,Enterprise,North America,3456.93,0,4.33,29.0,0,0.329,Low Risk
+CUST-20636,Account_20636_SaaS,Enterprise,Europe,2569.49,0,4.2,42.0,0,0.197,Low Risk
+CUST-20637,Account_20637_Logistics,Enterprise,Europe,3100.5,1,3.67,6.0,0,0.555,Medium Risk
+CUST-20638,Account_20638_FinTech,Enterprise,APAC,2840.46,1,3.75,83.0,0,0.266,Low Risk
+CUST-20639,Account_20639_Healthcare,Starter,North America,243.9,0,4.0,57.0,0,0.266,Low Risk
+CUST-20640,Account_20640_Media,Enterprise,North America,2895.89,1,3.0,19.0,0,0.475,Medium Risk
+CUST-20641,Account_20641_Logistics,Growth,North America,887.77,1,4.0,48.0,1,0.23,Low Risk
+CUST-20642,Account_20642_Healthcare,Starter,APAC,262.25,2,3.8,65.0,0,0.383,Medium Risk
+CUST-20643,Account_20643_E-Commerce,Growth,North America,841.35,0,4.12,15.0,0,0.245,Low Risk
+CUST-20644,Account_20644_FinTech,Growth,APAC,913.65,0,3.0,67.0,0,0.375,Medium Risk
+CUST-20645,Account_20645_SaaS,Growth,North America,961.93,0,4.0,54.0,0,0.116,Low Risk
+CUST-20646,Account_20646_FinTech,Growth,LATAM,999.71,0,4.12,-12.0,0,0.527,Medium Risk
+CUST-20647,Account_20647_E-Commerce,Starter,Europe,225.58,1,3.67,93.0,0,0.269,Low Risk
+CUST-20648,Account_20648_Healthcare,Starter,APAC,253.27,0,5.0,23.0,1,0.552,Medium Risk
+CUST-20649,Account_20649_Logistics,Growth,North America,952.19,0,4.5,97.0,0,0.17,Low Risk
+CUST-20650,Account_20650_E-Commerce,Growth,North America,959.92,0,4.5,42.0,0,0.077,Low Risk
+CUST-20651,Account_20651_Healthcare,Enterprise,APAC,3192.05,2,3.75,10.0,1,0.58,Medium Risk
+CUST-20652,Account_20652_Logistics,Starter,LATAM,232.17,1,4.25,76.0,0,0.491,Medium Risk
+CUST-20653,Account_20653_Healthcare,Starter,Europe,309.37,1,4.0,24.0,0,0.647,Medium Risk
+CUST-20654,Account_20654_FinTech,Starter,Europe,254.76,0,5.0,26.0,0,0.45,Medium Risk
+CUST-20655,Account_20655_Healthcare,Growth,North America,777.48,0,5.0,12.0,0,0.161,Low Risk
+CUST-20656,Account_20656_Logistics,Starter,North America,257.16,1,3.5,43.0,0,0.454,Medium Risk
+CUST-20657,Account_20657_Media,Growth,Europe,947.24,1,2.0,7.0,0,0.841,High Risk
+CUST-20658,Account_20658_Healthcare,Starter,North America,247.27,0,5.0,28.0,1,0.457,Medium Risk
+CUST-20659,Account_20659_Media,Starter,North America,257.44,2,4.0,28.0,0,0.783,High Risk
+CUST-20660,Account_20660_Healthcare,Growth,North America,808.96,0,4.0,69.0,0,0.162,Low Risk
+CUST-20661,Account_20661_Media,Enterprise,LATAM,3420.65,1,4.0,7.0,0,0.201,Low Risk
+CUST-20662,Account_20662_Healthcare,Starter,Europe,212.14,0,3.0,75.0,0,0.315,Low Risk
+CUST-20663,Account_20663_Media,Growth,North America,1081.82,2,3.6,53.0,0,0.483,Medium Risk
+CUST-20664,Account_20664_E-Commerce,Starter,North America,261.04,1,3.5,50.0,0,0.672,High Risk
+CUST-20665,Account_20665_FinTech,Starter,North America,279.15,0,4.5,35.0,0,0.589,Medium Risk
+CUST-20666,Account_20666_SaaS,Starter,North America,329.05,0,5.0,73.0,0,0.193,Low Risk
+CUST-20667,Account_20667_FinTech,Starter,Europe,262.97,1,3.8,16.0,0,0.82,High Risk
+CUST-20668,Account_20668_Logistics,Starter,North America,258.59,1,4.0,100.0,1,0.475,Medium Risk
+CUST-20669,Account_20669_E-Commerce,Starter,LATAM,288.1,1,4.6,50.0,0,0.516,Medium Risk
+CUST-20670,Account_20670_Logistics,Starter,LATAM,282.78,0,4.0,42.0,0,0.602,Medium Risk
+CUST-20671,Account_20671_FinTech,Growth,LATAM,1016.11,0,4.57,73.0,0,0.311,Low Risk
+CUST-20672,Account_20672_SaaS,Growth,North America,952.1,1,4.0,70.0,0,0.536,Medium Risk
+CUST-20673,Account_20673_SaaS,Starter,Europe,277.74,1,4.67,49.0,0,0.58,Medium Risk
+CUST-20674,Account_20674_FinTech,Growth,APAC,1183.78,1,4.5,82.0,0,0.067,Low Risk
+CUST-20675,Account_20675_E-Commerce,Growth,APAC,675.41,1,4.75,59.0,0,0.103,Low Risk
+CUST-20676,Account_20676_E-Commerce,Starter,North America,287.99,0,4.12,34.0,0,0.45,Medium Risk
+CUST-20677,Account_20677_FinTech,Starter,North America,252.26,0,4.67,17.0,0,0.233,Low Risk
+CUST-20678,Account_20678_Healthcare,Growth,LATAM,847.36,1,4.5,7.0,0,0.567,Medium Risk
+CUST-20679,Account_20679_SaaS,Growth,Europe,769.7,1,4.0,72.0,0,0.299,Low Risk
+CUST-20680,Account_20680_E-Commerce,Enterprise,North America,2916.58,1,4.25,36.0,0,0.145,Low Risk
+CUST-20681,Account_20681_E-Commerce,Enterprise,North America,3010.9,2,4.17,54.0,1,0.09,Low Risk
+CUST-20682,Account_20682_Healthcare,Starter,North America,239.02,1,4.0,82.0,0,0.196,Low Risk
+CUST-20683,Account_20683_SaaS,Starter,North America,256.15,0,5.0,58.0,1,0.224,Low Risk
+CUST-20684,Account_20684_E-Commerce,Growth,North America,1003.12,1,4.25,-10.0,0,0.852,High Risk
+CUST-20685,Account_20685_Logistics,Starter,Europe,246.1,2,4.33,77.0,0,0.714,High Risk
+CUST-20686,Account_20686_SaaS,Growth,North America,883.44,0,4.0,37.0,0,0.242,Low Risk
+CUST-20687,Account_20687_FinTech,Growth,LATAM,806.39,0,4.5,41.0,0,0.363,Medium Risk
+CUST-20688,Account_20688_Healthcare,Starter,North America,217.4,0,4.12,78.0,0,0.178,Low Risk
+CUST-20689,Account_20689_FinTech,Growth,Europe,871.77,1,4.0,-43.0,1,0.875,High Risk
+CUST-20690,Account_20690_FinTech,Growth,LATAM,1111.95,0,4.0,42.0,0,0.45,Medium Risk
+CUST-20691,Account_20691_Media,Enterprise,Europe,3297.84,1,4.33,25.0,0,0.397,Medium Risk
+CUST-20692,Account_20692_SaaS,Starter,North America,262.16,0,4.8,11.0,1,0.658,High Risk
+CUST-20693,Account_20693_Logistics,Starter,North America,232.96,2,3.67,34.0,1,0.843,High Risk
+CUST-20694,Account_20694_Media,Enterprise,Europe,2821.63,0,4.0,42.0,0,0.18,Low Risk
+CUST-20695,Account_20695_Logistics,Starter,Europe,246.21,0,4.12,29.0,1,0.493,Medium Risk
+CUST-20696,Account_20696_FinTech,Starter,LATAM,271.4,0,4.5,29.0,0,0.557,Medium Risk
+CUST-20697,Account_20697_Logistics,Growth,LATAM,751.18,0,4.4,8.0,0,0.406,Medium Risk
+CUST-20698,Account_20698_SaaS,Starter,North America,274.36,0,4.0,48.0,1,0.39,Medium Risk
+CUST-20699,Account_20699_FinTech,Growth,LATAM,935.91,1,4.0,47.0,0,0.42,Medium Risk
+CUST-20700,Account_20700_Healthcare,Growth,North America,1051.6,5,3.25,32.0,1,0.819,High Risk
+CUST-20701,Account_20701_Healthcare,Growth,LATAM,895.25,0,5.0,34.0,0,0.217,Low Risk
+CUST-20702,Account_20702_Logistics,Growth,North America,1138.6,1,3.67,63.0,0,0.46,Medium Risk
+CUST-20703,Account_20703_E-Commerce,Starter,North America,212.86,0,5.0,69.0,0,0.092,Low Risk
+CUST-20704,Account_20704_SaaS,Growth,APAC,1105.68,1,3.6,47.0,0,0.273,Low Risk
+CUST-20705,Account_20705_SaaS,Starter,LATAM,234.59,1,4.0,28.0,0,0.716,High Risk
+CUST-20706,Account_20706_Media,Starter,APAC,262.84,1,4.67,47.0,0,0.593,Medium Risk
+CUST-20707,Account_20707_Media,Starter,Europe,225.17,1,3.67,62.0,0,0.713,High Risk
+CUST-20708,Account_20708_E-Commerce,Growth,Europe,981.14,0,4.33,20.0,0,0.536,Medium Risk
+CUST-20709,Account_20709_Healthcare,Enterprise,LATAM,2837.27,0,4.0,48.0,0,0.27,Low Risk
+CUST-20710,Account_20710_Healthcare,Growth,Europe,979.92,0,4.0,-4.0,0,0.707,High Risk
+CUST-20711,Account_20711_E-Commerce,Starter,Europe,246.25,0,4.67,54.0,0,0.281,Low Risk
+CUST-20712,Account_20712_Logistics,Growth,North America,975.11,1,3.5,18.0,0,0.676,High Risk
+CUST-20713,Account_20713_FinTech,Starter,North America,274.95,5,3.0,93.0,1,0.761,High Risk
+CUST-20714,Account_20714_Media,Starter,North America,258.99,0,4.5,31.0,0,0.462,Medium Risk
+CUST-20715,Account_20715_FinTech,Starter,North America,274.47,5,3.5,38.0,0,0.927,High Risk
+CUST-20716,Account_20716_Logistics,Enterprise,Europe,262.46,1,4.0,47.0,1,0.678,High Risk
+CUST-20717,Account_20717_E-Commerce,Enterprise,APAC,2790.64,1,4.0,82.0,0,0.02,Low Risk
+CUST-20718,Account_20718_SaaS,Growth,North America,812.64,0,4.0,75.0,0,0.164,Low Risk
+CUST-20719,Account_20719_Healthcare,Enterprise,North America,2918.53,2,4.0,32.0,0,0.034,Low Risk
+CUST-20720,Account_20720_Logistics,Enterprise,North America,2901.91,2,3.4,52.0,0,0.175,Low Risk
+CUST-20721,Account_20721_SaaS,Growth,LATAM,1000.07,1,3.5,57.0,0,0.52,Medium Risk
+CUST-20722,Account_20722_Media,Growth,Europe,849.31,1,3.83,12.0,0,0.662,High Risk
+CUST-20723,Account_20723_Logistics,Starter,Europe,260.4,1,4.33,50.0,0,0.558,Medium Risk
+CUST-20724,Account_20724_Logistics,Starter,Europe,242.3,0,4.0,29.0,0,0.464,Medium Risk
+CUST-20725,Account_20725_Logistics,Starter,Europe,281.65,0,4.33,54.0,0,0.501,Medium Risk
+CUST-20726,Account_20726_Healthcare,Growth,LATAM,888.97,1,4.33,-15.0,0,0.657,High Risk
+CUST-20727,Account_20727_SaaS,Enterprise,North America,3007.83,2,4.2,72.0,0,0.126,Low Risk
+CUST-20728,Account_20728_SaaS,Growth,North America,927.04,2,3.0,76.0,1,0.469,Medium Risk
+CUST-20729,Account_20729_SaaS,Growth,North America,871.92,0,4.5,6.0,0,0.288,Low Risk
+CUST-20730,Account_20730_SaaS,Starter,North America,233.41,1,4.67,48.0,0,0.329,Low Risk
+CUST-20731,Account_20731_FinTech,Growth,North America,895.38,0,4.0,68.0,1,0.143,Low Risk
+CUST-20732,Account_20732_Healthcare,Starter,North America,268.96,0,5.0,-8.0,0,0.383,Medium Risk
+CUST-20733,Account_20733_Healthcare,Starter,North America,285.86,1,4.0,66.0,0,0.501,Medium Risk
+CUST-20734,Account_20734_Healthcare,Growth,LATAM,1048.56,0,4.12,17.0,0,0.319,Low Risk
+CUST-20735,Account_20735_Media,Starter,North America,309.88,1,4.33,3.0,0,0.832,High Risk
+CUST-20736,Account_20736_Media,Starter,Europe,256.46,1,4.33,38.0,0,0.617,Medium Risk
+CUST-20737,Account_20737_SaaS,Starter,Europe,266.59,1,4.0,51.0,0,0.725,High Risk
+CUST-20738,Account_20738_SaaS,Growth,North America,852.55,0,4.12,54.0,0,0.107,Low Risk
+CUST-20739,Account_20739_Media,Starter,North America,301.78,0,4.33,57.0,0,0.389,Medium Risk
+CUST-20740,Account_20740_E-Commerce,Starter,North America,243.94,1,4.0,34.0,1,0.545,Medium Risk
+CUST-20741,Account_20741_SaaS,Growth,APAC,951.76,0,5.0,34.0,0,0.416,Medium Risk
+CUST-20742,Account_20742_Logistics,Enterprise,APAC,3126.66,1,2.0,55.0,0,0.104,Low Risk
+CUST-20743,Account_20743_SaaS,Growth,LATAM,945.39,0,3.5,42.0,0,0.351,Medium Risk
+CUST-20744,Account_20744_FinTech,Enterprise,North America,3511.92,0,4.67,22.0,0,0.13,Low Risk
+CUST-20745,Account_20745_SaaS,Starter,APAC,236.63,0,4.33,-26.0,0,0.465,Medium Risk
+CUST-20746,Account_20746_FinTech,Growth,LATAM,768.57,1,3.0,0.0,1,0.75,High Risk
+CUST-20747,Account_20747_E-Commerce,Starter,Europe,247.97,2,3.8,57.0,0,0.644,Medium Risk
+CUST-20748,Account_20748_SaaS,Growth,LATAM,1099.68,0,4.0,62.0,0,0.394,Medium Risk
+CUST-20749,Account_20749_Logistics,Starter,Europe,275.23,0,4.75,63.0,0,0.452,Medium Risk
+CUST-20750,Account_20750_Healthcare,Enterprise,Europe,3136.56,2,3.5,28.0,0,0.113,Low Risk
+CUST-20751,Account_20751_Media,Growth,Europe,960.72,1,4.25,22.0,1,0.682,High Risk
+CUST-20752,Account_20752_Healthcare,Starter,LATAM,333.85,3,3.5,27.0,1,0.835,High Risk
+CUST-20753,Account_20753_SaaS,Enterprise,North America,3216.84,1,2.0,1.0,0,0.186,Low Risk
+CUST-20754,Account_20754_Logistics,Growth,North America,785.43,0,4.0,33.0,0,0.114,Low Risk
+CUST-20755,Account_20755_Healthcare,Starter,North America,276.77,0,5.0,58.0,0,0.306,Low Risk
+CUST-20756,Account_20756_FinTech,Starter,North America,256.86,0,4.67,16.0,1,0.426,Medium Risk
+CUST-20757,Account_20757_Media,Starter,Europe,212.71,1,3.33,-2.0,1,0.619,Medium Risk
+CUST-20758,Account_20758_Media,Growth,North America,753.08,0,5.0,74.0,0,0.029,Low Risk
+CUST-20759,Account_20759_Media,Growth,Europe,899.8,0,4.67,60.0,0,0.153,Low Risk
+CUST-20760,Account_20760_E-Commerce,Starter,Europe,270.0,0,4.0,13.0,0,0.563,Medium Risk
+CUST-20761,Account_20761_FinTech,Starter,Europe,261.4,0,4.5,5.0,0,0.796,High Risk
+CUST-20762,Account_20762_Logistics,Enterprise,Europe,3020.87,2,3.75,27.0,0,0.553,Medium Risk
+CUST-20763,Account_20763_SaaS,Starter,North America,240.67,2,3.33,20.0,1,0.748,High Risk
+CUST-20764,Account_20764_Media,Growth,Europe,864.37,1,4.33,41.0,0,0.297,Low Risk
+CUST-20765,Account_20765_Logistics,Growth,APAC,875.08,3,3.67,33.0,0,0.747,High Risk
+CUST-20766,Account_20766_Logistics,Enterprise,Europe,2850.35,0,4.67,69.0,0,0.064,Low Risk
+CUST-20767,Account_20767_Media,Starter,North America,253.03,0,4.75,-4.0,0,0.613,Medium Risk
+CUST-20768,Account_20768_FinTech,Enterprise,Europe,3241.42,1,4.25,100.0,0,0.094,Low Risk
+CUST-20769,Account_20769_Media,Starter,Europe,225.06,2,4.33,49.0,0,0.438,Medium Risk
+CUST-20770,Account_20770_Healthcare,Starter,Europe,216.94,1,3.67,50.0,1,0.506,Medium Risk
+CUST-20771,Account_20771_Logistics,Enterprise,North America,2497.59,1,3.5,21.0,0,0.074,Low Risk
+CUST-20772,Account_20772_SaaS,Starter,LATAM,232.08,1,4.2,25.0,1,0.73,High Risk
+CUST-20773,Account_20773_Logistics,Growth,APAC,894.57,0,4.33,70.0,0,0.113,Low Risk
+CUST-20774,Account_20774_Logistics,Enterprise,APAC,2656.06,1,4.0,10.0,0,0.111,Low Risk
+CUST-20775,Account_20775_Media,Enterprise,North America,3032.22,2,2.67,28.0,0,0.162,Low Risk
+CUST-20776,Account_20776_FinTech,Growth,Europe,1025.38,1,4.62,87.0,0,0.378,Medium Risk
+CUST-20777,Account_20777_FinTech,Growth,North America,979.71,0,4.5,29.0,0,0.454,Medium Risk
+CUST-20778,Account_20778_FinTech,Starter,North America,254.8,2,3.67,60.0,0,0.604,Medium Risk
+CUST-20779,Account_20779_SaaS,Starter,Europe,234.55,0,5.0,41.0,0,0.418,Medium Risk
+CUST-20780,Account_20780_SaaS,Enterprise,LATAM,4058.27,1,3.5,63.0,0,0.451,Medium Risk
+CUST-20781,Account_20781_Logistics,Growth,North America,788.97,1,4.5,5.0,0,0.55,Medium Risk
+CUST-20782,Account_20782_Healthcare,Growth,North America,985.87,0,3.5,54.0,0,0.299,Low Risk
+CUST-20783,Account_20783_E-Commerce,Growth,North America,837.92,0,4.5,23.0,0,0.565,Medium Risk
+CUST-20784,Account_20784_Logistics,Starter,APAC,214.56,0,4.12,37.0,0,0.278,Low Risk
+CUST-20785,Account_20785_Healthcare,Starter,LATAM,240.65,1,3.33,15.0,1,0.803,High Risk
+CUST-20786,Account_20786_Media,Growth,North America,883.17,1,3.33,62.0,0,0.145,Low Risk
+CUST-20787,Account_20787_E-Commerce,Starter,North America,252.03,0,4.5,81.0,0,0.351,Medium Risk
+CUST-20788,Account_20788_FinTech,Growth,North America,980.44,1,4.2,8.0,1,0.661,High Risk
+CUST-20789,Account_20789_Healthcare,Enterprise,APAC,3032.65,2,4.17,87.0,0,0.052,Low Risk
+CUST-20790,Account_20790_SaaS,Growth,North America,844.15,2,2.67,21.0,0,0.653,High Risk
+CUST-20791,Account_20791_E-Commerce,Enterprise,APAC,2682.09,1,3.67,34.0,0,0.238,Low Risk
+CUST-20792,Account_20792_Logistics,Growth,North America,920.75,3,3.5,10.0,0,0.843,High Risk
+CUST-20793,Account_20793_E-Commerce,Growth,Europe,1031.14,0,4.5,6.0,0,0.429,Medium Risk
+CUST-20794,Account_20794_SaaS,Starter,North America,281.1,2,3.8,2.0,1,0.875,High Risk
+CUST-20795,Account_20795_Logistics,Starter,North America,285.49,1,4.5,51.0,0,0.369,Medium Risk
+CUST-20796,Account_20796_Healthcare,Growth,LATAM,943.65,1,3.5,55.0,0,0.572,Medium Risk
+CUST-20797,Account_20797_SaaS,Starter,North America,306.02,1,4.33,61.0,0,0.56,Medium Risk
+CUST-20798,Account_20798_SaaS,Growth,North America,970.94,0,4.0,61.0,0,0.075,Low Risk
+CUST-20799,Account_20799_Healthcare,Growth,North America,986.08,1,3.75,47.0,0,0.062,Low Risk
+CUST-20800,Account_20800_Healthcare,Enterprise,North America,4665.48,1,3.67,26.0,0,0.283,Low Risk
+CUST-20801,Account_20801_E-Commerce,Growth,North America,813.93,1,4.5,15.0,0,0.277,Low Risk
+CUST-20802,Account_20802_E-Commerce,Growth,North America,765.53,1,3.8,69.0,0,0.232,Low Risk
+CUST-20803,Account_20803_FinTech,Starter,North America,271.96,4,3.67,47.0,1,0.805,High Risk
+CUST-20804,Account_20804_Logistics,Enterprise,North America,3157.25,1,4.33,74.0,0,0.058,Low Risk
+CUST-20805,Account_20805_Media,Starter,North America,325.7,1,3.5,60.0,0,0.607,Medium Risk
+CUST-20806,Account_20806_Logistics,Growth,Europe,864.31,1,4.0,16.0,0,0.389,Medium Risk
+CUST-20807,Account_20807_Media,Starter,APAC,256.25,1,4.0,50.0,0,0.595,Medium Risk
+CUST-20808,Account_20808_SaaS,Growth,Europe,835.22,0,4.8,26.0,0,0.105,Low Risk
+CUST-20809,Account_20809_Healthcare,Growth,North America,793.63,1,4.0,15.0,0,0.434,Medium Risk
+CUST-20810,Account_20810_Media,Starter,North America,209.94,0,4.33,58.0,0,0.342,Low Risk
+CUST-20811,Account_20811_Logistics,Growth,APAC,983.98,0,5.0,17.0,0,0.308,Low Risk
+CUST-20812,Account_20812_FinTech,Starter,Europe,238.38,0,5.0,38.0,1,0.395,Medium Risk
+CUST-20813,Account_20813_SaaS,Starter,North America,222.53,0,5.0,23.0,0,0.477,Medium Risk
+CUST-20814,Account_20814_SaaS,Growth,North America,1070.29,0,4.0,66.0,0,0.288,Low Risk
+CUST-20815,Account_20815_Healthcare,Starter,Europe,266.11,2,3.5,44.0,1,0.789,High Risk
+CUST-20816,Account_20816_E-Commerce,Enterprise,North America,3050.02,2,3.67,81.0,0,0.137,Low Risk
+CUST-20817,Account_20817_Media,Starter,Europe,253.74,1,4.0,40.0,0,0.657,High Risk
+CUST-20818,Account_20818_Healthcare,Starter,Europe,307.62,0,4.0,23.0,0,0.585,Medium Risk
+CUST-20819,Account_20819_FinTech,Growth,Europe,1271.21,0,4.0,61.0,0,0.38,Medium Risk
+CUST-20820,Account_20820_SaaS,Growth,APAC,903.64,1,3.0,42.0,0,0.316,Low Risk
+CUST-20821,Account_20821_FinTech,Growth,North America,972.18,2,3.33,31.0,0,0.623,Medium Risk
+CUST-20822,Account_20822_Healthcare,Starter,APAC,245.22,3,3.88,74.0,1,0.658,High Risk
+CUST-20823,Account_20823_Logistics,Starter,North America,284.46,2,3.5,65.0,0,0.585,Medium Risk
+CUST-20824,Account_20824_SaaS,Growth,APAC,759.85,0,4.67,37.0,0,0.385,Medium Risk
+CUST-20825,Account_20825_SaaS,Growth,Europe,1083.94,1,4.75,35.0,0,0.353,Medium Risk
+CUST-20826,Account_20826_SaaS,Growth,North America,801.73,2,3.75,56.0,1,0.313,Low Risk
+CUST-20827,Account_20827_SaaS,Starter,Europe,254.3,0,4.0,18.0,0,0.64,Medium Risk
+CUST-20828,Account_20828_Healthcare,Growth,APAC,1020.44,0,5.0,49.0,0,0.251,Low Risk
+CUST-20829,Account_20829_Media,Starter,North America,251.64,1,4.0,27.0,0,0.526,Medium Risk
+CUST-20830,Account_20830_Logistics,Enterprise,APAC,3105.87,0,4.12,38.0,0,0.04,Low Risk
+CUST-20831,Account_20831_E-Commerce,Starter,North America,266.72,2,2.67,31.0,0,0.848,High Risk
+CUST-20832,Account_20832_FinTech,Starter,APAC,228.0,0,4.67,50.0,0,0.259,Low Risk
+CUST-20833,Account_20833_Healthcare,Growth,APAC,864.9,1,4.0,33.0,0,0.667,High Risk
+CUST-20834,Account_20834_E-Commerce,Starter,North America,230.17,1,4.25,40.0,0,0.288,Low Risk
+CUST-20835,Account_20835_Logistics,Growth,LATAM,923.15,1,3.0,27.0,0,0.766,High Risk
+CUST-20836,Account_20836_SaaS,Starter,North America,281.72,0,4.0,26.0,0,0.518,Medium Risk
+CUST-20837,Account_20837_Logistics,Starter,LATAM,381.08,1,4.5,75.0,0,0.61,Medium Risk
+CUST-20838,Account_20838_Healthcare,Growth,North America,877.41,0,5.0,80.0,0,0.054,Low Risk
+CUST-20839,Account_20839_E-Commerce,Growth,Europe,863.39,2,4.0,17.0,0,0.768,High Risk
+CUST-20840,Account_20840_E-Commerce,Enterprise,APAC,2745.47,1,4.25,59.0,0,0.133,Low Risk
+CUST-20841,Account_20841_Healthcare,Starter,Europe,258.78,0,4.5,34.0,0,0.363,Medium Risk
+CUST-20842,Account_20842_FinTech,Starter,North America,257.19,3,2.75,28.0,1,0.924,High Risk
+CUST-20843,Account_20843_SaaS,Starter,North America,275.47,2,3.33,73.0,0,0.563,Medium Risk
+CUST-20844,Account_20844_Logistics,Starter,APAC,248.21,1,3.75,30.0,0,0.762,High Risk
+CUST-20845,Account_20845_Healthcare,Growth,LATAM,820.08,1,4.5,2.0,1,0.676,High Risk
+CUST-20846,Account_20846_SaaS,Growth,North America,847.02,0,4.0,32.0,0,0.193,Low Risk
+CUST-20847,Account_20847_E-Commerce,Starter,APAC,349.85,2,4.0,76.0,0,0.578,Medium Risk
+CUST-20848,Account_20848_Media,Starter,North America,305.18,0,5.0,13.0,0,0.296,Low Risk
+CUST-20849,Account_20849_Logistics,Starter,North America,233.03,1,4.67,9.0,1,0.733,High Risk
+CUST-20850,Account_20850_Healthcare,Growth,North America,930.7,1,4.25,15.0,1,0.621,Medium Risk
+CUST-20851,Account_20851_Logistics,Growth,North America,1059.3,0,4.67,9.0,0,0.425,Medium Risk
+CUST-20852,Account_20852_Healthcare,Starter,North America,233.34,0,5.0,68.0,0,0.152,Low Risk
+CUST-20853,Account_20853_FinTech,Starter,North America,334.88,0,5.0,73.0,0,0.205,Low Risk
+CUST-20854,Account_20854_Media,Growth,Europe,1039.34,1,3.8,38.0,0,0.698,High Risk
+CUST-20855,Account_20855_FinTech,Starter,North America,263.22,1,3.5,26.0,0,0.686,High Risk
+CUST-20856,Account_20856_Healthcare,Starter,APAC,269.85,0,4.5,60.0,0,0.407,Medium Risk
+CUST-20857,Account_20857_FinTech,Starter,North America,260.49,0,4.75,30.0,0,0.305,Low Risk
+CUST-20858,Account_20858_E-Commerce,Growth,Europe,856.98,0,4.75,36.0,0,0.24,Low Risk
+CUST-20859,Account_20859_Healthcare,Starter,APAC,201.36,1,3.5,-6.0,0,0.663,High Risk
+CUST-20860,Account_20860_E-Commerce,Growth,LATAM,921.5,0,4.5,27.0,0,0.486,Medium Risk
+CUST-20861,Account_20861_Healthcare,Starter,North America,240.44,0,4.0,52.0,0,0.499,Medium Risk
+CUST-20862,Account_20862_E-Commerce,Enterprise,APAC,3081.47,0,4.67,22.0,0,0.043,Low Risk
+CUST-20863,Account_20863_E-Commerce,Starter,APAC,269.2,1,4.0,47.0,1,0.63,Medium Risk
+CUST-20864,Account_20864_Logistics,Growth,Europe,1131.35,2,4.57,86.0,0,0.312,Low Risk
+CUST-20865,Account_20865_Media,Starter,North America,238.06,1,3.33,27.0,0,0.431,Medium Risk
+CUST-20866,Account_20866_Media,Growth,Europe,814.38,2,3.8,29.0,0,0.546,Medium Risk
+CUST-20867,Account_20867_E-Commerce,Starter,LATAM,319.53,1,4.25,76.0,0,0.509,Medium Risk
+CUST-20868,Account_20868_FinTech,Starter,APAC,260.26,0,4.0,71.0,0,0.261,Low Risk
+CUST-20869,Account_20869_Logistics,Growth,Europe,1052.9,0,4.0,62.0,0,0.459,Medium Risk
+CUST-20870,Account_20870_E-Commerce,Growth,North America,986.01,1,4.0,47.0,0,0.492,Medium Risk
+CUST-20871,Account_20871_SaaS,Starter,Europe,235.24,0,4.67,9.0,0,0.46,Medium Risk
+CUST-20872,Account_20872_E-Commerce,Growth,North America,841.06,0,4.12,49.0,0,0.207,Low Risk
+CUST-20873,Account_20873_SaaS,Starter,LATAM,244.41,1,4.67,84.0,1,0.437,Medium Risk
+CUST-20874,Account_20874_E-Commerce,Growth,Europe,862.6,1,3.57,42.0,1,0.681,High Risk
+CUST-20875,Account_20875_Healthcare,Starter,Europe,261.11,0,5.0,29.0,0,0.387,Medium Risk
+CUST-20876,Account_20876_SaaS,Starter,North America,293.1,0,4.0,44.0,0,0.461,Medium Risk
+CUST-20877,Account_20877_Media,Starter,Europe,259.32,2,3.0,43.0,0,0.893,High Risk
+CUST-20878,Account_20878_Logistics,Starter,North America,249.26,2,3.33,45.0,1,0.616,Medium Risk
+CUST-20879,Account_20879_FinTech,Starter,North America,241.54,2,4.25,10.0,0,0.76,High Risk
+CUST-20880,Account_20880_SaaS,Enterprise,LATAM,3140.02,0,4.0,47.0,0,0.049,Low Risk
+CUST-20881,Account_20881_SaaS,Enterprise,APAC,2549.34,1,4.2,47.0,0,0.071,Low Risk
+CUST-20882,Account_20882_E-Commerce,Starter,North America,286.39,0,5.0,41.0,0,0.356,Medium Risk
+CUST-20883,Account_20883_Media,Growth,North America,974.92,1,3.5,36.0,0,0.489,Medium Risk
+CUST-20884,Account_20884_Healthcare,Growth,APAC,916.5,0,4.5,57.0,0,0.238,Low Risk
+CUST-20885,Account_20885_E-Commerce,Enterprise,Europe,3039.42,0,4.67,47.0,0,0.017,Low Risk
+CUST-20886,Account_20886_SaaS,Enterprise,APAC,3701.76,1,4.33,66.0,0,0.105,Low Risk
+CUST-20887,Account_20887_FinTech,Enterprise,LATAM,2831.27,0,5.0,28.0,0,0.053,Low Risk
+CUST-20888,Account_20888_SaaS,Starter,North America,238.24,1,4.0,10.0,1,0.839,High Risk
+CUST-20889,Account_20889_Media,Starter,Europe,265.21,0,5.0,-22.0,1,0.742,High Risk
+CUST-20890,Account_20890_SaaS,Starter,LATAM,242.99,1,3.33,18.0,1,0.854,High Risk
+CUST-20891,Account_20891_FinTech,Starter,APAC,317.68,0,3.0,49.0,0,0.658,High Risk
+CUST-20892,Account_20892_Logistics,Growth,Europe,962.45,1,4.2,34.0,1,0.464,Medium Risk
+CUST-20893,Account_20893_SaaS,Growth,Europe,940.74,0,5.0,56.0,0,0.307,Low Risk
+CUST-20894,Account_20894_FinTech,Growth,North America,981.2,0,4.67,34.0,0,0.357,Medium Risk
+CUST-20895,Account_20895_E-Commerce,Growth,North America,1087.95,0,3.0,37.0,0,0.182,Low Risk
+CUST-20896,Account_20896_FinTech,Growth,North America,883.79,0,4.0,42.0,0,0.26,Low Risk
+CUST-20897,Account_20897_FinTech,Starter,APAC,221.72,2,4.0,81.0,0,0.417,Medium Risk
+CUST-20898,Account_20898_Media,Starter,North America,266.73,1,4.0,15.0,1,0.77,High Risk
+CUST-20899,Account_20899_Healthcare,Starter,North America,244.39,0,4.33,55.0,0,0.435,Medium Risk
+CUST-20900,Account_20900_E-Commerce,Growth,APAC,848.84,0,5.0,-24.0,0,0.32,Low Risk
+CUST-20901,Account_20901_Media,Starter,Europe,279.54,0,3.5,2.0,0,0.788,High Risk
+CUST-20902,Account_20902_Logistics,Starter,Europe,233.27,1,4.33,40.0,1,0.813,High Risk
+CUST-20903,Account_20903_E-Commerce,Growth,Europe,909.14,0,5.0,-2.0,0,0.339,Low Risk
+CUST-20904,Account_20904_Media,Enterprise,Europe,949.45,2,4.25,22.0,0,0.704,High Risk
+CUST-20905,Account_20905_Healthcare,Starter,Europe,270.46,0,5.0,52.0,0,0.415,Medium Risk
+CUST-20906,Account_20906_FinTech,Growth,North America,877.41,1,4.2,59.0,0,0.399,Medium Risk
+CUST-20907,Account_20907_E-Commerce,Starter,APAC,235.03,1,4.86,57.0,0,0.459,Medium Risk
+CUST-20908,Account_20908_FinTech,Enterprise,North America,817.68,0,4.0,25.0,0,0.2,Low Risk
+CUST-20909,Account_20909_Logistics,Growth,North America,908.85,0,4.0,44.0,0,0.241,Low Risk
+CUST-20910,Account_20910_Logistics,Enterprise,Europe,3149.72,0,5.0,52.0,0,0.067,Low Risk
+CUST-20911,Account_20911_Healthcare,Starter,North America,309.4,0,4.5,73.0,0,0.286,Low Risk
+CUST-20912,Account_20912_Healthcare,Growth,Europe,957.76,0,4.33,73.0,0,0.295,Low Risk
+CUST-20913,Account_20913_Healthcare,Enterprise,North America,2825.39,0,4.33,36.0,0,0.057,Low Risk
+CUST-20914,Account_20914_FinTech,Starter,Europe,264.99,1,4.33,53.0,0,0.629,Medium Risk
+CUST-20915,Account_20915_Media,Starter,LATAM,243.98,0,4.6,77.0,1,0.613,Medium Risk
+CUST-20916,Account_20916_FinTech,Starter,LATAM,269.5,2,4.12,29.0,0,0.864,High Risk
+CUST-20917,Account_20917_FinTech,Starter,LATAM,211.19,0,5.0,35.0,0,0.478,Medium Risk
+CUST-20918,Account_20918_Logistics,Growth,Europe,892.82,1,4.4,57.0,1,0.248,Low Risk
+CUST-20919,Account_20919_FinTech,Growth,North America,983.36,1,4.5,33.0,0,0.448,Medium Risk
+CUST-20920,Account_20920_E-Commerce,Starter,Europe,219.68,0,4.5,85.0,0,0.125,Low Risk
+CUST-20921,Account_20921_Media,Growth,North America,687.01,1,3.5,100.0,0,0.047,Low Risk
+CUST-20922,Account_20922_SaaS,Starter,Europe,261.7,0,4.62,34.0,0,0.724,High Risk
+CUST-20923,Account_20923_FinTech,Enterprise,North America,3018.5,1,3.5,60.0,0,0.024,Low Risk
+CUST-20924,Account_20924_FinTech,Starter,North America,338.8,0,4.33,59.0,0,0.398,Medium Risk
+CUST-20925,Account_20925_FinTech,Growth,LATAM,818.02,0,4.5,26.0,0,0.147,Low Risk
+CUST-20926,Account_20926_E-Commerce,Starter,LATAM,247.69,1,4.0,55.0,1,0.522,Medium Risk
+CUST-20927,Account_20927_Media,Starter,APAC,268.11,0,4.0,27.0,0,0.506,Medium Risk
+CUST-20928,Account_20928_E-Commerce,Growth,Europe,955.12,0,5.0,19.0,0,0.163,Low Risk
+CUST-20929,Account_20929_Healthcare,Starter,LATAM,276.89,2,3.8,69.0,1,0.799,High Risk
+CUST-20930,Account_20930_Logistics,Enterprise,LATAM,3829.03,1,4.75,100.0,0,0.053,Low Risk
+CUST-20931,Account_20931_FinTech,Growth,Europe,757.04,4,3.5,54.0,0,0.465,Medium Risk
+CUST-20932,Account_20932_Healthcare,Enterprise,North America,3384.83,0,4.5,60.0,0,0.131,Low Risk
+CUST-20933,Account_20933_E-Commerce,Starter,Europe,242.56,2,2.5,67.0,0,0.77,High Risk
+CUST-20934,Account_20934_Healthcare,Starter,North America,290.16,0,4.0,62.0,0,0.274,Low Risk
+CUST-20935,Account_20935_Logistics,Growth,APAC,855.1,0,5.0,88.0,0,0.1,Low Risk
+CUST-20936,Account_20936_E-Commerce,Starter,LATAM,250.75,0,4.67,35.0,0,0.608,Medium Risk
+CUST-20937,Account_20937_Healthcare,Starter,North America,262.86,0,5.0,-36.0,1,0.646,Medium Risk
+CUST-20938,Account_20938_FinTech,Growth,Europe,917.21,0,5.0,37.0,0,0.176,Low Risk
+CUST-20939,Account_20939_Media,Starter,APAC,230.24,1,4.0,-14.0,1,0.814,High Risk
+CUST-20940,Account_20940_Healthcare,Starter,North America,246.96,2,4.0,48.0,1,0.629,Medium Risk
+CUST-20941,Account_20941_Media,Growth,Europe,898.63,0,4.0,61.0,0,0.231,Low Risk
+CUST-20942,Account_20942_E-Commerce,Growth,North America,850.15,0,4.5,47.0,0,0.122,Low Risk
+CUST-20943,Account_20943_Healthcare,Starter,Europe,242.64,0,4.33,7.0,1,0.815,High Risk
+CUST-20944,Account_20944_FinTech,Growth,North America,1084.76,0,4.0,48.0,0,0.255,Low Risk
+CUST-20945,Account_20945_Logistics,Starter,APAC,256.35,1,3.8,47.0,0,0.632,Medium Risk
+CUST-20946,Account_20946_Healthcare,Starter,Europe,264.45,0,5.0,69.0,0,0.464,Medium Risk
+CUST-20947,Account_20947_E-Commerce,Growth,LATAM,895.97,0,4.75,68.0,0,0.132,Low Risk
+CUST-20948,Account_20948_Media,Starter,APAC,229.58,2,4.17,44.0,1,0.742,High Risk
+CUST-20949,Account_20949_Media,Growth,LATAM,789.43,1,4.33,51.0,0,0.357,Medium Risk
+CUST-20950,Account_20950_Healthcare,Starter,North America,246.28,0,4.0,40.0,0,0.558,Medium Risk
+CUST-20951,Account_20951_FinTech,Growth,Europe,1059.5,0,4.5,62.0,0,0.088,Low Risk
+CUST-20952,Account_20952_FinTech,Growth,North America,911.46,0,5.0,7.0,0,0.202,Low Risk
+CUST-20953,Account_20953_Logistics,Growth,North America,893.01,0,4.12,29.0,0,0.636,Medium Risk
+CUST-20954,Account_20954_Logistics,Enterprise,North America,3081.79,0,4.12,69.0,0,0.011,Low Risk
+CUST-20955,Account_20955_Logistics,Growth,APAC,890.9,2,3.0,14.0,0,0.281,Low Risk
+CUST-20956,Account_20956_FinTech,Growth,Europe,998.75,0,4.5,70.0,0,0.434,Medium Risk
+CUST-20957,Account_20957_Media,Enterprise,Europe,3484.23,0,4.33,60.0,0,0.086,Low Risk
+CUST-20958,Account_20958_SaaS,Growth,North America,1062.55,0,4.25,38.0,0,0.425,Medium Risk
+CUST-20959,Account_20959_Healthcare,Starter,Europe,299.09,2,4.0,52.0,0,0.696,High Risk
+CUST-20960,Account_20960_SaaS,Growth,APAC,993.66,1,3.67,35.0,1,0.799,High Risk
+CUST-20961,Account_20961_Media,Growth,North America,985.83,1,4.5,29.0,0,0.246,Low Risk
+CUST-20962,Account_20962_FinTech,Starter,APAC,397.23,0,4.75,37.0,0,0.518,Medium Risk
+CUST-20963,Account_20963_SaaS,Enterprise,North America,272.53,1,4.33,48.0,0,0.493,Medium Risk
+CUST-20964,Account_20964_Healthcare,Starter,Europe,238.99,1,3.86,80.0,0,0.594,Medium Risk
+CUST-20965,Account_20965_Logistics,Growth,Europe,976.35,1,4.67,74.0,0,0.434,Medium Risk
+CUST-20966,Account_20966_Media,Starter,North America,274.65,1,4.0,-10.0,0,0.813,High Risk
+CUST-20967,Account_20967_SaaS,Starter,Europe,228.58,1,4.0,40.0,0,0.455,Medium Risk
+CUST-20968,Account_20968_FinTech,Growth,APAC,713.53,0,5.0,57.0,0,0.097,Low Risk
+CUST-20969,Account_20969_SaaS,Starter,APAC,243.78,1,3.67,46.0,1,0.643,Medium Risk
+CUST-20970,Account_20970_E-Commerce,Growth,APAC,772.59,0,5.0,40.0,0,0.112,Low Risk
+CUST-20971,Account_20971_Media,Growth,Europe,871.87,0,4.5,5.0,0,0.348,Low Risk
+CUST-20972,Account_20972_FinTech,Starter,Europe,243.72,0,4.33,31.0,0,0.484,Medium Risk
+CUST-20973,Account_20973_SaaS,Starter,North America,282.18,0,4.0,43.0,0,0.415,Medium Risk
+CUST-20974,Account_20974_E-Commerce,Enterprise,Europe,2599.72,0,4.33,68.0,0,0.058,Low Risk
+CUST-20975,Account_20975_E-Commerce,Starter,APAC,312.32,0,5.0,14.0,0,0.517,Medium Risk
+CUST-20976,Account_20976_Logistics,Enterprise,North America,3369.3,0,4.0,77.0,0,0.017,Low Risk
+CUST-20977,Account_20977_FinTech,Starter,North America,210.81,1,4.5,-22.0,0,0.635,Medium Risk
+CUST-20978,Account_20978_Media,Growth,LATAM,885.92,0,4.5,42.0,1,0.593,Medium Risk
+CUST-20979,Account_20979_SaaS,Starter,North America,243.25,0,3.75,43.0,0,0.56,Medium Risk
+CUST-20980,Account_20980_Logistics,Starter,Europe,238.23,1,4.67,49.0,0,0.448,Medium Risk
+CUST-20981,Account_20981_Media,Starter,LATAM,231.1,0,5.0,38.0,1,0.58,Medium Risk
+CUST-20982,Account_20982_Media,Growth,APAC,1081.99,0,4.12,36.0,1,0.362,Medium Risk
+CUST-20983,Account_20983_Healthcare,Starter,LATAM,218.92,0,4.12,96.0,0,0.112,Low Risk
+CUST-20984,Account_20984_FinTech,Starter,North America,273.27,0,4.12,10.0,1,0.734,High Risk
+CUST-20985,Account_20985_Media,Starter,Europe,284.69,1,3.0,62.0,0,0.671,High Risk
+CUST-20986,Account_20986_SaaS,Starter,APAC,273.19,1,4.0,-19.0,0,0.781,High Risk
+CUST-20987,Account_20987_Healthcare,Starter,Europe,276.69,1,2.0,91.0,0,0.59,Medium Risk
+CUST-20988,Account_20988_E-Commerce,Starter,LATAM,299.84,2,4.17,25.0,1,0.867,High Risk
+CUST-20989,Account_20989_E-Commerce,Growth,APAC,1113.07,0,4.0,-17.0,0,0.343,Low Risk
+CUST-20990,Account_20990_Healthcare,Starter,North America,263.76,2,3.5,-15.0,1,0.902,High Risk
+CUST-20991,Account_20991_Healthcare,Starter,North America,302.78,1,4.83,-12.0,0,0.718,High Risk
+CUST-20992,Account_20992_FinTech,Starter,APAC,325.12,2,4.0,51.0,0,0.586,Medium Risk
+CUST-20993,Account_20993_Logistics,Growth,North America,1010.02,2,4.0,2.0,0,0.714,High Risk
+CUST-20994,Account_20994_Media,Growth,North America,1090.76,0,4.33,51.0,0,0.141,Low Risk
+CUST-20995,Account_20995_FinTech,Growth,North America,825.18,0,4.12,52.0,0,0.029,Low Risk
+CUST-20996,Account_20996_SaaS,Starter,North America,273.63,0,4.75,15.0,0,0.478,Medium Risk
+CUST-20997,Account_20997_Healthcare,Growth,APAC,900.45,0,4.25,69.0,0,0.396,Medium Risk
+CUST-20998,Account_20998_SaaS,Growth,Europe,794.4,1,4.33,-3.0,0,0.407,Medium Risk
+CUST-20999,Account_20999_Logistics,Starter,North America,232.59,0,4.25,49.0,1,0.531,Medium Risk
+CUST-21000,Account_21000_E-Commerce,Enterprise,Europe,3289.42,0,4.33,46.0,0,0.107,Low Risk
+CUST-21001,Account_21001_FinTech,Growth,North America,937.31,0,5.0,80.0,0,0.037,Low Risk
+CUST-21002,Account_21002_E-Commerce,Growth,North America,991.42,2,3.5,75.0,0,0.615,Medium Risk
+CUST-21003,Account_21003_Healthcare,Starter,North America,228.29,0,4.43,59.0,0,0.141,Low Risk
+CUST-21004,Account_21004_SaaS,Enterprise,North America,2974.86,0,4.0,43.0,0,0.039,Low Risk
+CUST-21005,Account_21005_Healthcare,Starter,LATAM,217.79,0,4.67,27.0,0,0.32,Low Risk
+CUST-21006,Account_21006_Logistics,Growth,Europe,847.75,0,5.0,54.0,0,0.244,Low Risk
+CUST-21007,Account_21007_Logistics,Starter,Europe,308.91,1,4.33,93.0,0,0.289,Low Risk
+CUST-21008,Account_21008_FinTech,Starter,North America,275.81,1,4.0,49.0,0,0.412,Medium Risk
+CUST-21009,Account_21009_SaaS,Growth,North America,1182.25,1,4.75,100.0,0,0.101,Low Risk
+CUST-21010,Account_21010_Media,Starter,North America,274.13,0,4.17,72.0,0,0.369,Medium Risk
+CUST-21011,Account_21011_Logistics,Enterprise,North America,2842.03,0,5.0,12.0,0,0.049,Low Risk
+CUST-21012,Account_21012_SaaS,Starter,Europe,244.52,1,4.5,64.0,0,0.559,Medium Risk
+CUST-21013,Account_21013_Media,Starter,North America,323.54,1,4.0,51.0,0,0.501,Medium Risk
+CUST-21014,Account_21014_Media,Growth,North America,963.56,0,4.8,38.0,0,0.363,Medium Risk
+CUST-21015,Account_21015_Logistics,Starter,LATAM,246.49,2,1.5,17.0,1,0.945,High Risk
+CUST-21016,Account_21016_Media,Starter,Europe,299.1,0,4.4,23.0,0,0.744,High Risk
+CUST-21017,Account_21017_Media,Starter,North America,248.86,0,4.5,47.0,0,0.419,Medium Risk
+CUST-21018,Account_21018_Logistics,Growth,North America,839.17,0,4.71,13.0,0,0.249,Low Risk
+CUST-21019,Account_21019_E-Commerce,Growth,Europe,1030.32,0,4.33,43.0,0,0.445,Medium Risk
+CUST-21020,Account_21020_Media,Starter,LATAM,246.63,1,4.5,-31.0,1,0.889,High Risk
+CUST-21021,Account_21021_E-Commerce,Starter,Europe,257.63,0,4.0,70.0,0,0.178,Low Risk
+CUST-21022,Account_21022_SaaS,Growth,Europe,865.09,1,2.0,0.0,0,0.852,High Risk
+CUST-21023,Account_21023_FinTech,Starter,North America,211.34,0,5.0,17.0,1,0.465,Medium Risk
+CUST-21024,Account_21024_Healthcare,Growth,North America,1001.68,0,4.0,48.0,0,0.227,Low Risk
+CUST-21025,Account_21025_FinTech,Enterprise,North America,3916.78,0,5.0,35.0,0,0.059,Low Risk
+CUST-21026,Account_21026_E-Commerce,Starter,North America,258.04,1,4.5,3.0,0,0.551,Medium Risk
+CUST-21027,Account_21027_E-Commerce,Starter,APAC,264.68,1,4.25,20.0,1,0.771,High Risk
+CUST-21028,Account_21028_Logistics,Starter,LATAM,213.3,2,3.33,78.0,0,0.549,Medium Risk
+CUST-21029,Account_21029_SaaS,Growth,Europe,782.48,0,4.5,18.0,0,0.304,Low Risk
+CUST-21030,Account_21030_Healthcare,Growth,Europe,879.16,1,3.5,43.0,0,0.434,Medium Risk
+CUST-21031,Account_21031_Healthcare,Growth,North America,834.02,1,4.25,21.0,0,0.278,Low Risk
+CUST-21032,Account_21032_E-Commerce,Growth,North America,833.51,2,3.25,21.0,0,0.372,Medium Risk
+CUST-21033,Account_21033_E-Commerce,Starter,Europe,279.16,1,4.75,99.0,1,0.342,Low Risk
+CUST-21034,Account_21034_Media,Enterprise,North America,2629.93,0,4.12,88.0,0,0.018,Low Risk
+CUST-21035,Account_21035_Healthcare,Starter,North America,260.35,2,3.33,30.0,1,0.605,Medium Risk
+CUST-21036,Account_21036_SaaS,Growth,Europe,1031.14,1,4.25,5.0,1,0.603,Medium Risk
+CUST-21037,Account_21037_SaaS,Growth,Europe,959.14,1,4.25,23.0,0,0.703,High Risk
+CUST-21038,Account_21038_E-Commerce,Enterprise,APAC,3177.72,1,3.0,33.0,0,0.296,Low Risk
+CUST-21039,Account_21039_Logistics,Growth,North America,882.47,1,4.67,97.0,0,0.07,Low Risk
+CUST-21040,Account_21040_E-Commerce,Growth,North America,965.48,0,4.4,-16.0,0,0.809,High Risk
+CUST-21041,Account_21041_Media,Starter,North America,285.94,0,4.0,39.0,0,0.413,Medium Risk
+CUST-21042,Account_21042_Healthcare,Starter,North America,277.66,2,3.0,64.0,1,0.647,Medium Risk
+CUST-21043,Account_21043_SaaS,Starter,APAC,243.39,0,5.0,18.0,0,0.535,Medium Risk
+CUST-21044,Account_21044_FinTech,Growth,Europe,957.98,2,3.75,67.0,0,0.631,Medium Risk
+CUST-21045,Account_21045_Logistics,Enterprise,Europe,3603.01,0,4.33,74.0,0,0.048,Low Risk
+CUST-21046,Account_21046_Logistics,Starter,Europe,261.38,2,3.75,34.0,1,0.775,High Risk
+CUST-21047,Account_21047_FinTech,Enterprise,North America,2959.9,0,4.8,37.0,0,0.027,Low Risk
+CUST-21048,Account_21048_Healthcare,Enterprise,Europe,2851.24,1,4.0,21.0,0,0.208,Low Risk
+CUST-21049,Account_21049_Media,Starter,APAC,234.1,0,4.67,50.0,0,0.157,Low Risk
+CUST-21050,Account_21050_Logistics,Starter,North America,220.14,0,4.12,25.0,0,0.227,Low Risk
+CUST-21051,Account_21051_Healthcare,Starter,LATAM,267.85,0,4.43,73.0,1,0.431,Medium Risk
+CUST-21052,Account_21052_Healthcare,Growth,APAC,984.73,2,4.0,51.0,0,0.538,Medium Risk
+CUST-21053,Account_21053_Media,Growth,Europe,1101.46,0,5.0,84.0,0,0.215,Low Risk
+CUST-21054,Account_21054_Media,Starter,APAC,277.93,2,3.67,30.0,0,0.74,High Risk
+CUST-21055,Account_21055_E-Commerce,Enterprise,Europe,239.61,1,3.67,56.0,0,0.663,High Risk
+CUST-21056,Account_21056_Healthcare,Growth,Europe,1043.69,1,3.5,24.0,0,0.685,High Risk
+CUST-21057,Account_21057_Logistics,Starter,Europe,246.43,0,3.75,48.0,0,0.669,High Risk
+CUST-21058,Account_21058_E-Commerce,Starter,North America,260.27,2,4.0,44.0,1,0.537,Medium Risk
+CUST-21059,Account_21059_Logistics,Starter,North America,256.71,0,4.6,15.0,0,0.535,Medium Risk
+CUST-21060,Account_21060_SaaS,Growth,APAC,923.37,1,3.0,56.0,0,0.284,Low Risk
+CUST-21061,Account_21061_FinTech,Starter,Europe,300.75,0,4.6,63.0,0,0.481,Medium Risk
+CUST-21062,Account_21062_Healthcare,Starter,Europe,243.41,0,5.0,59.0,0,0.345,Low Risk
+CUST-21063,Account_21063_Logistics,Growth,North America,1006.87,1,4.33,71.0,0,0.365,Medium Risk
+CUST-21064,Account_21064_FinTech,Starter,North America,280.94,1,4.0,47.0,0,0.669,High Risk
+CUST-21065,Account_21065_FinTech,Growth,North America,896.25,0,3.0,90.0,0,0.275,Low Risk
+CUST-21066,Account_21066_E-Commerce,Enterprise,Europe,2685.25,0,4.25,44.0,0,0.247,Low Risk
+CUST-21067,Account_21067_SaaS,Starter,Europe,276.72,0,5.0,90.0,0,0.113,Low Risk
+CUST-21068,Account_21068_FinTech,Growth,Europe,876.4,0,5.0,20.0,0,0.275,Low Risk
+CUST-21069,Account_21069_SaaS,Growth,Europe,904.67,0,4.12,-23.0,0,0.355,Medium Risk
+CUST-21070,Account_21070_FinTech,Growth,North America,799.86,0,4.0,41.0,0,0.189,Low Risk
+CUST-21071,Account_21071_Media,Growth,LATAM,1150.63,2,3.33,20.0,0,0.546,Medium Risk
+CUST-21072,Account_21072_Media,Starter,Europe,250.09,0,5.0,19.0,0,0.369,Medium Risk
+CUST-21073,Account_21073_Healthcare,Starter,Europe,303.64,2,3.0,46.0,1,0.819,High Risk
+CUST-21074,Account_21074_Healthcare,Enterprise,Europe,3830.62,0,5.0,31.0,0,0.011,Low Risk
+CUST-21075,Account_21075_Healthcare,Starter,North America,248.64,0,4.12,39.0,0,0.32,Low Risk
+CUST-21076,Account_21076_Healthcare,Starter,Europe,286.01,1,4.0,15.0,1,0.676,High Risk
+CUST-21077,Account_21077_Logistics,Growth,North America,924.57,0,4.33,43.0,0,0.041,Low Risk
+CUST-21078,Account_21078_Healthcare,Enterprise,APAC,2839.96,0,4.67,35.0,0,0.045,Low Risk
+CUST-21079,Account_21079_SaaS,Growth,APAC,952.61,1,4.0,56.0,0,0.483,Medium Risk
+CUST-21080,Account_21080_SaaS,Enterprise,North America,3166.3,0,4.0,63.0,0,0.132,Low Risk
+CUST-21081,Account_21081_Logistics,Starter,LATAM,257.35,1,4.25,10.0,0,0.591,Medium Risk
+CUST-21082,Account_21082_E-Commerce,Growth,Europe,843.61,0,4.0,55.0,0,0.206,Low Risk
+CUST-21083,Account_21083_SaaS,Starter,North America,256.03,2,3.67,22.0,0,0.643,Medium Risk
+CUST-21084,Account_21084_Healthcare,Starter,North America,263.93,1,4.25,33.0,0,0.607,Medium Risk
+CUST-21085,Account_21085_E-Commerce,Enterprise,North America,4068.89,2,4.0,42.0,0,0.182,Low Risk
+CUST-21086,Account_21086_Media,Starter,LATAM,306.74,2,3.83,12.0,0,0.893,High Risk
+CUST-21087,Account_21087_E-Commerce,Starter,Europe,281.22,1,4.33,-6.0,0,0.7,High Risk
+CUST-21088,Account_21088_Media,Starter,Europe,270.64,1,4.0,87.0,0,0.35,Low Risk
+CUST-21089,Account_21089_Media,Growth,North America,905.12,1,2.0,100.0,0,0.327,Low Risk
+CUST-21090,Account_21090_SaaS,Growth,North America,940.01,2,4.0,65.0,0,0.333,Low Risk
+CUST-21091,Account_21091_E-Commerce,Enterprise,Europe,3444.78,1,3.67,66.0,0,0.195,Low Risk
+CUST-21092,Account_21092_E-Commerce,Growth,North America,934.02,0,4.0,96.0,0,0.075,Low Risk
+CUST-21093,Account_21093_SaaS,Starter,LATAM,264.09,1,4.33,16.0,0,0.759,High Risk
+CUST-21094,Account_21094_Logistics,Starter,North America,226.62,0,4.12,68.0,0,0.253,Low Risk
+CUST-21095,Account_21095_Logistics,Enterprise,North America,2581.03,0,4.12,62.0,0,0.064,Low Risk
+CUST-21096,Account_21096_FinTech,Growth,APAC,997.92,0,4.75,42.0,1,0.48,Medium Risk
+CUST-21097,Account_21097_SaaS,Growth,LATAM,1073.41,0,3.5,35.0,0,0.417,Medium Risk
+CUST-21098,Account_21098_E-Commerce,Enterprise,Europe,3613.97,0,4.67,59.0,0,0.109,Low Risk
+CUST-21099,Account_21099_E-Commerce,Growth,North America,872.31,0,4.12,94.0,1,0.178,Low Risk
+CUST-21100,Account_21100_Media,Starter,APAC,240.12,1,4.0,-14.0,1,0.819,High Risk
+CUST-21101,Account_21101_SaaS,Growth,North America,864.61,2,3.67,29.0,1,0.7,High Risk
+CUST-21102,Account_21102_Healthcare,Growth,Europe,933.26,1,4.0,40.0,0,0.598,Medium Risk
+CUST-21103,Account_21103_E-Commerce,Enterprise,Europe,653.52,0,5.0,62.0,0,0.159,Low Risk
+CUST-21104,Account_21104_Logistics,Growth,North America,764.51,0,4.0,32.0,0,0.118,Low Risk
+CUST-21105,Account_21105_Logistics,Starter,Europe,272.7,1,3.67,6.0,0,0.789,High Risk
+CUST-21106,Account_21106_Media,Starter,Europe,266.46,4,3.57,37.0,1,0.821,High Risk
+CUST-21107,Account_21107_Media,Starter,North America,263.42,0,4.67,59.0,0,0.276,Low Risk
+CUST-21108,Account_21108_Media,Starter,LATAM,281.7,1,3.8,76.0,0,0.669,High Risk
+CUST-21109,Account_21109_SaaS,Growth,Europe,935.59,3,3.0,76.0,0,0.346,Low Risk
+CUST-21110,Account_21110_Logistics,Starter,APAC,280.32,1,3.0,35.0,0,0.642,Medium Risk
+CUST-21111,Account_21111_Logistics,Growth,Europe,906.42,0,4.67,46.0,0,0.22,Low Risk
+CUST-21112,Account_21112_FinTech,Starter,North America,240.74,0,4.67,81.0,0,0.344,Low Risk
+CUST-21113,Account_21113_Logistics,Growth,North America,941.53,0,4.5,7.0,0,0.311,Low Risk
+CUST-21114,Account_21114_Media,Starter,Europe,289.53,0,5.0,97.0,0,0.129,Low Risk
+CUST-21115,Account_21115_Logistics,Starter,North America,281.87,0,4.5,40.0,0,0.387,Medium Risk
+CUST-21116,Account_21116_FinTech,Growth,Europe,1034.16,0,4.0,30.0,0,0.443,Medium Risk
+CUST-21117,Account_21117_Media,Starter,North America,358.39,0,4.33,76.0,0,0.206,Low Risk
+CUST-21118,Account_21118_SaaS,Starter,APAC,279.34,0,4.4,85.0,0,0.263,Low Risk
+CUST-21119,Account_21119_Media,Starter,North America,285.15,1,4.0,28.0,0,0.664,High Risk
+CUST-21120,Account_21120_Healthcare,Starter,Europe,245.74,0,5.0,34.0,0,0.472,Medium Risk
+CUST-21121,Account_21121_SaaS,Starter,North America,281.45,1,3.5,9.0,0,0.758,High Risk
+CUST-21122,Account_21122_Media,Enterprise,North America,2607.64,1,4.33,36.0,0,0.043,Low Risk
+CUST-21123,Account_21123_FinTech,Growth,North America,896.9,3,3.5,-11.0,1,0.769,High Risk
+CUST-21124,Account_21124_Media,Growth,Europe,961.69,0,4.0,60.0,1,0.605,Medium Risk
+CUST-21125,Account_21125_SaaS,Starter,APAC,226.03,0,5.0,75.0,0,0.105,Low Risk
+CUST-21126,Account_21126_E-Commerce,Starter,Europe,247.48,0,4.5,23.0,1,0.483,Medium Risk
+CUST-21127,Account_21127_Media,Starter,North America,234.17,1,4.2,-48.0,1,0.746,High Risk
+CUST-21128,Account_21128_SaaS,Growth,North America,983.18,1,4.0,38.0,0,0.401,Medium Risk
+CUST-21129,Account_21129_FinTech,Starter,Europe,226.63,0,4.0,47.0,0,0.413,Medium Risk
+CUST-21130,Account_21130_E-Commerce,Starter,North America,229.7,1,4.33,4.0,0,0.481,Medium Risk
+CUST-21131,Account_21131_Media,Growth,Europe,847.73,1,4.0,2.0,0,0.272,Low Risk
+CUST-21132,Account_21132_SaaS,Starter,APAC,248.42,0,5.0,-19.0,0,0.547,Medium Risk
+CUST-21133,Account_21133_SaaS,Starter,Europe,244.21,0,4.67,11.0,0,0.389,Medium Risk
+CUST-21134,Account_21134_SaaS,Enterprise,North America,3180.25,1,3.5,22.0,1,0.368,Medium Risk
+CUST-21135,Account_21135_Logistics,Starter,LATAM,210.39,0,5.0,34.0,0,0.231,Low Risk
+CUST-21136,Account_21136_Media,Starter,APAC,262.16,0,4.5,-15.0,1,0.698,High Risk
+CUST-21137,Account_21137_Healthcare,Starter,North America,284.68,0,4.5,45.0,0,0.23,Low Risk
+CUST-21138,Account_21138_SaaS,Starter,APAC,259.59,2,3.75,16.0,1,0.793,High Risk
+CUST-21139,Account_21139_Logistics,Starter,Europe,286.39,1,3.67,10.0,1,0.77,High Risk
+CUST-21140,Account_21140_Healthcare,Starter,Europe,256.55,1,4.0,74.0,1,0.513,Medium Risk
+CUST-21141,Account_21141_E-Commerce,Enterprise,APAC,2850.89,0,4.0,49.0,0,0.135,Low Risk
+CUST-21142,Account_21142_Media,Starter,Europe,240.89,0,5.0,98.0,0,0.107,Low Risk
+CUST-21143,Account_21143_E-Commerce,Starter,North America,269.63,0,4.67,48.0,1,0.342,Low Risk
+CUST-21144,Account_21144_FinTech,Growth,Europe,833.96,0,4.5,69.0,0,0.083,Low Risk
+CUST-21145,Account_21145_Healthcare,Enterprise,Europe,301.36,1,4.33,13.0,0,0.762,High Risk
+CUST-21146,Account_21146_Media,Starter,North America,298.69,1,4.5,56.0,0,0.383,Medium Risk
+CUST-21147,Account_21147_Media,Starter,APAC,267.51,0,4.5,3.0,1,0.545,Medium Risk
+CUST-21148,Account_21148_FinTech,Starter,North America,283.11,1,3.67,63.0,0,0.463,Medium Risk
+CUST-21149,Account_21149_E-Commerce,Growth,North America,1030.22,2,4.0,72.0,0,0.512,Medium Risk
+CUST-21150,Account_21150_SaaS,Growth,Europe,759.57,0,4.5,5.0,0,0.424,Medium Risk
+CUST-21151,Account_21151_Media,Starter,APAC,268.75,0,5.0,1.0,1,0.52,Medium Risk
+CUST-21152,Account_21152_FinTech,Starter,Europe,232.0,0,3.5,75.0,0,0.388,Medium Risk
+CUST-21153,Account_21153_Media,Starter,Europe,258.5,0,4.67,23.0,0,0.322,Low Risk
+CUST-21154,Account_21154_SaaS,Growth,North America,1140.16,1,4.0,23.0,0,0.587,Medium Risk
+CUST-21155,Account_21155_E-Commerce,Growth,APAC,999.96,1,4.0,81.0,0,0.282,Low Risk
+CUST-21156,Account_21156_Healthcare,Growth,North America,964.24,1,4.0,24.0,0,0.494,Medium Risk
+CUST-21157,Account_21157_Healthcare,Enterprise,APAC,3567.18,1,4.57,23.0,0,0.239,Low Risk
+CUST-21158,Account_21158_SaaS,Starter,North America,247.8,2,3.5,35.0,0,0.713,High Risk
+CUST-21159,Account_21159_Media,Starter,LATAM,279.81,0,5.0,16.0,0,0.569,Medium Risk
+CUST-21160,Account_21160_Media,Enterprise,North America,2988.01,0,4.8,46.0,0,0.125,Low Risk
+CUST-21161,Account_21161_Media,Starter,APAC,242.36,2,4.0,64.0,0,0.279,Low Risk
+CUST-21162,Account_21162_Healthcare,Starter,Europe,283.55,0,4.0,40.0,0,0.6,Medium Risk
+CUST-21163,Account_21163_E-Commerce,Starter,North America,260.66,0,5.0,12.0,0,0.671,High Risk
+CUST-21164,Account_21164_SaaS,Starter,North America,312.07,1,3.0,38.0,0,0.741,High Risk
+CUST-21165,Account_21165_FinTech,Starter,Europe,319.51,2,3.75,17.0,1,0.818,High Risk
+CUST-21166,Account_21166_SaaS,Starter,APAC,280.19,0,4.5,75.0,0,0.442,Medium Risk
+CUST-21167,Account_21167_FinTech,Growth,Europe,948.78,0,3.0,83.0,0,0.067,Low Risk
+CUST-21168,Account_21168_E-Commerce,Starter,LATAM,233.47,0,5.0,69.0,0,0.427,Medium Risk
+CUST-21169,Account_21169_SaaS,Growth,APAC,872.34,1,3.67,62.0,0,0.369,Medium Risk
+CUST-21170,Account_21170_Healthcare,Growth,North America,870.21,0,4.6,60.0,0,0.048,Low Risk
+CUST-21171,Account_21171_Logistics,Enterprise,LATAM,3284.52,1,4.0,72.0,0,0.05,Low Risk
+CUST-21172,Account_21172_E-Commerce,Starter,North America,286.59,0,4.0,51.0,0,0.381,Medium Risk
+CUST-21173,Account_21173_Media,Growth,Europe,1020.08,1,3.67,53.0,0,0.621,Medium Risk
+CUST-21174,Account_21174_Media,Starter,APAC,293.38,1,2.0,41.0,0,0.719,High Risk
+CUST-21175,Account_21175_SaaS,Starter,APAC,276.68,5,3.0,-3.0,1,0.968,High Risk
+CUST-21176,Account_21176_E-Commerce,Enterprise,North America,3130.03,1,3.67,53.0,0,0.227,Low Risk
+CUST-21177,Account_21177_SaaS,Starter,North America,289.57,1,3.0,30.0,0,0.581,Medium Risk
+CUST-21178,Account_21178_E-Commerce,Starter,North America,252.28,2,3.25,58.0,1,0.739,High Risk
+CUST-21179,Account_21179_SaaS,Starter,LATAM,243.33,0,4.67,-36.0,0,0.677,High Risk
+CUST-21180,Account_21180_Media,Growth,Europe,761.25,1,2.0,30.0,1,0.755,High Risk
+CUST-21181,Account_21181_Healthcare,Growth,APAC,870.34,0,4.5,12.0,0,0.102,Low Risk
+CUST-21182,Account_21182_Healthcare,Growth,APAC,862.2,0,4.0,69.0,0,0.198,Low Risk
+CUST-21183,Account_21183_Media,Starter,Europe,277.09,0,5.0,35.0,0,0.316,Low Risk
+CUST-21184,Account_21184_FinTech,Growth,North America,1231.79,1,4.25,-3.0,0,0.606,Medium Risk
+CUST-21185,Account_21185_E-Commerce,Starter,APAC,246.83,1,3.5,97.0,0,0.239,Low Risk
+CUST-21186,Account_21186_SaaS,Starter,North America,260.88,0,4.0,10.0,0,0.633,Medium Risk
+CUST-21187,Account_21187_Logistics,Starter,North America,242.46,0,5.0,8.0,0,0.205,Low Risk
+CUST-21188,Account_21188_Logistics,Starter,North America,326.15,2,3.67,10.0,1,0.739,High Risk
+CUST-21189,Account_21189_Healthcare,Enterprise,North America,3636.2,1,3.0,77.0,0,0.175,Low Risk
+CUST-21190,Account_21190_Logistics,Enterprise,North America,3152.97,0,4.0,69.0,1,0.038,Low Risk
+CUST-21191,Account_21191_SaaS,Starter,North America,257.5,1,3.75,0.0,0,0.658,High Risk
+CUST-21192,Account_21192_Healthcare,Starter,Europe,222.58,2,3.75,53.0,1,0.56,Medium Risk
+CUST-21193,Account_21193_SaaS,Growth,APAC,847.68,0,4.67,0.0,0,0.519,Medium Risk
+CUST-21194,Account_21194_Healthcare,Growth,North America,923.77,1,4.0,42.0,0,0.456,Medium Risk
+CUST-21195,Account_21195_Healthcare,Enterprise,North America,2974.56,0,4.0,43.0,0,0.096,Low Risk
+CUST-21196,Account_21196_FinTech,Starter,North America,283.88,2,4.0,31.0,0,0.756,High Risk
+CUST-21197,Account_21197_E-Commerce,Enterprise,Europe,2799.51,1,3.67,6.0,0,0.202,Low Risk
+CUST-21198,Account_21198_FinTech,Enterprise,Europe,2624.5,0,4.67,100.0,0,0.014,Low Risk
+CUST-21199,Account_21199_E-Commerce,Starter,North America,225.69,1,3.5,54.0,0,0.368,Medium Risk
+CUST-21200,Account_21200_E-Commerce,Starter,North America,292.01,0,4.12,54.0,0,0.355,Medium Risk
+CUST-21201,Account_21201_E-Commerce,Starter,Europe,259.13,0,4.0,68.0,0,0.235,Low Risk
+CUST-21202,Account_21202_E-Commerce,Enterprise,North America,287.25,0,4.0,36.0,0,0.251,Low Risk
+CUST-21203,Account_21203_FinTech,Enterprise,North America,3477.45,1,3.5,39.0,0,0.051,Low Risk
+CUST-21204,Account_21204_Healthcare,Growth,APAC,1020.43,1,4.0,66.0,1,0.321,Low Risk
+CUST-21205,Account_21205_E-Commerce,Growth,North America,851.65,1,3.67,82.0,0,0.197,Low Risk
+CUST-21206,Account_21206_Logistics,Growth,North America,939.32,1,4.0,-1.0,0,0.386,Medium Risk
+CUST-21207,Account_21207_SaaS,Starter,North America,269.45,1,4.0,36.0,1,0.564,Medium Risk
+CUST-21208,Account_21208_Healthcare,Enterprise,Europe,3315.4,2,3.0,22.0,0,0.507,Medium Risk
+CUST-21209,Account_21209_Media,Growth,LATAM,999.48,0,4.0,14.0,0,0.727,High Risk
+CUST-21210,Account_21210_Healthcare,Starter,North America,199.57,0,4.12,46.0,0,0.359,Medium Risk
+CUST-21211,Account_21211_Healthcare,Growth,APAC,958.04,1,3.0,45.0,1,0.523,Medium Risk
+CUST-21212,Account_21212_Media,Starter,APAC,236.21,0,4.5,10.0,0,0.413,Medium Risk
+CUST-21213,Account_21213_FinTech,Growth,Europe,848.27,0,4.6,42.0,0,0.473,Medium Risk
+CUST-21214,Account_21214_SaaS,Growth,APAC,770.39,0,4.0,23.0,0,0.253,Low Risk
+CUST-21215,Account_21215_Healthcare,Enterprise,North America,2824.1,0,5.0,100.0,0,0.007,Low Risk
+CUST-21216,Account_21216_Logistics,Growth,Europe,698.78,0,4.6,49.0,0,0.306,Low Risk
+CUST-21217,Account_21217_SaaS,Growth,LATAM,829.39,0,3.0,89.0,0,0.149,Low Risk
+CUST-21218,Account_21218_SaaS,Starter,APAC,282.47,0,4.5,30.0,0,0.388,Medium Risk
+CUST-21219,Account_21219_Healthcare,Growth,North America,860.12,1,4.4,-11.0,0,0.67,High Risk
+CUST-21220,Account_21220_FinTech,Starter,LATAM,274.11,3,2.67,76.0,0,0.678,High Risk
+CUST-21221,Account_21221_FinTech,Starter,Europe,288.64,0,4.12,49.0,0,0.316,Low Risk
+CUST-21222,Account_21222_Logistics,Starter,North America,253.31,0,5.0,57.0,0,0.298,Low Risk
+CUST-21223,Account_21223_E-Commerce,Enterprise,North America,3968.03,0,5.0,79.0,0,0.025,Low Risk
+CUST-21224,Account_21224_Healthcare,Enterprise,Europe,3184.58,0,4.12,45.0,0,0.216,Low Risk
+CUST-21225,Account_21225_Logistics,Starter,North America,269.89,1,4.17,-27.0,1,0.914,High Risk
+CUST-21226,Account_21226_FinTech,Growth,North America,1030.1,3,4.0,78.0,0,0.424,Medium Risk
+CUST-21227,Account_21227_Logistics,Enterprise,North America,298.33,0,4.0,53.0,0,0.587,Medium Risk
+CUST-21228,Account_21228_FinTech,Starter,North America,313.72,0,4.5,68.0,0,0.33,Low Risk
+CUST-21229,Account_21229_Healthcare,Enterprise,Europe,3183.29,1,3.0,21.0,0,0.479,Medium Risk
+CUST-21230,Account_21230_E-Commerce,Starter,North America,353.37,0,5.0,32.0,0,0.299,Low Risk
+CUST-21231,Account_21231_E-Commerce,Growth,North America,784.49,2,4.2,38.0,0,0.459,Medium Risk
+CUST-21232,Account_21232_E-Commerce,Growth,North America,1062.42,0,4.0,65.0,0,0.184,Low Risk
+CUST-21233,Account_21233_E-Commerce,Growth,Europe,925.04,1,4.0,58.0,0,0.274,Low Risk
+CUST-21234,Account_21234_FinTech,Growth,Europe,930.19,1,4.25,39.0,0,0.278,Low Risk
+CUST-21235,Account_21235_Media,Growth,North America,935.22,0,4.33,46.0,0,0.287,Low Risk
+CUST-21236,Account_21236_Logistics,Enterprise,Europe,3383.24,0,4.5,63.0,0,0.209,Low Risk
+CUST-21237,Account_21237_SaaS,Starter,Europe,302.32,0,4.33,9.0,0,0.456,Medium Risk
+CUST-21238,Account_21238_Healthcare,Starter,Europe,255.75,1,3.75,31.0,1,0.691,High Risk
+CUST-21239,Account_21239_FinTech,Growth,Europe,1109.18,2,4.0,9.0,1,0.805,High Risk
+CUST-21240,Account_21240_Logistics,Starter,North America,235.74,0,4.5,-15.0,1,0.679,High Risk
+CUST-21241,Account_21241_Logistics,Starter,North America,266.51,1,5.0,2.0,1,0.503,Medium Risk
+CUST-21242,Account_21242_SaaS,Growth,APAC,973.21,0,4.2,40.0,0,0.56,Medium Risk
+CUST-21243,Account_21243_Logistics,Starter,North America,311.49,1,3.0,34.0,0,0.574,Medium Risk
+CUST-21244,Account_21244_Healthcare,Starter,North America,315.5,3,3.83,36.0,0,0.728,High Risk
+CUST-21245,Account_21245_Media,Enterprise,Europe,2615.44,1,4.25,4.0,0,0.103,Low Risk
+CUST-21246,Account_21246_E-Commerce,Starter,Europe,256.0,0,4.0,33.0,0,0.307,Low Risk
+CUST-21247,Account_21247_SaaS,Growth,North America,796.57,5,3.0,33.0,1,0.686,High Risk
+CUST-21248,Account_21248_FinTech,Enterprise,North America,3302.28,0,4.5,70.0,0,0.062,Low Risk
+CUST-21249,Account_21249_Healthcare,Starter,Europe,236.87,1,3.0,49.0,0,0.695,High Risk
+CUST-21250,Account_21250_Media,Growth,Europe,770.97,1,2.0,40.0,0,0.637,Medium Risk
+CUST-21251,Account_21251_Logistics,Growth,North America,834.56,1,4.0,95.0,0,0.36,Medium Risk
+CUST-21252,Account_21252_FinTech,Enterprise,Europe,3313.78,1,4.0,26.0,0,0.232,Low Risk
+CUST-21253,Account_21253_FinTech,Starter,Europe,265.53,1,4.0,53.0,1,0.642,Medium Risk
+CUST-21254,Account_21254_Media,Growth,Europe,823.29,0,4.0,7.0,0,0.373,Medium Risk
+CUST-21255,Account_21255_E-Commerce,Growth,North America,1181.57,1,4.0,53.0,0,0.387,Medium Risk
+CUST-21256,Account_21256_E-Commerce,Enterprise,Europe,3133.27,2,3.0,71.0,0,0.295,Low Risk
+CUST-21257,Account_21257_Healthcare,Growth,APAC,886.16,0,4.5,51.0,0,0.188,Low Risk
+CUST-21258,Account_21258_SaaS,Growth,LATAM,987.7,1,4.0,84.0,0,0.366,Medium Risk
+CUST-21259,Account_21259_SaaS,Starter,North America,218.77,0,4.5,3.0,0,0.704,High Risk
+CUST-21260,Account_21260_SaaS,Starter,North America,247.68,1,3.75,62.0,1,0.429,Medium Risk
+CUST-21261,Account_21261_FinTech,Starter,APAC,253.22,5,3.67,50.0,1,0.925,High Risk
+CUST-21262,Account_21262_FinTech,Starter,LATAM,254.58,1,3.33,62.0,1,0.804,High Risk
+CUST-21263,Account_21263_Healthcare,Starter,APAC,278.18,1,4.33,31.0,1,0.763,High Risk
+CUST-21264,Account_21264_Media,Growth,North America,876.26,1,3.67,18.0,0,0.615,Medium Risk
+CUST-21265,Account_21265_E-Commerce,Starter,North America,333.36,0,5.0,39.0,0,0.281,Low Risk
+CUST-21266,Account_21266_FinTech,Growth,APAC,882.27,0,4.5,10.0,0,0.313,Low Risk
+CUST-21267,Account_21267_E-Commerce,Starter,North America,287.37,0,3.5,24.0,0,0.644,Medium Risk
+CUST-21268,Account_21268_E-Commerce,Growth,North America,896.97,0,4.5,35.0,0,0.536,Medium Risk
+CUST-21269,Account_21269_FinTech,Starter,North America,257.63,2,3.75,60.0,0,0.706,High Risk
+CUST-21270,Account_21270_Logistics,Growth,APAC,817.57,1,3.5,59.0,1,0.283,Low Risk
+CUST-21271,Account_21271_SaaS,Growth,North America,970.66,0,4.33,67.0,0,0.257,Low Risk
+CUST-21272,Account_21272_Healthcare,Growth,North America,875.43,0,4.0,22.0,1,0.455,Medium Risk
+CUST-21273,Account_21273_SaaS,Growth,APAC,853.6,0,4.33,44.0,1,0.429,Medium Risk
+CUST-21274,Account_21274_E-Commerce,Starter,Europe,232.07,0,4.67,9.0,1,0.559,Medium Risk
+CUST-21275,Account_21275_Logistics,Starter,APAC,288.97,0,3.5,47.0,0,0.522,Medium Risk
+CUST-21276,Account_21276_SaaS,Starter,APAC,230.38,1,2.5,69.0,1,0.652,High Risk
+CUST-21277,Account_21277_E-Commerce,Growth,Europe,900.2,0,3.5,60.0,0,0.336,Low Risk
+CUST-21278,Account_21278_Logistics,Enterprise,LATAM,2783.64,3,3.67,-4.0,1,0.824,High Risk
+CUST-21279,Account_21279_Media,Growth,LATAM,913.89,1,3.0,69.0,0,0.481,Medium Risk
+CUST-21280,Account_21280_Healthcare,Enterprise,APAC,2568.82,0,5.0,66.0,0,0.044,Low Risk
+CUST-21281,Account_21281_Logistics,Enterprise,North America,282.44,0,4.0,44.0,1,0.434,Medium Risk
+CUST-21282,Account_21282_Logistics,Starter,North America,236.12,0,3.0,70.0,1,0.498,Medium Risk
+CUST-21283,Account_21283_E-Commerce,Starter,North America,259.76,0,4.67,38.0,0,0.658,High Risk
+CUST-21284,Account_21284_FinTech,Starter,APAC,244.27,1,4.5,53.0,1,0.46,Medium Risk
+CUST-21285,Account_21285_Media,Starter,LATAM,254.32,1,4.0,32.0,0,0.67,High Risk
+CUST-21286,Account_21286_E-Commerce,Starter,North America,304.05,2,4.25,83.0,0,0.209,Low Risk
+CUST-21287,Account_21287_Healthcare,Starter,APAC,235.9,1,4.6,37.0,1,0.564,Medium Risk
+CUST-21288,Account_21288_FinTech,Growth,Europe,1043.28,0,4.33,34.0,0,0.195,Low Risk
+CUST-21289,Account_21289_Logistics,Enterprise,APAC,1186.05,2,4.0,46.0,0,0.545,Medium Risk
+CUST-21290,Account_21290_Media,Growth,LATAM,855.49,1,4.0,88.0,0,0.103,Low Risk
+CUST-21291,Account_21291_Logistics,Starter,LATAM,264.6,4,3.2,58.0,1,0.958,High Risk
+CUST-21292,Account_21292_Healthcare,Enterprise,APAC,3772.31,2,4.0,48.0,0,0.355,Medium Risk
+CUST-21293,Account_21293_Logistics,Growth,Europe,944.42,1,4.2,69.0,0,0.347,Low Risk
+CUST-21294,Account_21294_E-Commerce,Starter,North America,244.22,0,5.0,11.0,1,0.531,Medium Risk
+CUST-21295,Account_21295_E-Commerce,Growth,North America,889.36,1,4.33,39.0,0,0.161,Low Risk
+CUST-21296,Account_21296_FinTech,Starter,North America,233.67,0,4.0,13.0,0,0.673,High Risk
+CUST-21297,Account_21297_Media,Starter,North America,243.49,0,4.4,14.0,0,0.542,Medium Risk
+CUST-21298,Account_21298_Healthcare,Starter,North America,276.62,1,4.5,2.0,1,0.756,High Risk
+CUST-21299,Account_21299_FinTech,Growth,APAC,935.13,0,4.5,58.0,0,0.325,Low Risk
+CUST-21300,Account_21300_SaaS,Growth,North America,1042.13,0,5.0,26.0,0,0.275,Low Risk
+CUST-21301,Account_21301_Healthcare,Starter,Europe,263.15,0,4.5,72.0,0,0.392,Medium Risk
+CUST-21302,Account_21302_E-Commerce,Starter,North America,231.37,0,4.5,40.0,0,0.423,Medium Risk
+CUST-21303,Account_21303_Media,Enterprise,North America,1146.98,1,3.67,100.0,0,0.076,Low Risk
+CUST-21304,Account_21304_Healthcare,Enterprise,APAC,3458.59,1,3.67,23.0,0,0.119,Low Risk
+CUST-21305,Account_21305_Healthcare,Starter,North America,289.62,0,4.12,33.0,0,0.242,Low Risk
+CUST-21306,Account_21306_Media,Growth,LATAM,1037.25,3,3.0,48.0,1,0.72,High Risk
+CUST-21307,Account_21307_Media,Starter,Europe,278.73,1,4.0,89.0,1,0.533,Medium Risk
+CUST-21308,Account_21308_Media,Starter,LATAM,259.2,0,4.57,41.0,0,0.662,High Risk
+CUST-21309,Account_21309_Healthcare,Growth,APAC,992.31,0,4.33,12.0,0,0.644,Medium Risk
+CUST-21310,Account_21310_Media,Growth,North America,896.29,1,4.2,100.0,0,0.126,Low Risk
+CUST-21311,Account_21311_Logistics,Starter,APAC,277.47,0,4.5,52.0,0,0.489,Medium Risk
+CUST-21312,Account_21312_Healthcare,Growth,APAC,802.85,1,4.0,22.0,0,0.501,Medium Risk
+CUST-21313,Account_21313_Media,Starter,LATAM,237.92,0,4.0,-16.0,0,0.824,High Risk
+CUST-21314,Account_21314_FinTech,Starter,Europe,215.99,2,3.5,39.0,0,0.69,High Risk
+CUST-21315,Account_21315_Logistics,Growth,North America,884.97,0,4.67,72.0,0,0.095,Low Risk
+CUST-21316,Account_21316_E-Commerce,Starter,APAC,256.88,1,4.33,41.0,0,0.683,High Risk
+CUST-21317,Account_21317_FinTech,Starter,North America,266.74,1,4.6,-8.0,1,0.646,Medium Risk
+CUST-21318,Account_21318_E-Commerce,Enterprise,North America,2886.13,1,3.67,100.0,0,0.087,Low Risk
+CUST-21319,Account_21319_FinTech,Enterprise,North America,2638.62,1,4.0,38.0,0,0.127,Low Risk
+CUST-21320,Account_21320_SaaS,Starter,North America,249.24,1,3.5,43.0,0,0.504,Medium Risk
+CUST-21321,Account_21321_E-Commerce,Enterprise,APAC,750.37,1,3.5,57.0,1,0.324,Low Risk
+CUST-21322,Account_21322_FinTech,Starter,North America,272.05,5,3.25,43.0,1,0.919,High Risk
+CUST-21323,Account_21323_Logistics,Starter,APAC,258.68,1,3.0,52.0,1,0.824,High Risk
+CUST-21324,Account_21324_Media,Growth,North America,777.48,0,4.25,93.0,0,0.071,Low Risk
+CUST-21325,Account_21325_Media,Growth,Europe,937.54,0,4.2,20.0,1,0.68,High Risk
+CUST-21326,Account_21326_SaaS,Enterprise,North America,3453.97,1,4.0,60.0,0,0.137,Low Risk
+CUST-21327,Account_21327_FinTech,Starter,APAC,236.39,1,3.8,29.0,0,0.779,High Risk
+CUST-21328,Account_21328_Media,Starter,APAC,242.36,1,4.0,58.0,0,0.59,Medium Risk
+CUST-21329,Account_21329_Logistics,Growth,North America,797.11,1,3.75,41.0,0,0.376,Medium Risk
+CUST-21330,Account_21330_E-Commerce,Starter,LATAM,303.02,0,4.33,45.0,0,0.673,High Risk
+CUST-21331,Account_21331_Media,Enterprise,LATAM,2883.24,0,4.0,25.0,0,0.153,Low Risk
+CUST-21332,Account_21332_SaaS,Enterprise,North America,245.62,2,4.0,39.0,0,0.559,Medium Risk
+CUST-21333,Account_21333_Media,Starter,Europe,248.75,0,4.25,31.0,1,0.725,High Risk
+CUST-21334,Account_21334_SaaS,Starter,APAC,275.05,1,4.4,58.0,0,0.405,Medium Risk
+CUST-21335,Account_21335_FinTech,Enterprise,APAC,2914.09,0,4.8,59.0,0,0.023,Low Risk
+CUST-21336,Account_21336_FinTech,Starter,Europe,222.17,0,4.12,15.0,0,0.324,Low Risk
+CUST-21337,Account_21337_Media,Starter,North America,290.3,1,4.33,99.0,0,0.138,Low Risk
+CUST-21338,Account_21338_SaaS,Growth,APAC,965.08,3,4.0,25.0,0,0.63,Medium Risk
+CUST-21339,Account_21339_Media,Starter,North America,268.97,1,4.5,38.0,0,0.411,Medium Risk
+CUST-21340,Account_21340_Logistics,Growth,North America,751.11,1,4.0,25.0,1,0.397,Medium Risk
+CUST-21341,Account_21341_Healthcare,Growth,North America,932.57,1,3.5,48.0,0,0.447,Medium Risk
+CUST-21342,Account_21342_Media,Starter,North America,235.0,1,4.0,96.0,0,0.223,Low Risk
+CUST-21343,Account_21343_Healthcare,Enterprise,North America,2924.61,2,4.14,-5.0,1,0.661,High Risk
+CUST-21344,Account_21344_Logistics,Starter,Europe,237.54,1,4.67,67.0,0,0.598,Medium Risk
+CUST-21345,Account_21345_Media,Starter,APAC,276.11,3,4.0,49.0,0,0.649,Medium Risk
+CUST-21346,Account_21346_Healthcare,Enterprise,APAC,3120.34,1,4.0,66.0,0,0.115,Low Risk
+CUST-21347,Account_21347_Logistics,Starter,LATAM,245.74,1,4.33,58.0,0,0.534,Medium Risk
+CUST-21348,Account_21348_E-Commerce,Growth,North America,919.75,0,4.5,30.0,0,0.406,Medium Risk
+CUST-21349,Account_21349_Logistics,Starter,APAC,298.52,0,4.0,13.0,0,0.807,High Risk
+CUST-21350,Account_21350_E-Commerce,Growth,APAC,943.61,2,4.0,71.0,1,0.576,Medium Risk
+CUST-21351,Account_21351_Media,Growth,North America,897.12,1,4.0,67.0,0,0.332,Low Risk
+CUST-21352,Account_21352_Logistics,Starter,Europe,251.61,2,2.5,51.0,0,0.777,High Risk
+CUST-21353,Account_21353_Media,Enterprise,North America,3393.17,0,4.5,44.0,0,0.05,Low Risk
+CUST-21354,Account_21354_E-Commerce,Growth,North America,775.66,1,4.0,31.0,0,0.398,Medium Risk
+CUST-21355,Account_21355_E-Commerce,Starter,Europe,282.1,0,5.0,19.0,0,0.337,Low Risk
+CUST-21356,Account_21356_Logistics,Growth,North America,819.5,0,4.67,15.0,1,0.44,Medium Risk
+CUST-21357,Account_21357_Logistics,Growth,Europe,871.44,1,4.0,25.0,0,0.338,Low Risk
+CUST-21358,Account_21358_Healthcare,Growth,Europe,893.15,1,4.4,29.0,0,0.381,Medium Risk
+CUST-21359,Account_21359_Media,Enterprise,North America,3146.94,3,3.4,-11.0,0,0.733,High Risk
+CUST-21360,Account_21360_Media,Starter,North America,241.5,1,3.33,10.0,0,0.587,Medium Risk
+CUST-21361,Account_21361_E-Commerce,Enterprise,Europe,2712.8,1,4.0,37.0,0,0.211,Low Risk
+CUST-21362,Account_21362_E-Commerce,Starter,APAC,283.04,1,4.0,43.0,0,0.626,Medium Risk
+CUST-21363,Account_21363_FinTech,Growth,Europe,908.69,1,4.67,28.0,0,0.532,Medium Risk
+CUST-21364,Account_21364_Healthcare,Growth,Europe,876.75,4,3.33,-3.0,0,0.946,High Risk
+CUST-21365,Account_21365_SaaS,Starter,Europe,297.75,0,5.0,68.0,0,0.315,Low Risk
+CUST-21366,Account_21366_FinTech,Starter,North America,208.41,0,4.0,65.0,0,0.188,Low Risk
+CUST-21367,Account_21367_E-Commerce,Starter,LATAM,238.4,0,4.0,42.0,0,0.469,Medium Risk
+CUST-21368,Account_21368_Media,Growth,Europe,760.63,2,3.33,14.0,0,0.649,Medium Risk
+CUST-21369,Account_21369_E-Commerce,Starter,APAC,237.91,0,4.5,33.0,0,0.47,Medium Risk
+CUST-21370,Account_21370_FinTech,Enterprise,North America,3102.33,0,5.0,49.0,0,0.078,Low Risk
+CUST-21371,Account_21371_Media,Growth,Europe,927.71,1,4.0,67.0,0,0.438,Medium Risk
+CUST-21372,Account_21372_Media,Enterprise,North America,3133.56,0,5.0,41.0,0,0.04,Low Risk
+CUST-21373,Account_21373_Logistics,Starter,APAC,252.3,1,4.25,-25.0,0,0.735,High Risk
+CUST-21374,Account_21374_SaaS,Growth,North America,920.42,0,4.12,42.0,0,0.375,Medium Risk
+CUST-21375,Account_21375_Media,Growth,North America,1025.22,0,4.0,51.0,0,0.407,Medium Risk
+CUST-21376,Account_21376_Media,Starter,Europe,240.16,0,4.5,40.0,0,0.38,Medium Risk
+CUST-21377,Account_21377_Logistics,Starter,APAC,275.88,1,3.5,38.0,0,0.69,High Risk
+CUST-21378,Account_21378_Healthcare,Starter,North America,266.23,1,3.5,41.0,1,0.656,High Risk
+CUST-21379,Account_21379_FinTech,Starter,Europe,267.59,1,3.33,4.0,1,0.658,High Risk
+CUST-21380,Account_21380_SaaS,Starter,Europe,255.8,0,5.0,70.0,0,0.358,Medium Risk
+CUST-21381,Account_21381_FinTech,Starter,Europe,265.26,3,4.0,28.0,0,0.863,High Risk
+CUST-21382,Account_21382_SaaS,Enterprise,APAC,3685.27,0,5.0,100.0,0,0.02,Low Risk
+CUST-21383,Account_21383_Healthcare,Enterprise,North America,3269.38,1,4.25,63.0,0,0.094,Low Risk
+CUST-21384,Account_21384_FinTech,Growth,North America,903.82,0,4.0,41.0,0,0.37,Medium Risk
+CUST-21385,Account_21385_SaaS,Growth,Europe,927.88,0,4.12,34.0,0,0.475,Medium Risk
+CUST-21386,Account_21386_E-Commerce,Growth,LATAM,953.85,0,4.0,29.0,0,0.589,Medium Risk
+CUST-21387,Account_21387_E-Commerce,Enterprise,North America,3686.29,1,3.0,65.0,0,0.224,Low Risk
+CUST-21388,Account_21388_Healthcare,Starter,Europe,263.08,1,4.0,56.0,1,0.557,Medium Risk
+CUST-21389,Account_21389_SaaS,Enterprise,Europe,2924.55,0,4.5,30.0,0,0.143,Low Risk
+CUST-21390,Account_21390_E-Commerce,Starter,APAC,227.75,0,4.67,12.0,0,0.466,Medium Risk
+CUST-21391,Account_21391_FinTech,Growth,North America,908.27,0,5.0,85.0,0,0.083,Low Risk
+CUST-21392,Account_21392_FinTech,Growth,APAC,746.12,0,4.67,9.0,0,0.209,Low Risk
+CUST-21393,Account_21393_Media,Enterprise,APAC,269.28,0,4.12,37.0,0,0.468,Medium Risk
+CUST-21394,Account_21394_FinTech,Starter,North America,236.08,0,4.5,65.0,0,0.203,Low Risk
+CUST-21395,Account_21395_Logistics,Starter,North America,262.3,0,4.0,13.0,1,0.414,Medium Risk
+CUST-21396,Account_21396_Healthcare,Enterprise,North America,2853.64,0,4.0,100.0,0,0.067,Low Risk
+CUST-21397,Account_21397_SaaS,Starter,Europe,249.66,0,5.0,40.0,0,0.215,Low Risk
+CUST-21398,Account_21398_Healthcare,Enterprise,North America,2623.67,1,3.5,100.0,0,0.066,Low Risk
+CUST-21399,Account_21399_FinTech,Growth,North America,939.76,1,3.5,16.0,0,0.689,High Risk
+CUST-21400,Account_21400_Healthcare,Starter,North America,281.34,1,3.5,48.0,0,0.574,Medium Risk
+CUST-21401,Account_21401_FinTech,Growth,North America,950.56,1,3.0,40.0,0,0.551,Medium Risk
+CUST-21402,Account_21402_E-Commerce,Starter,Europe,280.13,0,4.0,67.0,0,0.439,Medium Risk
+CUST-21403,Account_21403_Healthcare,Starter,APAC,282.71,1,4.0,14.0,0,0.684,High Risk
+CUST-21404,Account_21404_SaaS,Starter,North America,286.6,0,4.5,67.0,0,0.262,Low Risk
+CUST-21405,Account_21405_Healthcare,Growth,LATAM,885.06,0,5.0,11.0,0,0.466,Medium Risk
+CUST-21406,Account_21406_Logistics,Enterprise,North America,2776.61,1,3.0,17.0,0,0.193,Low Risk
+CUST-21407,Account_21407_E-Commerce,Starter,APAC,283.32,1,4.25,-9.0,1,0.767,High Risk
+CUST-21408,Account_21408_FinTech,Growth,LATAM,1040.89,0,4.0,-1.0,0,0.626,Medium Risk
+CUST-21409,Account_21409_E-Commerce,Starter,APAC,284.56,0,4.12,56.0,0,0.307,Low Risk
+CUST-21410,Account_21410_E-Commerce,Starter,Europe,269.65,0,4.33,100.0,0,0.277,Low Risk
+CUST-21411,Account_21411_Healthcare,Enterprise,APAC,2922.01,0,4.5,67.0,0,0.041,Low Risk
+CUST-21412,Account_21412_Healthcare,Starter,North America,271.78,0,5.0,39.0,0,0.351,Medium Risk
+CUST-21413,Account_21413_Media,Starter,Europe,274.63,0,5.0,3.0,0,0.658,High Risk
+CUST-21414,Account_21414_SaaS,Growth,Europe,1017.89,1,4.0,52.0,0,0.565,Medium Risk
+CUST-21415,Account_21415_Healthcare,Enterprise,APAC,4334.64,0,4.67,46.0,0,0.047,Low Risk
+CUST-21416,Account_21416_FinTech,Enterprise,APAC,3147.25,0,5.0,48.0,0,0.04,Low Risk
+CUST-21417,Account_21417_Logistics,Starter,North America,239.12,0,4.25,45.0,1,0.269,Low Risk
+CUST-21418,Account_21418_SaaS,Growth,APAC,906.14,0,4.33,91.0,0,0.163,Low Risk
+CUST-21419,Account_21419_E-Commerce,Growth,North America,966.96,1,2.0,46.0,0,0.462,Medium Risk
+CUST-21420,Account_21420_E-Commerce,Starter,North America,355.64,0,4.0,12.0,1,0.692,High Risk
+CUST-21421,Account_21421_Logistics,Starter,APAC,220.65,3,3.6,77.0,0,0.567,Medium Risk
+CUST-21422,Account_21422_E-Commerce,Growth,North America,1122.12,0,4.5,-6.0,0,0.36,Medium Risk
+CUST-21423,Account_21423_Logistics,Starter,North America,238.64,2,3.67,34.0,0,0.727,High Risk
+CUST-21424,Account_21424_SaaS,Growth,Europe,1092.05,2,4.0,81.0,0,0.515,Medium Risk
+CUST-21425,Account_21425_Logistics,Growth,APAC,981.19,1,2.0,50.0,1,0.518,Medium Risk
+CUST-21426,Account_21426_Healthcare,Growth,North America,898.02,0,4.75,25.0,0,0.167,Low Risk
+CUST-21427,Account_21427_Media,Starter,North America,382.01,1,3.0,85.0,0,0.614,Medium Risk
+CUST-21428,Account_21428_Logistics,Starter,LATAM,238.05,1,3.83,55.0,0,0.564,Medium Risk
+CUST-21429,Account_21429_FinTech,Growth,Europe,942.27,0,4.5,41.0,1,0.294,Low Risk
+CUST-21430,Account_21430_FinTech,Starter,APAC,264.79,1,3.67,23.0,0,0.734,High Risk
+CUST-21431,Account_21431_Media,Starter,North America,277.58,0,5.0,38.0,0,0.476,Medium Risk
+CUST-21432,Account_21432_FinTech,Enterprise,APAC,236.28,0,3.5,6.0,1,0.573,Medium Risk
+CUST-21433,Account_21433_FinTech,Starter,APAC,241.85,0,4.6,29.0,1,0.534,Medium Risk
+CUST-21434,Account_21434_Logistics,Starter,North America,274.79,2,3.5,94.0,0,0.457,Medium Risk
+CUST-21435,Account_21435_Logistics,Enterprise,APAC,2832.6,1,3.75,71.0,0,0.114,Low Risk
+CUST-21436,Account_21436_E-Commerce,Growth,North America,1029.23,0,4.0,53.0,0,0.113,Low Risk
+CUST-21437,Account_21437_Media,Starter,North America,301.58,0,4.2,65.0,0,0.211,Low Risk
+CUST-21438,Account_21438_Media,Growth,North America,913.35,1,3.0,100.0,1,0.101,Low Risk
+CUST-21439,Account_21439_E-Commerce,Growth,North America,693.55,0,4.75,50.0,0,0.222,Low Risk
+CUST-21440,Account_21440_SaaS,Growth,APAC,923.13,2,3.86,63.0,0,0.256,Low Risk
+CUST-21441,Account_21441_SaaS,Starter,Europe,241.14,1,4.75,50.0,1,0.518,Medium Risk
+CUST-21442,Account_21442_Healthcare,Growth,North America,1019.25,1,3.0,61.0,0,0.325,Low Risk
+CUST-21443,Account_21443_FinTech,Starter,North America,273.79,0,4.0,24.0,0,0.452,Medium Risk
+CUST-21444,Account_21444_SaaS,Starter,Europe,235.7,0,4.6,5.0,1,0.759,High Risk
+CUST-21445,Account_21445_Healthcare,Starter,LATAM,259.43,1,3.0,-23.0,1,0.955,High Risk
+CUST-21446,Account_21446_FinTech,Starter,North America,286.94,0,4.12,96.0,0,0.23,Low Risk
+CUST-21447,Account_21447_Healthcare,Starter,North America,255.35,0,4.2,31.0,0,0.341,Low Risk
+CUST-21448,Account_21448_Healthcare,Starter,North America,215.42,1,4.17,93.0,0,0.285,Low Risk
+CUST-21449,Account_21449_Media,Growth,North America,907.79,0,5.0,36.0,0,0.28,Low Risk
+CUST-21450,Account_21450_E-Commerce,Starter,Europe,248.8,0,4.5,77.0,0,0.283,Low Risk
+CUST-21451,Account_21451_Media,Enterprise,LATAM,3697.28,1,4.0,48.0,0,0.092,Low Risk
+CUST-21452,Account_21452_Media,Enterprise,Europe,3277.11,0,4.12,55.0,0,0.105,Low Risk
+CUST-21453,Account_21453_Media,Starter,Europe,242.12,0,5.0,9.0,0,0.629,Medium Risk
+CUST-21454,Account_21454_SaaS,Growth,North America,927.76,0,4.75,70.0,0,0.283,Low Risk
+CUST-21455,Account_21455_SaaS,Enterprise,LATAM,3051.76,0,4.5,71.0,0,0.138,Low Risk
+CUST-21456,Account_21456_SaaS,Starter,APAC,256.13,0,4.5,6.0,0,0.668,High Risk
+CUST-21457,Account_21457_SaaS,Enterprise,North America,2875.57,0,4.33,31.0,0,0.126,Low Risk
+CUST-21458,Account_21458_Healthcare,Growth,Europe,753.28,0,4.33,93.0,0,0.127,Low Risk
+CUST-21459,Account_21459_SaaS,Growth,North America,986.93,0,4.33,4.0,0,0.308,Low Risk
+CUST-21460,Account_21460_Healthcare,Growth,APAC,1119.76,0,4.75,34.0,0,0.451,Medium Risk
+CUST-21461,Account_21461_SaaS,Starter,Europe,233.07,0,5.0,34.0,0,0.513,Medium Risk
+CUST-21462,Account_21462_E-Commerce,Starter,North America,239.3,1,4.2,22.0,0,0.7,High Risk
+CUST-21463,Account_21463_SaaS,Growth,Europe,879.87,0,3.0,43.0,0,0.303,Low Risk
+CUST-21464,Account_21464_SaaS,Starter,Europe,275.66,0,4.0,31.0,1,0.665,High Risk
+CUST-21465,Account_21465_E-Commerce,Growth,North America,1019.8,1,4.33,5.0,0,0.611,Medium Risk
+CUST-21466,Account_21466_Logistics,Growth,APAC,961.52,0,4.0,48.0,0,0.114,Low Risk
+CUST-21467,Account_21467_FinTech,Growth,Europe,1118.7,0,5.0,78.0,0,0.281,Low Risk
+CUST-21468,Account_21468_FinTech,Starter,North America,260.0,1,4.0,48.0,0,0.336,Low Risk
+CUST-21469,Account_21469_E-Commerce,Starter,North America,307.0,2,3.67,40.0,0,0.686,High Risk
+CUST-21470,Account_21470_Media,Growth,APAC,727.85,0,4.33,59.0,0,0.194,Low Risk
+CUST-21471,Account_21471_SaaS,Starter,North America,290.09,1,4.5,37.0,1,0.637,Medium Risk
+CUST-21472,Account_21472_Logistics,Starter,APAC,309.37,0,4.0,29.0,0,0.581,Medium Risk
+CUST-21473,Account_21473_Media,Starter,Europe,252.53,2,4.0,-18.0,1,0.895,High Risk
+CUST-21474,Account_21474_Logistics,Growth,North America,991.99,1,3.0,46.0,1,0.442,Medium Risk
+CUST-21475,Account_21475_FinTech,Starter,APAC,231.45,1,3.75,30.0,0,0.546,Medium Risk
+CUST-21476,Account_21476_Logistics,Starter,LATAM,260.32,2,4.25,73.0,1,0.682,High Risk
+CUST-21477,Account_21477_SaaS,Enterprise,Europe,2850.6,1,4.5,33.0,0,0.246,Low Risk
+CUST-21478,Account_21478_Healthcare,Starter,North America,249.66,0,4.12,48.0,1,0.412,Medium Risk
+CUST-21479,Account_21479_E-Commerce,Growth,Europe,786.84,1,3.5,-13.0,0,0.747,High Risk
+CUST-21480,Account_21480_Media,Starter,Europe,238.39,2,4.0,30.0,1,0.823,High Risk
+CUST-21481,Account_21481_FinTech,Enterprise,North America,3285.55,0,4.0,40.0,0,0.035,Low Risk
+CUST-21482,Account_21482_Healthcare,Enterprise,APAC,2772.34,1,3.5,31.0,0,0.132,Low Risk
+CUST-21483,Account_21483_SaaS,Starter,LATAM,256.17,2,3.33,35.0,1,0.835,High Risk
+CUST-21484,Account_21484_Media,Starter,Europe,257.46,1,4.0,35.0,1,0.629,Medium Risk
+CUST-21485,Account_21485_Healthcare,Starter,LATAM,241.1,1,4.2,68.0,0,0.541,Medium Risk
+CUST-21486,Account_21486_Media,Starter,APAC,353.84,2,3.0,93.0,0,0.394,Medium Risk
+CUST-21487,Account_21487_E-Commerce,Starter,APAC,278.99,0,5.0,67.0,0,0.249,Low Risk
+CUST-21488,Account_21488_Logistics,Growth,Europe,860.75,0,4.5,50.0,0,0.448,Medium Risk
+CUST-21489,Account_21489_SaaS,Growth,North America,840.33,1,4.67,28.0,0,0.388,Medium Risk
+CUST-21490,Account_21490_E-Commerce,Enterprise,North America,2714.87,2,3.6,100.0,0,0.092,Low Risk
+CUST-21491,Account_21491_SaaS,Starter,LATAM,273.7,0,4.12,-8.0,0,0.642,Medium Risk
+CUST-21492,Account_21492_Healthcare,Starter,Europe,275.35,1,4.5,44.0,0,0.638,Medium Risk
+CUST-21493,Account_21493_Media,Enterprise,North America,248.71,1,3.75,22.0,0,0.695,High Risk
+CUST-21494,Account_21494_Logistics,Starter,APAC,302.16,0,4.4,63.0,0,0.681,High Risk
+CUST-21495,Account_21495_Media,Growth,North America,903.37,1,4.33,21.0,0,0.648,Medium Risk
+CUST-21496,Account_21496_E-Commerce,Growth,North America,1016.9,0,4.0,-13.0,1,0.617,Medium Risk
+CUST-21497,Account_21497_FinTech,Growth,Europe,885.75,1,4.17,39.0,0,0.356,Medium Risk
+CUST-21498,Account_21498_Healthcare,Enterprise,APAC,3359.81,1,4.6,-2.0,0,0.361,Medium Risk
+CUST-21499,Account_21499_E-Commerce,Growth,North America,1045.61,3,4.27,23.0,0,0.598,Medium Risk
+CUST-21500,Account_21500_Logistics,Enterprise,North America,2577.43,1,3.5,44.0,0,0.184,Low Risk
+CUST-21501,Account_21501_Healthcare,Starter,Europe,283.03,0,4.25,90.0,0,0.31,Low Risk
+CUST-21502,Account_21502_Media,Starter,North America,284.66,1,4.2,24.0,1,0.735,High Risk
+CUST-21503,Account_21503_FinTech,Starter,Europe,254.59,2,3.25,57.0,0,0.798,High Risk
+CUST-21504,Account_21504_Media,Starter,North America,223.76,0,4.12,16.0,0,0.611,Medium Risk
+CUST-21505,Account_21505_FinTech,Growth,APAC,989.2,1,4.0,66.0,0,0.433,Medium Risk
+CUST-21506,Account_21506_Logistics,Starter,North America,262.92,1,3.75,38.0,0,0.453,Medium Risk
+CUST-21507,Account_21507_FinTech,Growth,APAC,932.43,0,4.0,39.0,1,0.498,Medium Risk
+CUST-21508,Account_21508_SaaS,Starter,APAC,260.63,0,4.75,69.0,0,0.186,Low Risk
+CUST-21509,Account_21509_Healthcare,Starter,LATAM,281.39,1,1.0,61.0,1,0.797,High Risk
+CUST-21510,Account_21510_E-Commerce,Growth,Europe,911.6,0,4.5,60.0,0,0.402,Medium Risk
+CUST-21511,Account_21511_Healthcare,Growth,North America,951.69,0,4.0,35.0,1,0.318,Low Risk
+CUST-21512,Account_21512_Media,Growth,North America,916.69,0,4.5,83.0,0,0.102,Low Risk
+CUST-21513,Account_21513_Logistics,Growth,Europe,789.29,0,5.0,65.0,0,0.196,Low Risk
+CUST-21514,Account_21514_SaaS,Growth,North America,849.69,3,3.75,-13.0,1,0.741,High Risk
+CUST-21515,Account_21515_Healthcare,Starter,APAC,271.73,1,4.0,46.0,0,0.563,Medium Risk
+CUST-21516,Account_21516_Media,Growth,North America,899.15,0,4.6,42.0,1,0.347,Low Risk
+CUST-21517,Account_21517_FinTech,Enterprise,North America,2725.91,0,4.75,27.0,0,0.045,Low Risk
+CUST-21518,Account_21518_SaaS,Starter,Europe,341.77,1,4.67,12.0,0,0.786,High Risk
+CUST-21519,Account_21519_SaaS,Growth,North America,926.03,0,4.2,9.0,0,0.302,Low Risk
+CUST-21520,Account_21520_Logistics,Enterprise,APAC,3694.82,1,4.5,-1.0,0,0.171,Low Risk
+CUST-21521,Account_21521_Media,Enterprise,North America,2886.47,0,4.0,39.0,0,0.091,Low Risk
+CUST-21522,Account_21522_SaaS,Starter,LATAM,272.95,0,4.5,43.0,0,0.509,Medium Risk
+CUST-21523,Account_21523_SaaS,Enterprise,North America,3632.57,2,4.0,33.0,0,0.128,Low Risk
+CUST-21524,Account_21524_E-Commerce,Starter,Europe,282.01,0,5.0,14.0,0,0.589,Medium Risk
+CUST-21525,Account_21525_SaaS,Starter,APAC,303.46,0,4.0,80.0,0,0.34,Low Risk
+CUST-21526,Account_21526_Healthcare,Growth,Europe,919.77,0,4.5,34.0,0,0.099,Low Risk
+CUST-21527,Account_21527_SaaS,Growth,Europe,908.66,0,4.25,88.0,0,0.05,Low Risk
+CUST-21528,Account_21528_Logistics,Growth,LATAM,905.69,0,4.0,-11.0,1,0.682,High Risk
+CUST-21529,Account_21529_Media,Enterprise,North America,2964.92,1,3.0,57.0,0,0.088,Low Risk
+CUST-21530,Account_21530_Media,Enterprise,North America,234.45,0,5.0,35.0,0,0.312,Low Risk
+CUST-21531,Account_21531_FinTech,Growth,North America,923.68,0,4.5,78.0,0,0.193,Low Risk
+CUST-21532,Account_21532_E-Commerce,Enterprise,Europe,988.0,2,4.0,50.0,0,0.724,High Risk
+CUST-21533,Account_21533_Media,Starter,Europe,225.1,1,3.67,39.0,1,0.441,Medium Risk
+CUST-21534,Account_21534_SaaS,Starter,Europe,278.14,0,5.0,60.0,1,0.514,Medium Risk
+CUST-21535,Account_21535_SaaS,Growth,Europe,911.07,0,4.5,61.0,0,0.206,Low Risk
+CUST-21536,Account_21536_SaaS,Growth,Europe,1133.96,2,3.4,48.0,0,0.74,High Risk
+CUST-21537,Account_21537_E-Commerce,Starter,North America,302.84,0,5.0,56.0,0,0.369,Medium Risk
+CUST-21538,Account_21538_Logistics,Growth,LATAM,899.05,0,4.5,53.0,0,0.313,Low Risk
+CUST-21539,Account_21539_E-Commerce,Starter,North America,348.4,0,5.0,-1.0,0,0.504,Medium Risk
+CUST-21540,Account_21540_SaaS,Starter,Europe,211.13,1,4.0,59.0,0,0.371,Medium Risk
+CUST-21541,Account_21541_FinTech,Starter,Europe,239.83,1,2.0,9.0,0,0.873,High Risk
+CUST-21542,Account_21542_E-Commerce,Starter,APAC,253.88,2,4.25,41.0,0,0.613,Medium Risk
+CUST-21543,Account_21543_Healthcare,Starter,LATAM,283.92,0,4.0,73.0,0,0.426,Medium Risk
+CUST-21544,Account_21544_Logistics,Growth,Europe,991.3,0,4.33,41.0,0,0.465,Medium Risk
+CUST-21545,Account_21545_E-Commerce,Starter,North America,275.63,1,4.5,55.0,1,0.586,Medium Risk
+CUST-21546,Account_21546_SaaS,Growth,Europe,823.32,1,4.2,39.0,0,0.371,Medium Risk
+CUST-21547,Account_21547_E-Commerce,Growth,North America,893.08,1,3.0,-2.0,0,0.475,Medium Risk
+CUST-21548,Account_21548_Healthcare,Starter,APAC,279.77,0,4.0,17.0,0,0.635,Medium Risk
+CUST-21549,Account_21549_Media,Starter,APAC,264.84,0,4.5,22.0,1,0.657,High Risk
+CUST-21550,Account_21550_E-Commerce,Starter,North America,241.57,1,3.0,77.0,0,0.615,Medium Risk
+CUST-21551,Account_21551_Healthcare,Starter,North America,252.17,1,4.0,29.0,0,0.457,Medium Risk
+CUST-21552,Account_21552_Media,Enterprise,APAC,3071.14,1,4.5,64.0,1,0.111,Low Risk
+CUST-21553,Account_21553_Healthcare,Starter,LATAM,236.68,0,4.12,50.0,0,0.444,Medium Risk
+CUST-21554,Account_21554_Logistics,Starter,North America,253.12,0,4.0,99.0,0,0.166,Low Risk
+CUST-21555,Account_21555_FinTech,Growth,North America,807.13,1,4.0,-1.0,0,0.354,Medium Risk
+CUST-21556,Account_21556_Healthcare,Starter,APAC,257.4,0,4.0,6.0,0,0.682,High Risk
+CUST-21557,Account_21557_Media,Starter,North America,236.95,0,4.0,73.0,0,0.368,Medium Risk
+CUST-21558,Account_21558_FinTech,Starter,Europe,300.17,0,4.0,-6.0,0,0.831,High Risk
+CUST-21559,Account_21559_SaaS,Enterprise,North America,3446.87,1,4.0,8.0,0,0.278,Low Risk
+CUST-21560,Account_21560_Media,Starter,North America,238.34,0,4.67,69.0,0,0.306,Low Risk
+CUST-21561,Account_21561_SaaS,Starter,Europe,281.73,2,3.57,43.0,1,0.874,High Risk
+CUST-21562,Account_21562_FinTech,Starter,Europe,285.26,4,3.67,60.0,1,0.886,High Risk
+CUST-21563,Account_21563_Logistics,Starter,LATAM,223.32,1,3.5,9.0,0,0.71,High Risk
+CUST-21564,Account_21564_Logistics,Starter,Europe,254.34,0,4.67,48.0,0,0.463,Medium Risk
+CUST-21565,Account_21565_E-Commerce,Enterprise,North America,2968.55,1,4.0,40.0,0,0.109,Low Risk
+CUST-21566,Account_21566_Logistics,Growth,Europe,907.78,0,4.5,0.0,1,0.693,High Risk
+CUST-21567,Account_21567_E-Commerce,Growth,APAC,905.55,0,5.0,51.0,0,0.261,Low Risk
+CUST-21568,Account_21568_Healthcare,Growth,North America,961.29,3,3.5,18.0,0,0.818,High Risk
+CUST-21569,Account_21569_SaaS,Growth,APAC,912.01,1,2.5,15.0,1,0.835,High Risk
+CUST-21570,Account_21570_FinTech,Starter,Europe,283.25,0,3.5,6.0,0,0.766,High Risk
+CUST-21571,Account_21571_Logistics,Starter,LATAM,237.55,1,4.25,15.0,0,0.834,High Risk
+CUST-21572,Account_21572_Healthcare,Starter,North America,273.53,1,3.75,32.0,1,0.609,Medium Risk
+CUST-21573,Account_21573_E-Commerce,Starter,APAC,244.67,0,4.33,22.0,0,0.556,Medium Risk
+CUST-21574,Account_21574_Healthcare,Starter,Europe,267.88,1,3.25,41.0,0,0.74,High Risk
+CUST-21575,Account_21575_FinTech,Growth,North America,917.25,1,3.5,52.0,0,0.263,Low Risk
+CUST-21576,Account_21576_FinTech,Starter,North America,249.22,0,4.5,9.0,1,0.472,Medium Risk
+CUST-21577,Account_21577_Media,Enterprise,North America,3270.64,2,3.5,18.0,0,0.436,Medium Risk
+CUST-21578,Account_21578_SaaS,Enterprise,Europe,3000.03,1,2.0,46.0,0,0.29,Low Risk
+CUST-21579,Account_21579_FinTech,Growth,North America,973.28,0,5.0,56.0,0,0.162,Low Risk
+CUST-21580,Account_21580_FinTech,Enterprise,North America,3645.72,0,4.75,66.0,0,0.059,Low Risk
+CUST-21581,Account_21581_Healthcare,Enterprise,Europe,2851.21,2,4.0,55.0,0,0.286,Low Risk
+CUST-21582,Account_21582_SaaS,Growth,North America,914.53,0,4.6,37.0,1,0.167,Low Risk
+CUST-21583,Account_21583_SaaS,Starter,APAC,286.4,2,3.83,65.0,0,0.731,High Risk
+CUST-21584,Account_21584_SaaS,Growth,APAC,944.58,1,4.33,43.0,0,0.168,Low Risk
+CUST-21585,Account_21585_E-Commerce,Starter,Europe,237.74,0,5.0,-15.0,0,0.716,High Risk
+CUST-21586,Account_21586_Logistics,Growth,North America,810.87,0,4.2,23.0,0,0.345,Low Risk
+CUST-21587,Account_21587_SaaS,Starter,Europe,232.14,0,4.0,30.0,0,0.649,Medium Risk
+CUST-21588,Account_21588_Logistics,Growth,North America,796.14,2,3.33,24.0,0,0.505,Medium Risk
+CUST-21589,Account_21589_SaaS,Enterprise,North America,246.48,1,4.6,86.0,0,0.243,Low Risk
+CUST-21590,Account_21590_E-Commerce,Enterprise,North America,2529.04,2,4.33,21.0,0,0.214,Low Risk
+CUST-21591,Account_21591_Healthcare,Growth,Europe,928.1,1,4.0,26.0,0,0.33,Low Risk
+CUST-21592,Account_21592_Healthcare,Starter,North America,280.2,0,4.5,68.0,0,0.266,Low Risk
+CUST-21593,Account_21593_E-Commerce,Starter,Europe,249.8,0,4.33,-19.0,0,0.674,High Risk
+CUST-21594,Account_21594_E-Commerce,Growth,APAC,930.92,1,3.5,29.0,0,0.371,Medium Risk
+CUST-21595,Account_21595_Media,Enterprise,Europe,2570.86,0,5.0,35.0,1,0.077,Low Risk
+CUST-21596,Account_21596_Healthcare,Growth,North America,996.03,0,4.67,27.0,0,0.508,Medium Risk
+CUST-21597,Account_21597_SaaS,Starter,North America,291.66,0,4.0,23.0,0,0.628,Medium Risk
+CUST-21598,Account_21598_Media,Enterprise,APAC,3250.13,1,3.5,68.0,0,0.11,Low Risk
+CUST-21599,Account_21599_Media,Growth,North America,1284.81,2,2.5,72.0,0,0.522,Medium Risk
+CUST-21600,Account_21600_Media,Starter,North America,212.74,1,5.0,11.0,0,0.339,Low Risk
+CUST-21601,Account_21601_Media,Starter,APAC,261.31,0,4.0,7.0,0,0.715,High Risk
+CUST-21602,Account_21602_FinTech,Starter,LATAM,317.11,0,4.67,41.0,0,0.455,Medium Risk
+CUST-21603,Account_21603_Media,Starter,North America,277.16,1,4.2,20.0,0,0.705,High Risk
+CUST-21604,Account_21604_Healthcare,Growth,Europe,927.75,3,3.8,53.0,0,0.499,Medium Risk
+CUST-21605,Account_21605_SaaS,Starter,North America,288.39,0,4.67,44.0,0,0.391,Medium Risk
+CUST-21606,Account_21606_Media,Starter,North America,286.25,0,4.33,54.0,1,0.536,Medium Risk
+CUST-21607,Account_21607_E-Commerce,Growth,Europe,932.98,1,4.0,-12.0,0,0.77,High Risk
+CUST-21608,Account_21608_Healthcare,Starter,North America,263.42,2,3.8,45.0,0,0.626,Medium Risk
+CUST-21609,Account_21609_SaaS,Starter,LATAM,312.91,1,4.33,93.0,1,0.441,Medium Risk
+CUST-21610,Account_21610_Media,Starter,Europe,276.35,0,4.0,10.0,1,0.729,High Risk
+CUST-21611,Account_21611_Media,Growth,Europe,906.69,2,3.0,32.0,0,0.674,High Risk
+CUST-21612,Account_21612_Healthcare,Growth,APAC,820.29,0,4.67,38.0,0,0.234,Low Risk
+CUST-21613,Account_21613_FinTech,Starter,Europe,263.64,2,4.33,32.0,1,0.755,High Risk
+CUST-21614,Account_21614_Media,Enterprise,APAC,3303.53,0,4.5,91.0,0,0.021,Low Risk
+CUST-21615,Account_21615_Healthcare,Starter,North America,223.96,2,4.0,100.0,0,0.217,Low Risk
+CUST-21616,Account_21616_FinTech,Growth,LATAM,821.07,0,5.0,18.0,0,0.132,Low Risk
+CUST-21617,Account_21617_Logistics,Starter,Europe,283.46,2,3.67,69.0,0,0.76,High Risk
+CUST-21618,Account_21618_Healthcare,Enterprise,Europe,2927.72,1,4.0,58.0,0,0.032,Low Risk
+CUST-21619,Account_21619_E-Commerce,Growth,North America,753.99,0,4.0,99.0,0,0.016,Low Risk
+CUST-21620,Account_21620_FinTech,Starter,Europe,239.35,2,3.75,6.0,1,0.762,High Risk
+CUST-21621,Account_21621_FinTech,Starter,North America,233.7,1,3.5,42.0,0,0.684,High Risk
+CUST-21622,Account_21622_Media,Enterprise,North America,3381.27,1,4.33,3.0,0,0.116,Low Risk
+CUST-21623,Account_21623_Healthcare,Enterprise,North America,3162.61,1,3.75,88.0,0,0.049,Low Risk
+CUST-21624,Account_21624_E-Commerce,Starter,Europe,239.15,0,4.5,48.0,0,0.178,Low Risk
+CUST-21625,Account_21625_E-Commerce,Growth,LATAM,867.44,1,4.17,10.0,0,0.74,High Risk
+CUST-21626,Account_21626_Healthcare,Starter,North America,261.71,1,4.0,-19.0,1,0.875,High Risk
+CUST-21627,Account_21627_FinTech,Enterprise,North America,2579.13,0,4.0,-3.0,0,0.114,Low Risk
+CUST-21628,Account_21628_Healthcare,Starter,LATAM,233.44,1,3.0,32.0,1,0.835,High Risk
+CUST-21629,Account_21629_FinTech,Starter,Europe,292.98,0,4.12,33.0,0,0.556,Medium Risk
+CUST-21630,Account_21630_SaaS,Growth,North America,954.23,1,4.5,80.0,0,0.141,Low Risk
+CUST-21631,Account_21631_Healthcare,Enterprise,North America,3299.04,0,5.0,48.0,0,0.03,Low Risk
+CUST-21632,Account_21632_SaaS,Starter,North America,269.53,1,4.5,75.0,0,0.269,Low Risk
+CUST-21633,Account_21633_E-Commerce,Starter,North America,301.9,0,5.0,50.0,0,0.366,Medium Risk
+CUST-21634,Account_21634_E-Commerce,Starter,LATAM,260.94,0,4.25,84.0,0,0.37,Medium Risk
+CUST-21635,Account_21635_Healthcare,Starter,Europe,246.42,1,4.0,51.0,1,0.757,High Risk
+CUST-21636,Account_21636_FinTech,Growth,North America,883.79,1,4.33,56.0,0,0.312,Low Risk
+CUST-21637,Account_21637_Logistics,Starter,Europe,213.75,3,2.75,47.0,0,0.845,High Risk
+CUST-21638,Account_21638_Logistics,Enterprise,LATAM,3140.13,0,4.0,75.0,0,0.08,Low Risk
+CUST-21639,Account_21639_E-Commerce,Enterprise,North America,2810.61,1,3.0,11.0,0,0.426,Medium Risk
+CUST-21640,Account_21640_FinTech,Growth,North America,848.16,3,3.86,42.0,1,0.799,High Risk
+CUST-21641,Account_21641_Media,Enterprise,Europe,2663.51,0,4.5,43.0,0,0.049,Low Risk
+CUST-21642,Account_21642_Healthcare,Starter,LATAM,256.64,1,3.0,71.0,0,0.633,Medium Risk
+CUST-21643,Account_21643_FinTech,Starter,Europe,231.74,0,3.67,73.0,0,0.45,Medium Risk
+CUST-21644,Account_21644_Media,Growth,LATAM,836.66,0,4.5,10.0,1,0.574,Medium Risk
+CUST-21645,Account_21645_SaaS,Growth,LATAM,794.94,0,4.0,50.0,0,0.267,Low Risk
+CUST-21646,Account_21646_Healthcare,Enterprise,North America,278.8,1,3.75,100.0,0,0.376,Medium Risk
+CUST-21647,Account_21647_E-Commerce,Starter,APAC,255.03,0,4.12,86.0,0,0.187,Low Risk
+CUST-21648,Account_21648_Logistics,Starter,North America,247.79,0,4.0,100.0,0,0.227,Low Risk
+CUST-21649,Account_21649_FinTech,Growth,Europe,1124.36,1,3.8,-20.0,0,0.765,High Risk
+CUST-21650,Account_21650_Healthcare,Starter,North America,220.98,0,4.0,68.0,0,0.233,Low Risk
+CUST-21651,Account_21651_Media,Starter,North America,270.56,0,4.67,45.0,0,0.475,Medium Risk
+CUST-21652,Account_21652_Media,Starter,APAC,282.2,0,4.0,44.0,0,0.567,Medium Risk
+CUST-21653,Account_21653_FinTech,Starter,North America,264.66,2,3.0,0.0,0,0.871,High Risk
+CUST-21654,Account_21654_Logistics,Starter,North America,263.93,0,4.0,-3.0,0,0.699,High Risk
+CUST-21655,Account_21655_Media,Starter,Europe,217.7,1,4.5,41.0,1,0.688,High Risk
+CUST-21656,Account_21656_SaaS,Growth,North America,911.21,0,5.0,58.0,0,0.136,Low Risk
+CUST-21657,Account_21657_Healthcare,Enterprise,LATAM,3401.28,0,4.0,90.0,0,0.114,Low Risk
+CUST-21658,Account_21658_FinTech,Growth,North America,846.58,2,4.25,51.0,1,0.121,Low Risk
+CUST-21659,Account_21659_Media,Starter,North America,301.01,0,5.0,76.0,1,0.255,Low Risk
+CUST-21660,Account_21660_SaaS,Starter,North America,293.66,1,4.25,60.0,0,0.262,Low Risk
+CUST-21661,Account_21661_Media,Starter,LATAM,231.34,1,3.5,-11.0,1,0.741,High Risk
+CUST-21662,Account_21662_E-Commerce,Starter,LATAM,215.38,0,5.0,58.0,0,0.286,Low Risk
+CUST-21663,Account_21663_SaaS,Growth,LATAM,812.59,0,5.0,19.0,0,0.266,Low Risk
+CUST-21664,Account_21664_Logistics,Starter,Europe,238.52,1,4.0,29.0,1,0.609,Medium Risk
+CUST-21665,Account_21665_Healthcare,Starter,North America,229.51,0,4.33,33.0,0,0.245,Low Risk
+CUST-21666,Account_21666_Media,Enterprise,Europe,3068.35,3,3.75,-8.0,0,0.354,Medium Risk
+CUST-21667,Account_21667_FinTech,Growth,Europe,1112.93,0,4.12,57.0,0,0.228,Low Risk
+CUST-21668,Account_21668_E-Commerce,Growth,Europe,734.56,1,3.8,66.0,0,0.243,Low Risk
+CUST-21669,Account_21669_E-Commerce,Starter,APAC,238.6,1,4.0,51.0,0,0.604,Medium Risk
+CUST-21670,Account_21670_E-Commerce,Growth,North America,1114.4,0,4.0,42.0,0,0.318,Low Risk
+CUST-21671,Account_21671_Logistics,Enterprise,North America,3725.46,0,4.12,99.0,0,0.006,Low Risk
+CUST-21672,Account_21672_Media,Enterprise,North America,3268.95,0,4.67,43.0,0,0.055,Low Risk
+CUST-21673,Account_21673_Media,Growth,North America,995.99,1,4.0,39.0,1,0.505,Medium Risk
+CUST-21674,Account_21674_Media,Enterprise,North America,3117.2,0,5.0,-27.0,0,0.312,Low Risk
+CUST-21675,Account_21675_FinTech,Starter,Europe,289.86,0,4.5,44.0,0,0.507,Medium Risk
+CUST-21676,Account_21676_Media,Growth,Europe,926.46,0,4.0,64.0,0,0.247,Low Risk
+CUST-21677,Account_21677_E-Commerce,Growth,North America,807.59,0,4.67,9.0,0,0.205,Low Risk
+CUST-21678,Account_21678_SaaS,Growth,Europe,1061.9,0,4.75,85.0,0,0.085,Low Risk
+CUST-21679,Account_21679_E-Commerce,Starter,North America,274.35,2,4.57,30.0,0,0.639,Medium Risk
+CUST-21680,Account_21680_Healthcare,Growth,North America,919.91,1,3.67,6.0,0,0.742,High Risk
+CUST-21681,Account_21681_Media,Starter,APAC,237.74,2,4.0,-15.0,1,0.895,High Risk
+CUST-21682,Account_21682_Media,Starter,North America,313.61,1,4.5,53.0,0,0.21,Low Risk
+CUST-21683,Account_21683_Logistics,Starter,APAC,241.38,0,4.0,47.0,0,0.278,Low Risk
+CUST-21684,Account_21684_E-Commerce,Growth,North America,907.91,0,4.0,39.0,0,0.126,Low Risk
+CUST-21685,Account_21685_E-Commerce,Growth,North America,931.09,0,4.0,75.0,0,0.073,Low Risk
+CUST-21686,Account_21686_SaaS,Starter,Europe,294.9,1,4.0,74.0,0,0.667,High Risk
+CUST-21687,Account_21687_Healthcare,Enterprise,APAC,2693.0,1,4.2,61.0,0,0.145,Low Risk
+CUST-21688,Account_21688_Logistics,Starter,North America,253.46,0,4.33,-1.0,0,0.65,Medium Risk
+CUST-21689,Account_21689_FinTech,Growth,Europe,1014.68,0,4.0,72.0,0,0.312,Low Risk
+CUST-21690,Account_21690_Media,Growth,Europe,787.31,0,4.0,57.0,0,0.324,Low Risk
+CUST-21691,Account_21691_Media,Starter,APAC,254.5,0,3.0,-2.0,0,0.655,High Risk
+CUST-21692,Account_21692_Healthcare,Enterprise,APAC,2642.58,2,3.0,5.0,0,0.413,Medium Risk
+CUST-21693,Account_21693_FinTech,Starter,APAC,217.75,2,3.0,53.0,0,0.726,High Risk
+CUST-21694,Account_21694_FinTech,Enterprise,Europe,4184.08,0,4.0,16.0,0,0.111,Low Risk
+CUST-21695,Account_21695_Healthcare,Starter,Europe,226.29,1,4.0,41.0,0,0.695,High Risk
+CUST-21696,Account_21696_Healthcare,Starter,APAC,248.41,2,3.25,33.0,0,0.72,High Risk
+CUST-21697,Account_21697_Media,Growth,APAC,911.43,1,4.25,53.0,0,0.453,Medium Risk
+CUST-21698,Account_21698_SaaS,Starter,Europe,230.14,1,4.0,19.0,0,0.761,High Risk
+CUST-21699,Account_21699_FinTech,Enterprise,North America,3348.75,1,3.6,50.0,0,0.2,Low Risk
+CUST-21700,Account_21700_FinTech,Growth,APAC,879.51,1,4.5,79.0,0,0.159,Low Risk

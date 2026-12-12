@@ -1,0 +1,93 @@
+{
+  "company_kpis": {
+    "latest_month": "2025-12",
+    "total_customers": 1700,
+    "active_customers_latest": 1372,
+    "latest_mrr_usd": 1487530.09,
+    "latest_arr_usd": 17850361.08,
+    "mrr_growth_since_start_pct": 2409.68,
+    "total_net_revenue_usd": 20620424.46,
+    "total_gross_profit_usd": 16435075.75,
+    "gross_margin_pct": 79.7,
+    "nrr_12m_pct": 99.67,
+    "customer_churn_rate_pct": 19.29,
+    "avg_cac_usd": 842.39,
+    "avg_ltv_usd": 9667.69,
+    "ltv_to_cac_ratio": 11.48,
+    "avg_nps_score": 41.5
+  },
+  "workforce_kpis": {
+    "total_headcount": 160,
+    "total_annual_payroll_usd": 14833200.0,
+    "annual_revenue_2025_usd": 15073493.74,
+    "revenue_per_employee_usd": 94209.34,
+    "revenue_to_payroll_ratio": 1.02,
+    "avg_utilization_pct": 83.0,
+    "overloaded_staff_pct": 25.0,
+    "employee_attrition_rate_pct": 17.5,
+    "avg_sales_quota_attainment_pct": 80.6,
+    "support_sla_breach_rate_pct": 22.96,
+    "support_avg_csat": 4.13
+  },
+  "hypothesis_tests": {
+    "sla_breach_vs_churn": {
+      "churn_0_breaches_pct": 12.8,
+      "churn_with_breaches_pct": 25.7,
+      "chi2_stat": 44.625,
+      "p_value": 2.3860955040728914e-11,
+      "significant_at_0_05": true
+    },
+    "overload_vs_attrition": {
+      "attrition_under_90pct_util": 12.5,
+      "attrition_over_90pct_util": 32.5,
+      "chi2_stat": 6.984,
+      "p_value": 0.008223575681526119,
+      "significant_at_0_05": true
+    },
+    "owner_perf_vs_managed_churn": {
+      "pearson_r": -0.603,
+      "p_value": 1.7356103102454755e-07,
+      "significant_at_0_05": true
+    }
+  },
+  "churn_model_metrics": {
+    "logistic_regression": {
+      "roc_auc": 0.765,
+      "accuracy": 0.689,
+      "precision": 0.351,
+      "recall": 0.72,
+      "f1": 0.472
+    },
+    "random_forest": {
+      "roc_auc": 0.742,
+      "accuracy": 0.696,
+      "precision": 0.34,
+      "recall": 0.61,
+      "f1": 0.437
+    }
+  },
+  "attrition_model_metrics": {
+    "logistic_regression": {
+      "roc_auc": 0.704,
+      "accuracy": 0.681,
+      "precision": 0.305,
+      "recall": 0.643,
+      "f1": 0.414
+    },
+    "random_forest": {
+      "roc_auc": 0.735,
+      "accuracy": 0.762,
+      "precision": 0.4,
+      "recall": 0.714,
+      "f1": 0.513
+    }
+  },
+  "charts": [
+    "/Users/pushkar/Documents/Bussines anly Aditi/reports/figures/01_company_mrr_margin_trend.png",
+    "/Users/pushkar/Documents/Bussines anly Aditi/reports/figures/02_company_unit_economics_channel.png",
+    "/Users/pushkar/Documents/Bussines anly Aditi/reports/figures/03_company_cohort_retention_heatmap.png",
+    "/Users/pushkar/Documents/Bussines anly Aditi/reports/figures/04_job_department_level_utilization_attrition.png",
+    "/Users/pushkar/Documents/Bussines anly Aditi/reports/figures/05_job_sales_quota_and_support_sla.png",
+    "/Users/pushkar/Documents/Bussines anly Aditi/reports/figures/06_cross_perspective_sla_churn_and_drivers.png"
+  ]
+}
